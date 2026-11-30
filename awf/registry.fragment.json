@@ -11,7 +11,7 @@
       "descriptor": "components/skills/anti-goodhart-verification/component.yaml",
       "id": "skill.anti-goodhart-verification",
       "kind": "skill",
-      "latest_release": "3.9.0-rc.1"
+      "latest_release": "3.13.0-rc.1"
     },
     {
       "descriptor": "components/skills/adaptive-interactive-tutor/component.yaml",
@@ -194,10 +194,10 @@
         "scientific-atom",
         "atomic-capsule"
       ],
-      "descriptor": "workflows/anti-goodhart-verification/releases/3.9.0-rc.1/workflow.yaml",
-      "descriptor_sha256": "66d279c1ad29327af3e5bb201e56d796fd40ef684756519ce260efd7b67b0ff2",
-      "lock": "workflows/anti-goodhart-verification/releases/3.9.0-rc.1/versions.lock",
-      "lock_sha256": "964edbaada47568c270c380f651a861cae5e416745ba551710da4c63151e9d48",
+      "descriptor": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/workflow.yaml",
+      "descriptor_sha256": "db805e0537b4e038f6244778c1597e08cd8a08e74967a5bf9bd98df0c6f14518",
+      "lock": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/versions.lock",
+      "lock_sha256": "650ce05aca7f1654ffadcf53cabdcf3b17b718d5d7e3b265daa72ff54d4385d3",
       "status": "validated",
       "releases": {
         "3.7.0-rc.8": {
@@ -219,6 +219,34 @@
           "descriptor_sha256": "66d279c1ad29327af3e5bb201e56d796fd40ef684756519ce260efd7b67b0ff2",
           "lock": "workflows/anti-goodhart-verification/releases/3.9.0-rc.1/versions.lock",
           "lock_sha256": "964edbaada47568c270c380f651a861cae5e416745ba551710da4c63151e9d48",
+          "status": "validated"
+        },
+        "3.10.0-rc.1": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.10.0-rc.1/workflow.yaml",
+          "descriptor_sha256": "8de348a52e02092f15db9e7389f627896963504491a05aaf4a199eb1e40f9ef2",
+          "lock": "workflows/anti-goodhart-verification/releases/3.10.0-rc.1/versions.lock",
+          "lock_sha256": "7627ac585ce45d02e0c79ca46921b0f72916ca0cbd3d897ddc65e6dba7074d7f",
+          "status": "validated"
+        },
+        "3.11.0-rc.1": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.11.0-rc.1/workflow.yaml",
+          "descriptor_sha256": "a34b3495842de3f240627c8a9d727529488ca5c85cfb943d499d3f92819e336c",
+          "lock": "workflows/anti-goodhart-verification/releases/3.11.0-rc.1/versions.lock",
+          "lock_sha256": "9cdeea90a1d2886ab9675e342a778a5b4b369417bad95087bb7d2f888dafec5f",
+          "status": "validated"
+        },
+        "3.12.0-rc.1": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.12.0-rc.1/workflow.yaml",
+          "descriptor_sha256": "159aa3c4e763db3405885a99ae7167dc111f1de6eb13737f998d5cf6f6ef5597",
+          "lock": "workflows/anti-goodhart-verification/releases/3.12.0-rc.1/versions.lock",
+          "lock_sha256": "2f8f2f6fa8ea650e84356b6e2b22d22fb460d49cba459745a7420e3a4f71b523",
+          "status": "validated"
+        },
+        "3.13.0-rc.1": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/workflow.yaml",
+          "descriptor_sha256": "db805e0537b4e038f6244778c1597e08cd8a08e74967a5bf9bd98df0c6f14518",
+          "lock": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/versions.lock",
+          "lock_sha256": "650ce05aca7f1654ffadcf53cabdcf3b17b718d5d7e3b265daa72ff54d4385d3",
           "status": "validated"
         }
       }
