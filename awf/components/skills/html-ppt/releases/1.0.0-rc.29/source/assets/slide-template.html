@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Speaker-First Adaptive Slide Scaffold</title>
+  <style>
+    :root {
+      --paper: #f6f5f0;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #475569;
+      --accent: #1e40af;
+      --teal: #0f766e;
+      --rose: #be123c;
+      --line: #cbd5e1;
+      --canvas-width: 1920px;
+      --canvas-height: 1080px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #1b2430;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    .slide {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      width: var(--canvas-width);
+      height: var(--canvas-height);
+      padding: 48px 84px;
+      overflow: hidden;
+      transform-origin: center center;
+      transform: translate(-50%, -50%) scale(1);
+      color: var(--ink);
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 32px;
+      font-weight: 750;
+      color: var(--accent);
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .beat-dots {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .beat-dot {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .beat-dot.is-current { background: var(--accent); }
+    .beat-dot.is-done { background: #93c5fd; border-color: #93c5fd; }
+
+    .slide-title {
+      font-size: 58px;
+      line-height: 1.18;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+    }
+
+    /* Progressive beat semantics: comparison & interactive slides set data-keep-past="full" */
+    .html-beat.is-future, .svg-beat.is-future {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .html-beat.is-past { opacity: 0.78; }
+    [data-keep-past="full"] .html-beat.is-past { opacity: 1; }
+
+    /* Spatial Archetype 1: Full-Stage Frameless Visual + Coordinate Callout Pins */
+    .full-stage {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.45fr 0.75fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    /* Spatial Archetype 2: Asymmetric Simultaneous Contrast Arena (A vs B) */
+    .contrast-arena {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    /* Spatial Archetype 3: 1-Beat Live Instrument Console (Controls + Simultaneous Gauges) */
+    .live-console {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Spatial Archetype 4: Two-Tier Causal Chain / Macromolecular Sheet */
+    .two-tier {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 1.15fr 0.85fr;
+      gap: 24px;
+    }
+
+    .stage-panel, .pole-muted, .pole-hero, .pin-card {
+      padding: 28px 32px;
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 18px;
+    }
+
+    .pole-muted { border-color: #cbd5e1; }
+    .pole-hero { border-color: var(--teal); border-width: 2.5px; }
+
+    .callout-pin {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: #e0e7ff;
+      color: var(--accent);
+      font-size: 32px;
+      font-weight: 800;
+    }
+
+    .pin-card p, .pole-muted p, .pole-hero p {
+      color: var(--ink);
+      font-size: 42px;
+      line-height: 1.38;
+      font-weight: 650;
+    }
+
+    .detail-trigger, .seg-btn {
+      align-self: flex-start;
+      padding: 10px 24px;
+      border-radius: 999px;
+      border: 2px solid var(--teal);
+      background: #f0fdfa;
+      color: var(--teal);
+      font-size: 32px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .detail-popover {
+      position: absolute;
+      inset: 90px 160px;
+      z-index: 40;
+      background: #ffffff;
+      border: 3px solid var(--accent);
+      border-radius: 24px;
+      padding: 44px 52px;
+      font-size: 36px;
+      line-height: 1.45;
+      box-shadow: 0 28px 80px rgba(15, 23, 42, 0.28);
+    }
+
+    .notes {
+      position: absolute;
+      inset: auto 84px 42px 84px;
+      z-index: 45;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 28px 34px;
+      border-radius: 18px;
+      font-size: 32px;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <section class="slide" id="slide" data-slide="01" data-topo-node="1.1" data-max-beat="2" data-keep-past="full">
+    <header class="page-header">
+      <span class="topo-breadcrumb">主线① 机理锚点 ▸ 1.1 按内容选用排版</span>
+      <div class="header-meta">
+        <div class="beat-dots" aria-label="讲述节拍指示">
+          <button type="button" class="beat-dot is-current" data-goto-beat="1" aria-label="第 1 步"></button>
+          <button type="button" class="beat-dot" data-goto-beat="2" aria-label="第 2 步"></button>
+        </div>
+        <span>01 / 28</span>
+      </div>
+    </header>
+
+    <h1 class="slide-title">内容结构决定空间排版与演讲节拍</h1>
+
+    <main class="contrast-arena">
+      <article class="pole-muted html-beat" data-beat="1">
+        <span class="callout-pin">同步基线</span>
+        <p>对比与交互参数页首拍同步显全貌，严禁装饰闪烁。</p>
+      </article>
+
+      <article class="pole-hero html-beat is-future" data-beat="2">
+        <span class="callout-pin">渐进落点</span>
+        <p>高密度推演进弹窗，页内文字保持大字号精炼。</p>
+        <button type="button" class="detail-trigger" data-detail-id="pop-01">+ 排版与节拍规范</button>
+        <template data-detail-id="pop-01">依讲述逻辑选用全舞台标注、对极并置、实时仪表盘或双层因果流；交互控钮页设 data-max-beat="1" 同步呈现全部受控指标。</template>
+      </article>
+    </main>
+
+    <div class="detail-popover" id="slide-detail-modal" hidden></div>
+    <aside class="notes" hidden>按方向键或点击右上角无字圆点切拍，按 S 键查看或隐藏口播讲稿。</aside>
+
+    <script>
+      (function () {
+        const slide = document.getElementById("slide");
+        const maxBeat = Number(slide.dataset.maxBeat || "1");
+        let curBeat = 1;
+        const syncBeats = () => {
+          slide.querySelectorAll(".html-beat, .svg-beat").forEach((el) => {
+            const b = Number(el.dataset.beat || "1");
+            el.classList.toggle("is-future", b > curBeat);
+            el.classList.toggle("is-past", b < curBeat);
+          });
+          slide.querySelectorAll(".beat-dot").forEach((dot) => {
+            const b = Number(dot.dataset.gotoBeat || "1");
+            dot.classList.toggle("is-current", b === curBeat);
+            dot.classList.toggle("is-done", b < curBeat);
+          });
+        };
+        slide.querySelectorAll(".beat-dot").forEach((dot) => {
+          dot.addEventListener("click", () => {
+            curBeat = Math.max(1, Math.min(maxBeat, Number(dot.dataset.gotoBeat || "1")));
+            syncBeats();
+          });
+        });
+        document.addEventListener("keydown", (ev) => {
+          if (ev.key === "ArrowDown" && curBeat < maxBeat) { curBeat += 1; syncBeats(); }
+          if (ev.key === "ArrowUp" && curBeat > 1) { curBeat -= 1; syncBeats(); }
+          if (ev.key === "s" || ev.key === "S") {
+            const notes = slide.querySelector(".notes");
+            if (notes) notes.hidden = !notes.hidden;
+          }
+        });
+        const modal = document.getElementById("slide-detail-modal");
+        slide.querySelectorAll(".detail-trigger").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const tpl = slide.querySelector(`template[data-detail-id="${btn.dataset.detailId}"]`);
+            if (tpl && modal) { modal.innerHTML = tpl.innerHTML; modal.hidden = false; }
+          });
+        });
+        const fit = () => {
+          const sc = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+          slide.style.transform = `translate(-50%, -50%) scale(${sc.toFixed(5)})`;
+        };
+        window.addEventListener("resize", fit, { passive: true });
+        syncBeats();
+        fit();
+      })();
+    </script>
+  </section>
+</body>
+</html>

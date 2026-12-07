@@ -30,7 +30,7 @@ def _has_full_formal_toolchain() -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.13.0-rc.1 --self-test")
+    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.14.0-rc.2 --self-test")
     args = parser.parse_args()
 
     errors = []
@@ -162,6 +162,13 @@ def main() -> int:
         "skill.html-ppt": "1.0.0-rc.28",
         "tool.awf-repository-verifier": "1.0.0-rc.4"
     },
+    "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/versions.lock": {
+        "skill.adaptive-interactive-tutor": "1.0.0-rc.41",
+        "skill.anti-goodhart-verification": "3.8.0-rc.1",
+        "skill.design-anti-goodhart": "1.0.0-rc.27",
+        "skill.html-ppt": "1.0.0-rc.29",
+        "tool.awf-repository-verifier": "1.0.0-rc.4"
+    },
     "awf/workflows/anti-goodhart-verification/releases/3.10.0-rc.1/versions.lock": {
         "skill.anti-goodhart-verification": "3.10.0-rc.1",
         "skill.manage-agent-workflows": "1.0.2",
@@ -181,6 +188,16 @@ def main() -> int:
         "skill.anti-goodhart-verification": "3.13.0-rc.1",
         "skill.manage-agent-workflows": "1.0.2",
         "tool.awf-repository-verifier": "1.0.0-rc.9"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/versions.lock": {
+        "skill.anti-goodhart-verification": "3.14.0-rc.1",
+        "skill.manage-agent-workflows": "1.0.2",
+        "tool.awf-repository-verifier": "1.0.0-rc.10"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/versions.lock": {
+        "skill.anti-goodhart-verification": "3.14.0-rc.2",
+        "skill.manage-agent-workflows": "1.0.2",
+        "tool.awf-repository-verifier": "1.0.0-rc.10"
     },
     "awf/workflows/anti-goodhart-verification/releases/3.7.0-rc.8/versions.lock": {
         "skill.anti-goodhart-verification": "3.7.0-rc.8",
@@ -264,6 +281,11 @@ def main() -> int:
     },
     "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.26/versions.lock": {
         "skill.design-anti-goodhart": "1.0.0-rc.26",
+        "skill.anti-goodhart-verification": "3.8.0-rc.1",
+        "tool.awf-repository-verifier": "1.0.0-rc.4"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock": {
+        "skill.design-anti-goodhart": "1.0.0-rc.27",
         "skill.anti-goodhart-verification": "3.8.0-rc.1",
         "tool.awf-repository-verifier": "1.0.0-rc.4"
     },
@@ -354,6 +376,12 @@ def main() -> int:
         "skill.anti-goodhart-verification": "3.8.0-rc.1",
         "tool.awf-repository-verifier": "1.0.0-rc.4"
     },
+    "awf/workflows/html-ppt/releases/1.0.0-rc.26/versions.lock": {
+        "skill.html-ppt": "1.0.0-rc.29",
+        "skill.design-anti-goodhart": "1.0.0-rc.27",
+        "skill.anti-goodhart-verification": "3.8.0-rc.1",
+        "tool.awf-repository-verifier": "1.0.0-rc.4"
+    },
     "awf/workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock": {
         "skill.build-scientific-docx": "1.0.0-rc.12",
         "skill.edit-scientific-article": "1.0.0-rc.10"
@@ -390,35 +418,35 @@ def main() -> int:
             if re.search(r"BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}", text):
                 errors.append(f"credential pattern: {path.relative_to(ROOT)}")
 
-    design_dir = ROOT / "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.26/source"
+    design_dir = ROOT / "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source"
     design_script = design_dir / "scripts/awf_design_anti_goodhart_gates.py"
     design_ev = design_dir / "design_tests/test_evidence.py"
-    public_route = ROOT / "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.26/source/test_public_route.py"
-    html_dir = ROOT / "awf/components/skills/html-ppt/releases/1.0.0-rc.28/source"
+    public_route = ROOT / "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/source/test_public_route.py"
+    html_dir = ROOT / "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source"
     html_ppt_script = html_dir / "scripts/audit_single_slide_step.py"
     guard38_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
-    guard313_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.13.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
+    guard314_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py"
 
     suites = [
-        ("DesignAG 1.0.0-rc.26 18-Gate self-test", [sys.executable, "-B", str(design_script), "--self-test"]),
-        ("DesignAG 1.0.0-rc.26 recursive self-hosting audit", [sys.executable, "-B", str(design_script), "--audit-self"]),
-        ("DesignAG 1.0.0-rc.26 adversarial evidence suite", [sys.executable, "-B", str(design_ev)]),
-        ("DesignAG 1.0.0-rc.26 + HTML-PPT 1.0.0-rc.28 public route", [sys.executable, "-B", str(public_route)]),
-        ("HTML-PPT 1.0.0-rc.28 Tri-Mode 24-Check self-test", [sys.executable, "-B", str(html_ppt_script), "--self-test"]),
+        ("DesignAG 1.0.0-rc.27 18-Gate self-test", [sys.executable, "-B", str(design_script), "--self-test"]),
+        ("DesignAG 1.0.0-rc.27 recursive self-hosting audit", [sys.executable, "-B", str(design_script), "--audit-self"]),
+        ("DesignAG 1.0.0-rc.27 adversarial evidence suite", [sys.executable, "-B", str(design_ev)]),
+        ("DesignAG 1.0.0-rc.27 + HTML-PPT 1.0.0-rc.29 public route", [sys.executable, "-B", str(public_route)]),
+        ("HTML-PPT 1.0.0-rc.29 Tri-Mode self-test", [sys.executable, "-B", str(html_ppt_script), "--self-test"]),
     ]
     for t_py in sorted((html_dir / "tests").glob("test_*.py")):
         suites.append((f"HTML-PPT test {t_py.name}", [sys.executable, "-B", str(t_py)]))
     suites.extend([
         ("AWF Guard 3.8.0-rc.1 14-Slot x 80-Subcheck self-test", [sys.executable, "-B", str(guard38_script), "--self-test"]),
         ("AWF Guard 3.8.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard38_script), "--audit-self"]),
-        ("AWF Guard 3.13.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard313_script), "--audit-self"]),
+        ("AWF Guard 3.14.0-rc.2 recursive self-hosting audit", [sys.executable, "-B", str(guard314_script), "--audit-self"]),
     ])
 
     has_formal = _has_full_formal_toolchain()
     if args.require_formal_provers and not has_formal:
         errors.append("Formal toolchain (Pint/Z3/RDKit/Arb/Hypothesis/Lean 4/KeYmaera X) missing under --require-formal-provers")
     elif has_formal:
-        suites.append(("AWF Guard 3.13.0-rc.1 14-Slot x 100-Subcheck formal self-test", [sys.executable, "-B", str(guard313_script), "--self-test"]))
+        suites.append(("AWF Guard 3.14.0-rc.2 14-Slot x 103-Subcheck formal self-test", [sys.executable, "-B", str(guard314_script), "--self-test"]))
 
     for label, cmd in suites:
         proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
@@ -430,10 +458,10 @@ def main() -> int:
         print("\n".join(errors))
         return 1
 
-    formal_note = "100-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.13 AST dogfood verified (external Lean4/KeYmaeraX optional)"
+    formal_note = "103-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.14 AST dogfood verified (external Lean4/KeYmaeraX optional)"
     print(
         f"PASS: {len(manifest['files'])} files verified; "
-        f"AWF HTML-PPT 1.0.0-rc.28 + AWF DesignAG 1.0.0-rc.26 + AWF Tutor 1.0.0-rc.40 + AWF Guard 3.13.0-rc.1 ({formal_note}) + SciWord + FigPPT closure verified"
+        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({formal_note}) + SciWord + FigPPT closure verified"
     )
     return 0
 

@@ -5,25 +5,25 @@
       "descriptor": "components/skills/design-anti-goodhart/component.yaml",
       "id": "skill.design-anti-goodhart",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.26"
+      "latest_release": "1.0.0-rc.27"
     },
     {
       "descriptor": "components/skills/anti-goodhart-verification/component.yaml",
       "id": "skill.anti-goodhart-verification",
       "kind": "skill",
-      "latest_release": "3.13.0-rc.1"
+      "latest_release": "3.14.0-rc.2"
     },
     {
       "descriptor": "components/skills/adaptive-interactive-tutor/component.yaml",
       "id": "skill.adaptive-interactive-tutor",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.40"
+      "latest_release": "1.0.0-rc.41"
     },
     {
       "descriptor": "components/skills/html-ppt/component.yaml",
       "id": "skill.html-ppt",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.28"
+      "latest_release": "1.0.0-rc.29"
     },
     {
       "descriptor": "components/skills/edit-scientific-article/component.yaml",
@@ -63,10 +63,10 @@
         "PPT防偷懒",
         "design-anti-goodhart"
       ],
-      "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.26/workflow.yaml",
-      "descriptor_sha256": "4493dcf1f38039ef9808cbee8bae385666d648bcab5e6579fac7078edbc3d6a0",
-      "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.26/versions.lock",
-      "lock_sha256": "d9be5d01a32a1308d453ba4441d37163d2547cd0e3b1177366d13a69d9bb6b64",
+      "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/workflow.yaml",
+      "descriptor_sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b",
+      "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock",
+      "lock_sha256": "d5b5295e95fc1e9d4b322e362619ac2bcabcf5887ea5c8a29ce7583a83089924",
       "status": "validated",
       "releases": {
         "1.0.0-rc.13": {
@@ -166,6 +166,13 @@
           "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.26/versions.lock",
           "lock_sha256": "d9be5d01a32a1308d453ba4441d37163d2547cd0e3b1177366d13a69d9bb6b64",
           "status": "validated"
+        },
+        "1.0.0-rc.27": {
+          "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/workflow.yaml",
+          "descriptor_sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b",
+          "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock",
+          "lock_sha256": "d5b5295e95fc1e9d4b322e362619ac2bcabcf5887ea5c8a29ce7583a83089924",
+          "status": "validated"
         }
       }
     },
@@ -191,13 +198,16 @@
         "门禁",
         "防伪门禁",
         "七重门禁",
+        "番茄",
+        "番茄开工",
+        "pomo",
         "scientific-atom",
         "atomic-capsule"
       ],
-      "descriptor": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/workflow.yaml",
-      "descriptor_sha256": "db805e0537b4e038f6244778c1597e08cd8a08e74967a5bf9bd98df0c6f14518",
-      "lock": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/versions.lock",
-      "lock_sha256": "650ce05aca7f1654ffadcf53cabdcf3b17b718d5d7e3b265daa72ff54d4385d3",
+      "descriptor": "workflows/anti-goodhart-verification/releases/3.14.0-rc.2/workflow.yaml",
+      "descriptor_sha256": "0171f63d5854da2a62e27555e5a8ce8f7b3d7bb4b362794b9946bd4880012c2e",
+      "lock": "workflows/anti-goodhart-verification/releases/3.14.0-rc.2/versions.lock",
+      "lock_sha256": "13596f1a5384c782f0c5042c5e46de37d7067cdd27cc9c25f0b940e7a5f71471",
       "status": "validated",
       "releases": {
         "3.7.0-rc.8": {
@@ -248,6 +258,20 @@
           "lock": "workflows/anti-goodhart-verification/releases/3.13.0-rc.1/versions.lock",
           "lock_sha256": "650ce05aca7f1654ffadcf53cabdcf3b17b718d5d7e3b265daa72ff54d4385d3",
           "status": "validated"
+        },
+        "3.14.0-rc.1": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.14.0-rc.1/workflow.yaml",
+          "descriptor_sha256": "3889eb10632a40f10a754c648676188ff5099139331d8c56b07136fbd0e2f482",
+          "lock": "workflows/anti-goodhart-verification/releases/3.14.0-rc.1/versions.lock",
+          "lock_sha256": "b0f851b912af3a9eda62258bbb284aabab8d05d80fb43d398a8228ab09052a3f",
+          "status": "validated"
+        },
+        "3.14.0-rc.2": {
+          "descriptor": "workflows/anti-goodhart-verification/releases/3.14.0-rc.2/workflow.yaml",
+          "descriptor_sha256": "0171f63d5854da2a62e27555e5a8ce8f7b3d7bb4b362794b9946bd4880012c2e",
+          "lock": "workflows/anti-goodhart-verification/releases/3.14.0-rc.2/versions.lock",
+          "lock_sha256": "13596f1a5384c782f0c5042c5e46de37d7067cdd27cc9c25f0b940e7a5f71471",
+          "status": "validated"
         }
       }
     },
@@ -287,10 +311,10 @@
         "grill-driven-design",
         "GDD"
       ],
-      "descriptor": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.40/workflow.yaml",
-      "descriptor_sha256": "cab5797481b68977de00263b0d2e4b56ae627fdbcb21de34537ea1675079c5fa",
-      "lock": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.40/versions.lock",
-      "lock_sha256": "828305b7610df8805db31cb8cae3b3460fb0e6e411b62d77507abba07c2188e4",
+      "descriptor": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/workflow.yaml",
+      "descriptor_sha256": "7220b44ba37e404590c3a762ff37cb5fcc9c99ccabf3117daaf7e637180a1120",
+      "lock": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/versions.lock",
+      "lock_sha256": "6b500ab66873254dc1265dc44b9d471cb3d5dc74eaf0be0217ea7fdca514a2be",
       "status": "validated",
       "releases": {
         "1.0.0-rc.26": {
@@ -397,6 +421,13 @@
           "lock": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.40/versions.lock",
           "lock_sha256": "828305b7610df8805db31cb8cae3b3460fb0e6e411b62d77507abba07c2188e4",
           "status": "validated"
+        },
+        "1.0.0-rc.41": {
+          "descriptor": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/workflow.yaml",
+          "descriptor_sha256": "7220b44ba37e404590c3a762ff37cb5fcc9c99ccabf3117daaf7e637180a1120",
+          "lock": "workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/versions.lock",
+          "lock_sha256": "6b500ab66873254dc1265dc44b9d471cb3d5dc74eaf0be0217ea7fdca514a2be",
+          "status": "validated"
         }
       }
     },
@@ -416,10 +447,10 @@
         "html-ppt-v2",
         "html-ppt-v3"
       ],
-      "descriptor": "workflows/html-ppt/releases/1.0.0-rc.25/workflow.yaml",
-      "descriptor_sha256": "daef739a75747b643025567a9f00330f1beb9eb8eddb47f53265a5454a157327",
-      "lock": "workflows/html-ppt/releases/1.0.0-rc.25/versions.lock",
-      "lock_sha256": "14026cfe1c4c580f164c529a06f538c9dfb0dabc0046e8e58fdf55cd4b93cb78",
+      "descriptor": "workflows/html-ppt/releases/1.0.0-rc.26/workflow.yaml",
+      "descriptor_sha256": "518f0fb35de677ca3d757e1406ef12a9b18af0841aab3c6086ad552cb7b813eb",
+      "lock": "workflows/html-ppt/releases/1.0.0-rc.26/versions.lock",
+      "lock_sha256": "652a4bc3be5702943a503a2eb49a6b25cb3cda60f0e187e7ff267a6e769f49e6",
       "status": "validated",
       "releases": {
         "1.0.0-rc.12": {
@@ -518,6 +549,13 @@
           "descriptor_sha256": "daef739a75747b643025567a9f00330f1beb9eb8eddb47f53265a5454a157327",
           "lock": "workflows/html-ppt/releases/1.0.0-rc.25/versions.lock",
           "lock_sha256": "14026cfe1c4c580f164c529a06f538c9dfb0dabc0046e8e58fdf55cd4b93cb78",
+          "status": "validated"
+        },
+        "1.0.0-rc.26": {
+          "descriptor": "workflows/html-ppt/releases/1.0.0-rc.26/workflow.yaml",
+          "descriptor_sha256": "518f0fb35de677ca3d757e1406ef12a9b18af0841aab3c6086ad552cb7b813eb",
+          "lock": "workflows/html-ppt/releases/1.0.0-rc.26/versions.lock",
+          "lock_sha256": "652a4bc3be5702943a503a2eb49a6b25cb3cda60f0e187e7ff267a6e769f49e6",
           "status": "validated"
         }
       }

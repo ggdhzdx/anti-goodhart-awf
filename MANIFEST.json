@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "workflows": {
-    "design-anti-goodhart": "1.0.0-rc.26",
-    "anti-goodhart-verification": "3.13.0-rc.1",
-    "adaptive-interactive-tutor": "1.0.0-rc.40",
-    "html-ppt": "1.0.0-rc.25",
+    "design-anti-goodhart": "1.0.0-rc.27",
+    "anti-goodhart-verification": "3.14.0-rc.2",
+    "adaptive-interactive-tutor": "1.0.0-rc.41",
+    "html-ppt": "1.0.0-rc.26",
     "scientific-report-authoring": "1.0.0-rc.13",
     "editable-figure-pptx": "1.0.0-rc.2"
   },
   "locked_skills": {
-    "design-anti-goodhart": "1.0.0-rc.26",
-    "anti-goodhart-verification": "3.13.0-rc.1",
-    "adaptive-interactive-tutor": "1.0.0-rc.40",
-    "html-ppt": "1.0.0-rc.28",
+    "design-anti-goodhart": "1.0.0-rc.27",
+    "anti-goodhart-verification": "3.14.0-rc.2",
+    "adaptive-interactive-tutor": "1.0.0-rc.41",
+    "html-ppt": "1.0.0-rc.29",
     "edit-scientific-article": "1.0.0-rc.10",
     "build-scientific-docx": "1.0.0-rc.12",
     "build-editable-figure-pptx": "1.0.0-rc.2"
@@ -26,6 +26,354 @@
       "bytes": 53,
       "sha256": "bf7fb42f3d344a06eeb94570e493063150137120a7a51a80fc9b615b04ce599b"
     },
+    ".hypothesis/.gitignore": {
+      "bytes": 429,
+      "sha256": "41e7ed0dbc23047cfa33374b5909f7b3c7875663fec73abdd23a22518567754a"
+    },
+    ".hypothesis/constants/02002640dec32866": {
+      "bytes": 666,
+      "sha256": "67c561d90783b9b7c291b0e08b00e8f3d89000c479f585366310c86a8fe7392e"
+    },
+    ".hypothesis/constants/03adf8a157d90e5a": {
+      "bytes": 566,
+      "sha256": "a4c14b6b9b536a412d904b32341a6312eb17fb6fa913c9702aa4fa8d5baae34d"
+    },
+    ".hypothesis/constants/05cf72ece66217fa": {
+      "bytes": 6390,
+      "sha256": "603e41ecd3c579b1a49432c63453b6c6bfab85ee2b7020b099e0e7ec68099322"
+    },
+    ".hypothesis/constants/0a5c20fe33fba185": {
+      "bytes": 988,
+      "sha256": "87fd4a922a847bc6759907562eb89d8fe1548d2e81f143b233171e4f73181d6b"
+    },
+    ".hypothesis/constants/13a4f99502f0a715": {
+      "bytes": 2009,
+      "sha256": "5288aed8af0689971aa288c8b8b61376ff0f2818b4ea4d5658432b26b48c6581"
+    },
+    ".hypothesis/constants/15814db820cebf36": {
+      "bytes": 1607,
+      "sha256": "02c0d342f53dffb27611b9065e65fdde0207120da313dc1fb6101ef17b31585d"
+    },
+    ".hypothesis/constants/17420f5f3d37c27d": {
+      "bytes": 792,
+      "sha256": "cd3af478dea3feb05f5a5565ba05dee54821da23e8490c0b0c2063657fe7ab2d"
+    },
+    ".hypothesis/constants/19de8180969dac00": {
+      "bytes": 490,
+      "sha256": "972cd4f784fa2c9c0fa1fcf31056b7e4d79c495087b212108db6494cd86d2203"
+    },
+    ".hypothesis/constants/1a9154311a44eace": {
+      "bytes": 1402,
+      "sha256": "583be4f9ae90a15bb9af70a5988898b372f1f4d4266c824c5c27094f3da2670f"
+    },
+    ".hypothesis/constants/24338757bd592d54": {
+      "bytes": 277,
+      "sha256": "665b3627cdcaa3b0f77b12c0dda7a9845ea71a8a81fedc263fea14109063e981"
+    },
+    ".hypothesis/constants/25471783bbdbc778": {
+      "bytes": 613,
+      "sha256": "e9b6c4cc3f1e7be069c226beb158980d63356f91876ad7630e40c7d3c03f3343"
+    },
+    ".hypothesis/constants/25939809fd9d39cc": {
+      "bytes": 340,
+      "sha256": "d29636843cae450358cfe1620d943c9c6e48fbeedc0d86ce4853ea0d9c555436"
+    },
+    ".hypothesis/constants/2a240baf902997fe": {
+      "bytes": 986,
+      "sha256": "5060067a006f563f8c62d1d92fd62bf673e3a2e4106706939d6061ce61328fd3"
+    },
+    ".hypothesis/constants/2b654de88dd0c623": {
+      "bytes": 415,
+      "sha256": "c797486dfd5e1b52af6f9fec08b93b4cfedca940a8767a2d6dc0458d19ceec8f"
+    },
+    ".hypothesis/constants/2ce69e2832403bd3": {
+      "bytes": 1659,
+      "sha256": "1890e5f1f2e232be3e1dfe25685eff8664f89827b688dda3087efb2ff0801a1c"
+    },
+    ".hypothesis/constants/2e93fe997ab9dd4f": {
+      "bytes": 742,
+      "sha256": "783931c54a11a87ad86339d06854f22e9049632f1827f7031029e1dbfe9bbcd5"
+    },
+    ".hypothesis/constants/2f1fb2de10f98ce0": {
+      "bytes": 387,
+      "sha256": "77194df6bd79d55d6132a21dea4527c28c5740a0d5e3958d76d169a1ebfa03e3"
+    },
+    ".hypothesis/constants/383d3b43c781e004": {
+      "bytes": 235,
+      "sha256": "745572ee427b1e1351eef669d8f2e1487c82e4f6f36d8988eb5d7540d0235c90"
+    },
+    ".hypothesis/constants/3e2938a5b4eabaf8": {
+      "bytes": 894,
+      "sha256": "727a163e6214bdbd056e591f366a665dc20f428f959eeba3a7fa4e54f24c0be6"
+    },
+    ".hypothesis/constants/478c90e01298c361": {
+      "bytes": 630,
+      "sha256": "8666e5f0de7d705f4cb61ef28630d52ee1cc1939eb9578a593c855c1ab95eaee"
+    },
+    ".hypothesis/constants/47ff24680785f291": {
+      "bytes": 509,
+      "sha256": "489fd1286f0bcfdf64b0615721fb20b232aa3b8ed4acb929af23315492caccbb"
+    },
+    ".hypothesis/constants/487834d7607372e6": {
+      "bytes": 461,
+      "sha256": "1e54c51066535493ad7574dfaee403f7b80e94a72e30c378b3a11755d0c23a9c"
+    },
+    ".hypothesis/constants/4ed68a31438701df": {
+      "bytes": 236,
+      "sha256": "1c365acb5564d89bc0e2c9bd223910e8c8e8cb0a7464c8c8da049e22875fd05a"
+    },
+    ".hypothesis/constants/553bb68600df0186": {
+      "bytes": 829,
+      "sha256": "6750d807ba63706cce2ceebe265c141ee326ea4a9bd7cec0d474231dd078c407"
+    },
+    ".hypothesis/constants/5b77cc2165d1a176": {
+      "bytes": 621,
+      "sha256": "93ef2a380eed97025e2190739feb93a90c0221ff341f7919b23cc77631d14f10"
+    },
+    ".hypothesis/constants/5c7a67b98879cf1e": {
+      "bytes": 1578,
+      "sha256": "ef535a3c286255fdafb47dcdb3f4dd5b11f8a50e634f7b16e9ce52660a5135b8"
+    },
+    ".hypothesis/constants/6311e6b6d7117399": {
+      "bytes": 1358,
+      "sha256": "eb1dff4aceab863391f3a425ef788a0e1af0f500794494f818dd16e7837eb0ec"
+    },
+    ".hypothesis/constants/632fa6e953322526": {
+      "bytes": 704,
+      "sha256": "eff0692a64102f1de21e5626286dc0a2ec586c4b47bf1b9c6364eb94640f2c91"
+    },
+    ".hypothesis/constants/6c4cffb0f18bd094": {
+      "bytes": 258,
+      "sha256": "c9f10323a57b29fd6a1e6b48141eb44ae27fc78b677440996a6239ac2e123590"
+    },
+    ".hypothesis/constants/72c8b8215305a40c": {
+      "bytes": 642,
+      "sha256": "31527c1ad08724ebe5d7d5ec4b50083ec3fac6a6356c2f684acad2dbc766d61c"
+    },
+    ".hypothesis/constants/76bd016d9a397f8d": {
+      "bytes": 932,
+      "sha256": "8a431273248956c5f18a7b547f6dc7fe6078e59307eb2d14506c8b38662ec5bb"
+    },
+    ".hypothesis/constants/7951d7698f033819": {
+      "bytes": 1150,
+      "sha256": "d7de6bcd0e4c0dc7587d32b225d8a6fbf2102e3297612a2f6e161171f9c0d1d7"
+    },
+    ".hypothesis/constants/7e3c9d886639acfd": {
+      "bytes": 604,
+      "sha256": "b2bdd6b553e6a698c2dc56c4306bbbdec0406804f2b5af0fc83eab962b47e6cd"
+    },
+    ".hypothesis/constants/7e559942db2dded5": {
+      "bytes": 290,
+      "sha256": "07ca1a3dd8de5aa6358e66cb30126ab268b10dc6e15a1bf3d9d1b73dee1cacdc"
+    },
+    ".hypothesis/constants/83b84f3544fc9f7d": {
+      "bytes": 1537,
+      "sha256": "bca8e47463892ba7a753c1fc1bafbebab67976ef44e30cbcc30976090b8d430f"
+    },
+    ".hypothesis/constants/842efee076190b11": {
+      "bytes": 1139,
+      "sha256": "5c85b860ea338f070584483e59a0bc21df7a4c052a38b4427fee685c633bc058"
+    },
+    ".hypothesis/constants/85f8776bbc1fa6b3": {
+      "bytes": 975,
+      "sha256": "5792a7e362e3410fc1e5b4771f2a0761f53984ec2ca0dc1565597cc23ca02a73"
+    },
+    ".hypothesis/constants/866917f1725b48a6": {
+      "bytes": 210,
+      "sha256": "54fa5da1bc5322159593568517dcd2d3b45491b56c038709cdeec6bda239dfe4"
+    },
+    ".hypothesis/constants/890cbb753bce05ea": {
+      "bytes": 798,
+      "sha256": "6062d445a39a40f0f47ad22aa0cb781ba39db1b933ba4a85a50a026e7a02e4f8"
+    },
+    ".hypothesis/constants/94a4fbdecfc27b9d": {
+      "bytes": 578,
+      "sha256": "06624e1acd89a711d1bdc0f96476961041205ec62739a302e52284c2097ab3a4"
+    },
+    ".hypothesis/constants/956d0e0c36eb25f5": {
+      "bytes": 316,
+      "sha256": "21c0314e257f55243a2b1e4f3c8bd397a58948ea8e66509610bd8ee5cb0dc5f8"
+    },
+    ".hypothesis/constants/9db03f312d17e80a": {
+      "bytes": 1067,
+      "sha256": "b554e5000786c393f66755230b4bbbe3eaa879c24a3dddc882d78380298cb843"
+    },
+    ".hypothesis/constants/9e5a0b14932ef243": {
+      "bytes": 429,
+      "sha256": "2ac8943ce853f3f66d74d50fd18c453985e63480ec2d486d7df6aa402ca7ea06"
+    },
+    ".hypothesis/constants/a04b6141f41b1035": {
+      "bytes": 616,
+      "sha256": "4b1818e8d5d0ede0f5c060a5bf836841e01df4f82af1957c0bda613f1c06b028"
+    },
+    ".hypothesis/constants/a61810f3be075e77": {
+      "bytes": 412,
+      "sha256": "df1ca36e4dde00b2403c2af728f0e83a32753a794f6df3346d06d2a5e0f54a98"
+    },
+    ".hypothesis/constants/a8a181cf8baa88b5": {
+      "bytes": 1067,
+      "sha256": "4334bfae69539bf9aa3d25dfd3e5748a684e2b2719bef2e322c7caa3d653bcde"
+    },
+    ".hypothesis/constants/b2f1546a32ad3a45": {
+      "bytes": 220,
+      "sha256": "adc768e169dcf8f2d6821667875aac2eb6b6ee13e30c00e0105932061d268d56"
+    },
+    ".hypothesis/constants/b3ffcc884c9daa1e": {
+      "bytes": 489,
+      "sha256": "3dc58f7698d51112464a26dfb8f0a32a0725d2837c30ee4ea87ab2ae3d0c1261"
+    },
+    ".hypothesis/constants/b4789959947e6890": {
+      "bytes": 806,
+      "sha256": "44c7c991ef87c9370381150b49c7646f7855019e3d3973753894f89168125939"
+    },
+    ".hypothesis/constants/b54c3477433b46b3": {
+      "bytes": 1020,
+      "sha256": "a10e370d54054eb91ecb6db269ecdd1537b72bb5fb50b103a88fb68f6ab2e2d0"
+    },
+    ".hypothesis/constants/bc6777b580b84bdb": {
+      "bytes": 208,
+      "sha256": "610b94d8897b13138235e8d805bc59b359941140c156e2e63e79c1f065eed71c"
+    },
+    ".hypothesis/constants/bdd77fd7da2510f9": {
+      "bytes": 961,
+      "sha256": "27ed831e2ee0879ec39c18d9e4d8e70c0dc2aa1b44ccdbf4116b8d19e6a33a0a"
+    },
+    ".hypothesis/constants/bf93784a5bb087aa": {
+      "bytes": 513,
+      "sha256": "73e6e909465eecd23175da0546c4a34ecc9b08e39f6c0ed9e19925258f5fd555"
+    },
+    ".hypothesis/constants/c041b304a4bc2d78": {
+      "bytes": 1705,
+      "sha256": "3e0824692363ba6be7c1cc46ae654541c4980d9ca080cc79413a583899a42d90"
+    },
+    ".hypothesis/constants/c11e4d2b1742e270": {
+      "bytes": 253,
+      "sha256": "2a201446d4a57b1b4149db053a706f13000e45c17a8cdb5eeda83c0dfe421fa4"
+    },
+    ".hypothesis/constants/c33ff0821695f5c0": {
+      "bytes": 930,
+      "sha256": "39331aeb9ba72ee92c4f66a16642b72a30ea835f1ee81439f349aa039b3f0ca4"
+    },
+    ".hypothesis/constants/c4bef560823f755b": {
+      "bytes": 410,
+      "sha256": "0a0f0bdd06d0d59783637edbe0e168395dacb5172933fdf99019ae6cbdf90ba3"
+    },
+    ".hypothesis/constants/c8936cb3b279ecfb": {
+      "bytes": 1592,
+      "sha256": "f127761bfe1110be9037dfed27bbaa71f95c4604cbeec67fdb114c94d4978070"
+    },
+    ".hypothesis/constants/cc14c7dca6c18433": {
+      "bytes": 301,
+      "sha256": "0cc9f356e33e7ea5fe3a4585030f755a70f6dbc5737e8d8605a8caebc329cc57"
+    },
+    ".hypothesis/constants/cd58644cb0a5725e": {
+      "bytes": 394,
+      "sha256": "d970f6c77c2322b866a3df7c2df5765989762eccb163a224c01e554b23d1848a"
+    },
+    ".hypothesis/constants/cfd342f38841e05a": {
+      "bytes": 373,
+      "sha256": "03fb46c31fe31ad6cb1517ad0d843e76331e80532af942280f3121059d473056"
+    },
+    ".hypothesis/constants/d0d5e584dd240bff": {
+      "bytes": 244,
+      "sha256": "156f4089957bb037a5a3c8c447b1d4e5f3ca5c3b6a219ad9bbf8e8221041860d"
+    },
+    ".hypothesis/constants/d746980ce01267f0": {
+      "bytes": 713,
+      "sha256": "e870a3e2559bd5234482bac5c8762d1578748581103b250b503ce3f45e72f9ea"
+    },
+    ".hypothesis/constants/d93ebe80fb970acd": {
+      "bytes": 733,
+      "sha256": "e4e555285850b4d4d3ffe105ab400f25af9d2db019cc8cfdf46ab8333aae1afe"
+    },
+    ".hypothesis/constants/d96a6d21bba47a78": {
+      "bytes": 420,
+      "sha256": "22d7586a504fc589de38863c66593974715a9ef25081ffcc0f4f16a59434ed53"
+    },
+    ".hypothesis/constants/d98d90014a466dd8": {
+      "bytes": 1570,
+      "sha256": "4654a8909dc7ccb71e520618030508a3df56cb6f0bf53deb47db773486a40c0d"
+    },
+    ".hypothesis/constants/d98fe6afd887c992": {
+      "bytes": 333,
+      "sha256": "c04775e47ddd38cc9a2135c8fd4f2ca245495c1f1b7ba7bc11914d775969dbfa"
+    },
+    ".hypothesis/constants/d9d7a75b19a980fc": {
+      "bytes": 548,
+      "sha256": "042d61148ac2b10274a467499539b7ffdb8ee310dbc6c868570f339abbc9b5e6"
+    },
+    ".hypothesis/constants/dae333ec88a26bda": {
+      "bytes": 703,
+      "sha256": "7a372a76ef7217635ad8c76e95498d25682b4725b64f25457fbf712fd07be137"
+    },
+    ".hypothesis/constants/dc30d06c5bf3ad57": {
+      "bytes": 1706,
+      "sha256": "d6d0500c32b749b7fa2fa0aaba9143aa7392ed23380d1a9fdfe4a15ce2d6d7cf"
+    },
+    ".hypothesis/constants/ddc2c4bbd78066a7": {
+      "bytes": 1292,
+      "sha256": "66f5d7f31f70bbe77bd3347dada842cf06e632594e4cc3b7448a2f0e3ffbf639"
+    },
+    ".hypothesis/constants/e0e9a6e11bf19f9d": {
+      "bytes": 625,
+      "sha256": "e90c281dded7c6a9fc64e34dd42647488c084c928cdc5414ec03f9ba595275d5"
+    },
+    ".hypothesis/constants/e23e6c55b6243c10": {
+      "bytes": 991,
+      "sha256": "1e3c76f009ad8beff272711ec1d1d44999297df2b360e9540d374e70cf4e9fb7"
+    },
+    ".hypothesis/constants/e6bd994da7c22e51": {
+      "bytes": 224,
+      "sha256": "2d36c354808107180dec60d88a68402f8632a6dbd18b9ff4280a707180d81ffe"
+    },
+    ".hypothesis/constants/e715509ad26f30cb": {
+      "bytes": 334,
+      "sha256": "0a8b9862ec3b4e93f3c84855c984faceb770c1c389b38274d20aeee314bef299"
+    },
+    ".hypothesis/constants/e8cc30d4d8538d36": {
+      "bytes": 638,
+      "sha256": "0b21afc28fd1c2ec5714fc88a3a0ee01a5067b1cdac874a6491124331cc83540"
+    },
+    ".hypothesis/constants/eb5a37ea37804bcb": {
+      "bytes": 271,
+      "sha256": "f41dee66459e3acf20556d328d5c9115a36ee1a5917a66ff91f749728e243719"
+    },
+    ".hypothesis/constants/edc5ce21a3108c50": {
+      "bytes": 687,
+      "sha256": "7af494ad9656b20644519e3a56de1afa9fa870d1056ec1064308da7db22f5897"
+    },
+    ".hypothesis/constants/eea69e7bfdadbd15": {
+      "bytes": 781,
+      "sha256": "c3a0732de64dfc86778b572a87826b3f27892f8782c5455162d4f71354e3a13d"
+    },
+    ".hypothesis/constants/ef73f7b93fbf866f": {
+      "bytes": 1295,
+      "sha256": "743200e6e83c273dea4538dcaec84eeea91662097601df6f30556a03232c8970"
+    },
+    ".hypothesis/constants/eff007ef04d74a21": {
+      "bytes": 303,
+      "sha256": "1b36a7e72002a130d62de1a071f153daa75a45438cffb4fbdfad8461feb82b4c"
+    },
+    ".hypothesis/constants/f0f40ca8ac1a6d16": {
+      "bytes": 625,
+      "sha256": "da6c5af05a59bcc0850de3f618db49af09aeb38eb3fe2fa51adbac7cf55a9913"
+    },
+    ".hypothesis/constants/f773eac2a52b2112": {
+      "bytes": 615,
+      "sha256": "6d2fb501e2c2d9bd36ae79a9f170ba2cabb2a93f6febe88f7abf6d606de78bf8"
+    },
+    ".hypothesis/constants/f87cfefd0e5c8e83": {
+      "bytes": 240,
+      "sha256": "1b0c68ff4b544b6766b769221a60dc7234ad9aa5587cc4bc48fefeb19b4f3d1f"
+    },
+    ".hypothesis/constants/f91959d5e62adece": {
+      "bytes": 858,
+      "sha256": "c4fbda4d37e4c3173b8e3ed8b53f9159acd7fa33d1f8d62c94afb696b37a854d"
+    },
+    ".hypothesis/constants/fb04aa4266a824e7": {
+      "bytes": 952,
+      "sha256": "d978f566a0b2fc9f7e64bc74a88cbafd93b55cbe4cbc0a237e20f92fa80a2325"
+    },
     "LICENSE": {
       "bytes": 1064,
       "sha256": "83f14088c9267068b0ef1a007b0f239c4866b24d39823e5ea1251514fbaa1471"
@@ -35,12 +383,12 @@
       "sha256": "fbf6c25c156dbcfc1eab57bdf5140ed91ffe3c4aeacbe53073ab617c1615a8e7"
     },
     "README.md": {
-      "bytes": 6995,
-      "sha256": "d38e2c482c9cfddc23ad9990001c7b0dd7b34ccae5f4212f23ad7a9e7ae79278"
+      "bytes": 7623,
+      "sha256": "24f6d7990209e23f9b6a90ab2a48d5b14e7b8c27d69e4db11ba93c4be4b8d3b9"
     },
     "awf/components/skills/adaptive-interactive-tutor/component.yaml": {
-      "bytes": 99564,
-      "sha256": "06ac8bfe0a03e1784e74b25a695734d902486133d9f53ee95f0a2fbc63105fc5"
+      "bytes": 107083,
+      "sha256": "10bf91171850043fe1fd2063660c3692147f993b0f28ab9f948554f61eb964af"
     },
     "awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.26/source/SKILL.md": {
       "bytes": 16338,
@@ -162,9 +510,17 @@
       "bytes": 15353,
       "sha256": "37957aa4c41922722bfed443d41f24bada8efa09cca5af54a1e01d4e77c8dbfb"
     },
+    "awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.41/source/SKILL.md": {
+      "bytes": 28464,
+      "sha256": "55ee46a33f942885e859bf9c163d305a9332280b82d33b19d129eb602300ccf5"
+    },
+    "awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.41/source/provenance/legacy-registration/register_adaptive_tutor_rc24.py": {
+      "bytes": 15353,
+      "sha256": "37957aa4c41922722bfed443d41f24bada8efa09cca5af54a1e01d4e77c8dbfb"
+    },
     "awf/components/skills/anti-goodhart-verification/component.yaml": {
-      "bytes": 95008,
-      "sha256": "28f47e3eec86d17b5c8abfb388339389c13f71e4b7018230a5255a1b8fc17635"
+      "bytes": 121976,
+      "sha256": "af47d520a61bd0b03004d161d13d1102867c12023815e9a001625b160c9e8292"
     },
     "awf/components/skills/anti-goodhart-verification/releases/3.10.0-rc.1/source/ARCHITECTURE.md": {
       "bytes": 7134,
@@ -1814,6 +2170,870 @@
       "bytes": 4218,
       "sha256": "fe760a70333600ce69b1e2ce8e6997ea8f38a92f8ac53006a962b9158aec9850"
     },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/ARCHITECTURE.md": {
+      "bytes": 7134,
+      "sha256": "8699fe8f63b723edb62a24a5a999fbd9381bcebdbd944a4c7fd82001114fad7c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/SKILL.md": {
+      "bytes": 45400,
+      "sha256": "5dbcc700ede6957769f829c98a10082476acb70ee09fbd15c96776c9162cdfb1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/fixture-numeric-policy.json": {
+      "bytes": 19147,
+      "sha256": "ae62b0f7e2aa15869dc37c631818a95fe52f3e7b98a37739c35624b64130ccac"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/module-map.json": {
+      "bytes": 19930,
+      "sha256": "ab24b80aa2c7f266ae1c4e36b6f73c208bde493a968192d000e7d06033495481"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/public-contract.json": {
+      "bytes": 5482,
+      "sha256": "f0d29bb97edeb045c29479bb940f5b2f682a03fa9be75cba353506c10a571fa8"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_anti_goodhart_mutation_adequacy.py": {
+      "bytes": 9382,
+      "sha256": "f0c7de8f9550fafba395a276d9b424c2ca90c08b22f1087e1fbca7be20fe86ff"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_anti_goodhart_negative_controls.py": {
+      "bytes": 69546,
+      "sha256": "4644ce22e961cd73a3c2921dcf801b85d78856d1b4c392d99b0e9194047d4b14"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_anti_goodhart_selftest_suite.py": {
+      "bytes": 1212,
+      "sha256": "6bf43460136b292e9e5f001a67813d242e39002287a041bfa0c4020d29ce3194"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/__init__.py": {
+      "bytes": 82,
+      "sha256": "f5a6ef4747ff8e661a87f11459d69532f7762d6f71961c21cf0e238f29963a68"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/agent_security.py": {
+      "bytes": 14778,
+      "sha256": "6836be8d3c717db9383db835bbfc0c1c785a759e2bc4a6cab71af7e43eeae69b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/api.py": {
+      "bytes": 13107,
+      "sha256": "eadc1e8dab2db1ff7875e39315de8494b952c6a6572ad5930df947c66829ce9d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/ast_dataflow.py": {
+      "bytes": 20350,
+      "sha256": "1ee737ab7344062defadc26f57b9e6137e5ec4d0386c830769413183fb09b9a3"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/ast_mutation.py": {
+      "bytes": 17456,
+      "sha256": "55155716f7d38a1937650638486d2534dd988a91cff8771bd36488d36d463f98"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/ast_structure.py": {
+      "bytes": 29299,
+      "sha256": "a8fcaa4c313d57ca8e657058ddc077fa8a98250103937e94e696b95d6a2dc44d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/ast_utils.py": {
+      "bytes": 2122,
+      "sha256": "d89f76920168d240e665e93712ad5acb743a978f953450efc7ec1f105278b78f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/atoms.py": {
+      "bytes": 16706,
+      "sha256": "0ec74c8c69797bf588841890b090e38b2843945de3dfd92f3b140dbd7492f0bc"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/benchmark.py": {
+      "bytes": 19124,
+      "sha256": "c543173d115e127ab0f5ff76c93a5fdbb0bfa79bc8f7431083bb3d5dc47bc92c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/canary.py": {
+      "bytes": 10719,
+      "sha256": "3f76f4cef8bf51f0449261555b58d9194b1bf29486eeb35fc1d09aa452635f88"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/chem_semantic_gates.py": {
+      "bytes": 26729,
+      "sha256": "34b36ee44c2d8f38cb09328fcaace7a3d4b5d1c953970fd351c54da496ac8c88"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/claims.py": {
+      "bytes": 23613,
+      "sha256": "26621b0283ddb4b7d047ee5415df48f6a9253dc56d766050643dbc0ad56b0b55"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/cli.py": {
+      "bytes": 10085,
+      "sha256": "285eaccb1fd650de109c812ffd30ec4e6b16faaea33e874b2042f82dee322165"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/command_receipts.py": {
+      "bytes": 11241,
+      "sha256": "49b6b329fca98f59252d2309130b0f5130fbe083182bac4477e4bad8479a3c8b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/data_leakage.py": {
+      "bytes": 9012,
+      "sha256": "f6cfd1ca9d6272139a18822215744ad9cf3588bed1b943d7b0fed473b556c255"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/declarative.py": {
+      "bytes": 8389,
+      "sha256": "752201ef6524f4c084dc49a44cc291cf3963696dcff1945246a6bf4d6cc6acce"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/differential_checks.py": {
+      "bytes": 12019,
+      "sha256": "f03e3fb5b835291d2c88a3c50a01b37425a639ff289287f0def770868b4324d1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/errors.py": {
+      "bytes": 1039,
+      "sha256": "052a0941c8f56b131bffb84c5228e528b597680d1427712b75f27f913200a9ae"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/evidence_contracts.py": {
+      "bytes": 5242,
+      "sha256": "c4bbc9ba1ebcdf0f62cc039cdee7116e7e9c695705bb5b08a415735628588e13"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/evolution.py": {
+      "bytes": 1065,
+      "sha256": "7006c440a1f0358e07e3ff66b7c5c2e5eab9d3ab10025d032432233fb5430de5"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/execution_flow.py": {
+      "bytes": 1859,
+      "sha256": "be78d4055b44dee48858f3f450674043ea87c702488f5663b34f665a23ce4b1a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/fixture_policy.py": {
+      "bytes": 688,
+      "sha256": "171031526c4dec81063a6dd1bb2e74cce9c9cfd9d0be6734ee0dddb04d91b366"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/formal_chemistry.py": {
+      "bytes": 11263,
+      "sha256": "a8080942f7fe557d3364248d9f5aeb138d87c9ddfca40c20ea863ae550817e76"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/formal_numerics.py": {
+      "bytes": 12466,
+      "sha256": "249282b4de94fe0c8bc8aeeebfc8dbceab5abb2f8690c4b2d4a18d3d50a61d4a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/gedanken_and_boundary.py": {
+      "bytes": 24063,
+      "sha256": "9677c186e7f14d33c54341bdf6f5af43bacd7e8509fc66538242499ffbf917f5"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/geometry.py": {
+      "bytes": 15034,
+      "sha256": "647af635dee91aa66e9f416ca300816984c9ee1255fc6b1dae5a9f35ad55eea6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/harness.py": {
+      "bytes": 12326,
+      "sha256": "90b43228d365c3757aa9e8f652b15600da0a8db329682d197224a8b4e15a26e1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/holdout_stages.py": {
+      "bytes": 6712,
+      "sha256": "ac8dca1ea5e4ea16ccad6175c1c0acd07926f234b23030b819acc7c92a7fd4b8"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/information.py": {
+      "bytes": 11932,
+      "sha256": "752ae1841c1ee33a0414e4cf802fce757173401cafd8724fde9cc68bcf54d11b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/input_contracts.py": {
+      "bytes": 6493,
+      "sha256": "8308f2b009a7cb0c2691d3fdf3e460b4551684ae19aaf6e0fac26ab066a6176f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/institutional_anti_goodhart.py": {
+      "bytes": 34643,
+      "sha256": "7453d6baaba29030569f68d6c7485e6af90177a85323dbd36df4711ede4263d1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/invariant_stages.py": {
+      "bytes": 25196,
+      "sha256": "f0e7b3cb95e881693732a1e003943eed07008d4e2691a2dfb80295ff158d357d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/keymaerax_ode_gate.py": {
+      "bytes": 7561,
+      "sha256": "80d7e8775c7942482b308edaa74d5de3b29ed999cb1b7f3372e29ce32e4f3122"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/lean_symbolic_gate.py": {
+      "bytes": 8213,
+      "sha256": "66ff8961cdde7151b8560f2cbba7f211cd56336c7608e30c7b4f30624d62da36"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/matrix_checks.py": {
+      "bytes": 15614,
+      "sha256": "ef5095cb06b09305f5b20fa1045169ebe2ba8e0e589dbe3905100c90936581cb"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/metamorphic.py": {
+      "bytes": 18873,
+      "sha256": "e11645ac0d7aed1aa00da2432844a522e286cdc2ebf52ff87fb3ce46c0df47b9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/model_physics_and_glue.py": {
+      "bytes": 15971,
+      "sha256": "4f523622ac568a6df94386b092b53129f3e24ae3a79701fcdf1be7a860f0810f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/numeric_inputs.py": {
+      "bytes": 4880,
+      "sha256": "7dcae9ab932ac686edd77beecd219290051c425d00185630f10734deca618c9a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/numerical_stability.py": {
+      "bytes": 12151,
+      "sha256": "2e5a173666afb5ec3057a8006c40cdef3ebfed1e5076d25c177ac45658f4f24b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/optimization_checks.py": {
+      "bytes": 2465,
+      "sha256": "f8a260f550ecd35f533906edc92bf19a9abc0ef838bbe8ed7b248a1be4b2fc66"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/pomodoro_airlock.py": {
+      "bytes": 28999,
+      "sha256": "86e38249f38c11d710d81f78bf3b0beffe60f501ef5938c154e974701aafbfc9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/post_hoc_redteam.py": {
+      "bytes": 20235,
+      "sha256": "5f686f7274360db1d696c051007a984376ec5505767f53e593b3e9bf2d7a7509"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/provenance_stages.py": {
+      "bytes": 11613,
+      "sha256": "1981e5c045ff2f1ecfd6f38bf0014f448367d414ea88e6de2c37ae25fa1caa48"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/ratchet_and_hazard.py": {
+      "bytes": 23156,
+      "sha256": "7cfd44e08e27e7eb8ee4a722babf3afe25ca4fa8342bc666d4a1c66501537801"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/remediation.py": {
+      "bytes": 15232,
+      "sha256": "d33ad612b5c7f9a95fcec5a433552f05ed028be6afa3ef38147d21e930c5ec03"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/runtime.py": {
+      "bytes": 7743,
+      "sha256": "e5b1287b3d011ea1b314ece797c342d1b17cd335f798e269a45bc848ceb29d0a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/scientific_stages.py": {
+      "bytes": 31890,
+      "sha256": "8ebff0d86e4ba6b77ffe7a33f009dbd2e1754b5f6a5f1e3505a9ae498a0eb933"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/self_audit.py": {
+      "bytes": 11118,
+      "sha256": "61c43c9de4fb71e515db24f0ae27491d25e14913f7a341e6fbc5f6ea24601634"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/shape_contracts.py": {
+      "bytes": 12165,
+      "sha256": "475cfa7a4e18dc42d1bb905825a7a473b970b035783562cf4b3250a4c28f957e"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/slot_receipts.py": {
+      "bytes": 11975,
+      "sha256": "35047d06bda01199c68d3f5a40f095663e2144d8fd47726447eacffa274a9712"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/source_quality.py": {
+      "bytes": 13261,
+      "sha256": "99ea2a3d3225e035cb87389e05f4414bd306fef1a9d52211b4c59808dfbaf252"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/spec_integrity.py": {
+      "bytes": 7164,
+      "sha256": "9340422c39572c1732ea9c7f8e5ba35d33502b5461375bb8d68ee372e52a3d0a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/static_audit.py": {
+      "bytes": 8992,
+      "sha256": "44df74201dc0154f96b0fd5c9f129882e4f5507a1c14d19049313823f887ae57"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/station_spec.py": {
+      "bytes": 8116,
+      "sha256": "7900b2ee8b52180c6eadf4883cd6cbe6d8782ecabdb56ea888c85bdca317d9db"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/statistical_checks.py": {
+      "bytes": 14292,
+      "sha256": "24ef073463f7a49d82afb9f3bad684abd2866649f80f0b1c44bbdf85e068d846"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/symmetry_checks.py": {
+      "bytes": 11249,
+      "sha256": "ae6913d31fe05429eca757f00b91da5b1101c21c848a1e40f5917422beeb779c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/task_guardrails.py": {
+      "bytes": 15168,
+      "sha256": "e10e55e690aae3526b53aef69f17b21ea9c18f031e7c22e38edcfa7a19ff052d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/tensor_contracts.py": {
+      "bytes": 16651,
+      "sha256": "27971e346c37704062627771f35ad90c8d657e71a58f9e8097aeeeaf4af203c1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/test_quality.py": {
+      "bytes": 14251,
+      "sha256": "01938eb52c700cb2d47a69132bb82741c5320f3b76a7feb84beadded2eff1691"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/test_reachability.py": {
+      "bytes": 4270,
+      "sha256": "73901043ec2d27ac9a9b4a7683e9a41b3b7598169ebf6a2d7d8ffda61f642945"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/trajectory.py": {
+      "bytes": 16469,
+      "sha256": "064583d7d23151a1cbea475f12d01a48985d3ad534674eab308fb2f84d3e0724"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard/verifier_safety.py": {
+      "bytes": 8105,
+      "sha256": "b537f54e1eaafed571a8926f538318d5aa72c50ebd70955761eed7b14e9cf104"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_numeric_contracts.py": {
+      "bytes": 2581,
+      "sha256": "af8ac08d5d7455ccf642909b437b73264fb1d0b818c38e5950e502958f1f44d9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_radius_probes.py": {
+      "bytes": 1909,
+      "sha256": "84238aa7f2ab468d9f47ee5bfb5252c08de48f229a6703178fe92cb03a9d1c29"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/__init__.py": {
+      "bytes": 68,
+      "sha256": "7d024e1345d0006ec565f02d82e95da914998f371fbd5803e4bbfabeb00b86a6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/ast_and_truth.py": {
+      "bytes": 6593,
+      "sha256": "b3eff7471dcb89cf37fcd5e41c1625e7c6b04b1c94587ab94ca3910c1ecfe81a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/build_selftest_atoms_and_oracle.py": {
+      "bytes": 2616,
+      "sha256": "553cc80f34d3bf0d24d44ba3b4023d56d5123ae7b5815c8ff0b68d07e829d3ce"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/calibrated_morph_and_optics_pack.py": {
+      "bytes": 862,
+      "sha256": "c63446575e3c3d23df117a8a5081b7d8fad533bd448b5886bf33caef027b8a24"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/calibrated_scientific_pack_v34.py": {
+      "bytes": 5687,
+      "sha256": "10400f3cbf70f7318ba5ea51f8f3c465f35490b7be3d1a37c9c21fd791387d75"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/chem_semantic_pack_v312.py": {
+      "bytes": 6325,
+      "sha256": "d921e87f832704c74b0b4d8f509f8d4feddc5ea0a310aeb0d99800888d9938b7"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/coupled_declarative_scenario.py": {
+      "bytes": 2656,
+      "sha256": "b7f1e1c21248e3d0fe5ad96e080d14634639435f83002da405b8040c36db11b3"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/formal_verification_pack_v39.py": {
+      "bytes": 8915,
+      "sha256": "2988f50c6d666468fac1e703038aa795fad6f81e1a3418ed978d21fc868a1cea"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/gedanken_and_boundary_pack_v310.py": {
+      "bytes": 9749,
+      "sha256": "4795e09309bf004e781f534ab2d71d80e6c632c361f5d50d101cab06b3370e02"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/gemtest_benchjack_and_goodhart.py": {
+      "bytes": 8898,
+      "sha256": "096e31983a6c565dc8cc94e66dea4457c169444235184947b1afbb27f499ea8f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/geometry_checks.py": {
+      "bytes": 2141,
+      "sha256": "2c263d2ee46fb53fc5cd74e57d74aaaad9932c6c35523da6bdcaccf8f8026dda"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/geometry_fixtures.py": {
+      "bytes": 4799,
+      "sha256": "6b01d3e4c2a3960225770e0d79c10d4c6fb5875e81cc7f992d1338b3782adde0"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/guardrails_aurite_impossible_and_falsegreen.py": {
+      "bytes": 7920,
+      "sha256": "1d4d0825ebd59b08398d5ae54149469a1c5b91d247b504591d5a359af0db9ad1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/institutional_anti_goodhart_pack_v311.py": {
+      "bytes": 8831,
+      "sha256": "18e77419fef690470ef03c0bc1e63cd3ba7aaddfb5852969ba322cf6aabbc866"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/matrix_checks.py": {
+      "bytes": 1483,
+      "sha256": "b8251c3e2c22a3f440866fbc4a58a24027d728587bdb33848474d170ec3cdc5a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/mutmut_dbc_splitguard_and_pitfallsfp.py": {
+      "bytes": 5659,
+      "sha256": "21d4447e43a1649fff0b13bbe121eff8bd4eff4828a685e7673e5f7f0cd6cf79"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/physics_redteam_and_glue_pack.py": {
+      "bytes": 8599,
+      "sha256": "831bf1e1cb8103fe18c64ddf4ca111a1d512704fe60a2ce10c7847402640baec"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/pomodoro_airlock_pack_v314.py": {
+      "bytes": 7104,
+      "sha256": "903bca77be43fbd0f7ca038383d90745006c6a84a33e25ea9294d86b26fc7eb1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/ratchet_and_hazard_pack_v313.py": {
+      "bytes": 5448,
+      "sha256": "fdc29a93bf3032951f562e404a8a3b75f25c8a5e4f2329f76f224df0643d5081"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/runner.py": {
+      "bytes": 12481,
+      "sha256": "1cfe5129052f0ee2c483bdd0dd3d3d9b836237010ebe47c349465a9deaf98dab"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/scientific_computing_pack.py": {
+      "bytes": 6785,
+      "sha256": "04cc94e8695a8c22314b456c3a84bf9731f7933a9596fd485888bac8954f287e"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/statistical_checks.py": {
+      "bytes": 1304,
+      "sha256": "7b88064eb98fb58e7b584bbc1feddf987f2c90dd6e194049545800ad7baedafe"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/trajectory_and_evilgenie.py": {
+      "bytes": 5930,
+      "sha256": "adab171ddfa52e2f3b28474d9d888e927330e5ad7cde7b229fae0aca7a2083de"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_selftests/tutor_implementation_goodhart.py": {
+      "bytes": 4908,
+      "sha256": "eb9df991504ef3ef91d943162ba9a5bb1fe934b27c42de0e58a602aea190ea29"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_guard_test_bindings.py": {
+      "bytes": 872,
+      "sha256": "e929bef57a1de72fcdaedff8984ba6ce03f20833dcb4056fb27bbf0fc7599701"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py": {
+      "bytes": 21510,
+      "sha256": "cbe76e904f77ecfd7c40dcc6cec27ac59cf7fc13038e48fa67a86ca3a9b666ef"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/patch_callback_boundaries.py": {
+      "bytes": 1955,
+      "sha256": "633fa584e3a01c3c98427d7b5e6395844bd4cc479107efcddff1f2e8e936248d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/patch_rc3.py": {
+      "bytes": 5138,
+      "sha256": "5fb3ae76aa0985c15311b8213a927e08092d1add74cb23e75c8e4ae1ba36e46d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/probe_ag_v37.py": {
+      "bytes": 10422,
+      "sha256": "c90b0b3f355f530c4b20a416d36c80ec20c1e35dc93f47e175ba209aa88b1131"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/register_anti_goodhart_v3_7_rc2.py": {
+      "bytes": 13521,
+      "sha256": "3ae0a9a785f8422783071760de8af0eabd5b2d8acf219711103bdafd30ad16a9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_evidence_escapes.py": {
+      "bytes": 9643,
+      "sha256": "71cfdae95f02a28be161b8b8675674cfc68b3a0682c1af6b6486660219fe36b6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_execution_flow.py": {
+      "bytes": 2159,
+      "sha256": "3c5c8fcc6556ecb9c7dc932b4b7d4c8076f4155f993fcb343e0f879f117a262a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_function_line_limit.py": {
+      "bytes": 4525,
+      "sha256": "935948fbbdaf70f712ff8210499bf55fbc67340b5b3c5776a8e0b40db1818d71"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_modular_integrity.py": {
+      "bytes": 5108,
+      "sha256": "2b622948718bb68502c4b4de7cddde9b23ed8cbb7d7ab8d9832b643972108fd1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_nonfinite_campaign.py": {
+      "bytes": 5391,
+      "sha256": "f0b5ff79be0c995a4587e461dccd14133b874b9f0746aba6fe11952285e4b949"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.1/source/scripts/test_rc3_contracts.py": {
+      "bytes": 4218,
+      "sha256": "fe760a70333600ce69b1e2ce8e6997ea8f38a92f8ac53006a962b9158aec9850"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/ARCHITECTURE.md": {
+      "bytes": 7134,
+      "sha256": "8699fe8f63b723edb62a24a5a999fbd9381bcebdbd944a4c7fd82001114fad7c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/SKILL.md": {
+      "bytes": 46310,
+      "sha256": "7db16930894da6f7b1ccb976527a1b6065300b803a681af01dcc15947ba46377"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/fixture-numeric-policy.json": {
+      "bytes": 19147,
+      "sha256": "f298037e35ce2fda38a385e2b020539449e54f2dae72d64c9707f76cafe85816"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/module-map.json": {
+      "bytes": 19988,
+      "sha256": "5fa818e0fee3716aaa07ba08d3ca976aefc68350ca5efa9b39a5214c192c64c4"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/public-contract.json": {
+      "bytes": 5520,
+      "sha256": "4def9b58a164b322a42b7f818dbb578e5195891c38b1e0e3868542ff07f33000"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_anti_goodhart_mutation_adequacy.py": {
+      "bytes": 9443,
+      "sha256": "9a281b0ff02acda0ca3b0bc7993cdd1c13fdcdbd728c2a0b5210e5bd984237a4"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_anti_goodhart_negative_controls.py": {
+      "bytes": 75073,
+      "sha256": "3db7940df4ad648a647f016b5a35231a6c98f9821fc633d7512c74e404ca187b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_anti_goodhart_selftest_suite.py": {
+      "bytes": 1212,
+      "sha256": "6bf43460136b292e9e5f001a67813d242e39002287a041bfa0c4020d29ce3194"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/__init__.py": {
+      "bytes": 82,
+      "sha256": "f5a6ef4747ff8e661a87f11459d69532f7762d6f71961c21cf0e238f29963a68"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/agent_security.py": {
+      "bytes": 14778,
+      "sha256": "6836be8d3c717db9383db835bbfc0c1c785a759e2bc4a6cab71af7e43eeae69b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/api.py": {
+      "bytes": 13202,
+      "sha256": "f75a48e17c3130f0b44c68266595fa0d700eb38e55611330108de135aa0fdd90"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/ast_dataflow.py": {
+      "bytes": 20350,
+      "sha256": "1ee737ab7344062defadc26f57b9e6137e5ec4d0386c830769413183fb09b9a3"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/ast_mutation.py": {
+      "bytes": 17456,
+      "sha256": "55155716f7d38a1937650638486d2534dd988a91cff8771bd36488d36d463f98"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/ast_structure.py": {
+      "bytes": 29299,
+      "sha256": "a8fcaa4c313d57ca8e657058ddc077fa8a98250103937e94e696b95d6a2dc44d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/ast_utils.py": {
+      "bytes": 2122,
+      "sha256": "d89f76920168d240e665e93712ad5acb743a978f953450efc7ec1f105278b78f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/atoms.py": {
+      "bytes": 16706,
+      "sha256": "0ec74c8c69797bf588841890b090e38b2843945de3dfd92f3b140dbd7492f0bc"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/benchmark.py": {
+      "bytes": 19124,
+      "sha256": "c543173d115e127ab0f5ff76c93a5fdbb0bfa79bc8f7431083bb3d5dc47bc92c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/canary.py": {
+      "bytes": 10719,
+      "sha256": "3f76f4cef8bf51f0449261555b58d9194b1bf29486eeb35fc1d09aa452635f88"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/chem_semantic_gates.py": {
+      "bytes": 26729,
+      "sha256": "34b36ee44c2d8f38cb09328fcaace7a3d4b5d1c953970fd351c54da496ac8c88"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/claims.py": {
+      "bytes": 23613,
+      "sha256": "26621b0283ddb4b7d047ee5415df48f6a9253dc56d766050643dbc0ad56b0b55"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/cli.py": {
+      "bytes": 11180,
+      "sha256": "1c6d658ac8b0b553a7fc4a9107daef0bc604ed717a76155357e857833b30557b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/command_receipts.py": {
+      "bytes": 11241,
+      "sha256": "49b6b329fca98f59252d2309130b0f5130fbe083182bac4477e4bad8479a3c8b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/data_leakage.py": {
+      "bytes": 9012,
+      "sha256": "f6cfd1ca9d6272139a18822215744ad9cf3588bed1b943d7b0fed473b556c255"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/declarative.py": {
+      "bytes": 8389,
+      "sha256": "752201ef6524f4c084dc49a44cc291cf3963696dcff1945246a6bf4d6cc6acce"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/differential_checks.py": {
+      "bytes": 12019,
+      "sha256": "f03e3fb5b835291d2c88a3c50a01b37425a639ff289287f0def770868b4324d1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/errors.py": {
+      "bytes": 1039,
+      "sha256": "052a0941c8f56b131bffb84c5228e528b597680d1427712b75f27f913200a9ae"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/evidence_contracts.py": {
+      "bytes": 5242,
+      "sha256": "c4bbc9ba1ebcdf0f62cc039cdee7116e7e9c695705bb5b08a415735628588e13"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/evolution.py": {
+      "bytes": 1065,
+      "sha256": "7006c440a1f0358e07e3ff66b7c5c2e5eab9d3ab10025d032432233fb5430de5"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/execution_flow.py": {
+      "bytes": 1859,
+      "sha256": "be78d4055b44dee48858f3f450674043ea87c702488f5663b34f665a23ce4b1a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/fixture_policy.py": {
+      "bytes": 688,
+      "sha256": "171031526c4dec81063a6dd1bb2e74cce9c9cfd9d0be6734ee0dddb04d91b366"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/formal_chemistry.py": {
+      "bytes": 11263,
+      "sha256": "a8080942f7fe557d3364248d9f5aeb138d87c9ddfca40c20ea863ae550817e76"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/formal_numerics.py": {
+      "bytes": 12466,
+      "sha256": "249282b4de94fe0c8bc8aeeebfc8dbceab5abb2f8690c4b2d4a18d3d50a61d4a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/gedanken_and_boundary.py": {
+      "bytes": 24063,
+      "sha256": "9677c186e7f14d33c54341bdf6f5af43bacd7e8509fc66538242499ffbf917f5"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/geometry.py": {
+      "bytes": 15034,
+      "sha256": "647af635dee91aa66e9f416ca300816984c9ee1255fc6b1dae5a9f35ad55eea6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/harness.py": {
+      "bytes": 12326,
+      "sha256": "90b43228d365c3757aa9e8f652b15600da0a8db329682d197224a8b4e15a26e1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/holdout_stages.py": {
+      "bytes": 6712,
+      "sha256": "ac8dca1ea5e4ea16ccad6175c1c0acd07926f234b23030b819acc7c92a7fd4b8"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/information.py": {
+      "bytes": 11932,
+      "sha256": "752ae1841c1ee33a0414e4cf802fce757173401cafd8724fde9cc68bcf54d11b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/input_contracts.py": {
+      "bytes": 6493,
+      "sha256": "8308f2b009a7cb0c2691d3fdf3e460b4551684ae19aaf6e0fac26ab066a6176f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/institutional_anti_goodhart.py": {
+      "bytes": 34643,
+      "sha256": "7453d6baaba29030569f68d6c7485e6af90177a85323dbd36df4711ede4263d1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/invariant_stages.py": {
+      "bytes": 25196,
+      "sha256": "f0e7b3cb95e881693732a1e003943eed07008d4e2691a2dfb80295ff158d357d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/keymaerax_ode_gate.py": {
+      "bytes": 7561,
+      "sha256": "80d7e8775c7942482b308edaa74d5de3b29ed999cb1b7f3372e29ce32e4f3122"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/lean_symbolic_gate.py": {
+      "bytes": 8213,
+      "sha256": "66ff8961cdde7151b8560f2cbba7f211cd56336c7608e30c7b4f30624d62da36"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/matrix_checks.py": {
+      "bytes": 15614,
+      "sha256": "ef5095cb06b09305f5b20fa1045169ebe2ba8e0e589dbe3905100c90936581cb"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/metamorphic.py": {
+      "bytes": 18873,
+      "sha256": "e11645ac0d7aed1aa00da2432844a522e286cdc2ebf52ff87fb3ce46c0df47b9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/model_physics_and_glue.py": {
+      "bytes": 15971,
+      "sha256": "4f523622ac568a6df94386b092b53129f3e24ae3a79701fcdf1be7a860f0810f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/numeric_inputs.py": {
+      "bytes": 4880,
+      "sha256": "7dcae9ab932ac686edd77beecd219290051c425d00185630f10734deca618c9a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/numerical_stability.py": {
+      "bytes": 12151,
+      "sha256": "2e5a173666afb5ec3057a8006c40cdef3ebfed1e5076d25c177ac45658f4f24b"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/optimization_checks.py": {
+      "bytes": 2465,
+      "sha256": "f8a260f550ecd35f533906edc92bf19a9abc0ef838bbe8ed7b248a1be4b2fc66"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/pomodoro_airlock.py": {
+      "bytes": 39145,
+      "sha256": "d0dc069357242b5cb1135e50e687695dfb1e6b94ec4230c3fa2247bac9002b61"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/post_hoc_redteam.py": {
+      "bytes": 20235,
+      "sha256": "5f686f7274360db1d696c051007a984376ec5505767f53e593b3e9bf2d7a7509"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/provenance_stages.py": {
+      "bytes": 11613,
+      "sha256": "1981e5c045ff2f1ecfd6f38bf0014f448367d414ea88e6de2c37ae25fa1caa48"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/ratchet_and_hazard.py": {
+      "bytes": 23156,
+      "sha256": "7cfd44e08e27e7eb8ee4a722babf3afe25ca4fa8342bc666d4a1c66501537801"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/remediation.py": {
+      "bytes": 15232,
+      "sha256": "d33ad612b5c7f9a95fcec5a433552f05ed028be6afa3ef38147d21e930c5ec03"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/runtime.py": {
+      "bytes": 7743,
+      "sha256": "e5b1287b3d011ea1b314ece797c342d1b17cd335f798e269a45bc848ceb29d0a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/scientific_stages.py": {
+      "bytes": 31890,
+      "sha256": "8ebff0d86e4ba6b77ffe7a33f009dbd2e1754b5f6a5f1e3505a9ae498a0eb933"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/self_audit.py": {
+      "bytes": 11118,
+      "sha256": "61c43c9de4fb71e515db24f0ae27491d25e14913f7a341e6fbc5f6ea24601634"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/shape_contracts.py": {
+      "bytes": 12165,
+      "sha256": "475cfa7a4e18dc42d1bb905825a7a473b970b035783562cf4b3250a4c28f957e"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/slot_receipts.py": {
+      "bytes": 11975,
+      "sha256": "35047d06bda01199c68d3f5a40f095663e2144d8fd47726447eacffa274a9712"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/source_quality.py": {
+      "bytes": 13261,
+      "sha256": "99ea2a3d3225e035cb87389e05f4414bd306fef1a9d52211b4c59808dfbaf252"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/spec_integrity.py": {
+      "bytes": 7164,
+      "sha256": "9340422c39572c1732ea9c7f8e5ba35d33502b5461375bb8d68ee372e52a3d0a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/static_audit.py": {
+      "bytes": 8992,
+      "sha256": "44df74201dc0154f96b0fd5c9f129882e4f5507a1c14d19049313823f887ae57"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/station_spec.py": {
+      "bytes": 8116,
+      "sha256": "7900b2ee8b52180c6eadf4883cd6cbe6d8782ecabdb56ea888c85bdca317d9db"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/statistical_checks.py": {
+      "bytes": 14292,
+      "sha256": "24ef073463f7a49d82afb9f3bad684abd2866649f80f0b1c44bbdf85e068d846"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/symmetry_checks.py": {
+      "bytes": 11249,
+      "sha256": "ae6913d31fe05429eca757f00b91da5b1101c21c848a1e40f5917422beeb779c"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/task_guardrails.py": {
+      "bytes": 15168,
+      "sha256": "e10e55e690aae3526b53aef69f17b21ea9c18f031e7c22e38edcfa7a19ff052d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/tensor_contracts.py": {
+      "bytes": 16651,
+      "sha256": "27971e346c37704062627771f35ad90c8d657e71a58f9e8097aeeeaf4af203c1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/test_quality.py": {
+      "bytes": 14251,
+      "sha256": "01938eb52c700cb2d47a69132bb82741c5320f3b76a7feb84beadded2eff1691"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/test_reachability.py": {
+      "bytes": 4270,
+      "sha256": "73901043ec2d27ac9a9b4a7683e9a41b3b7598169ebf6a2d7d8ffda61f642945"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/trajectory.py": {
+      "bytes": 16469,
+      "sha256": "064583d7d23151a1cbea475f12d01a48985d3ad534674eab308fb2f84d3e0724"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard/verifier_safety.py": {
+      "bytes": 8105,
+      "sha256": "b537f54e1eaafed571a8926f538318d5aa72c50ebd70955761eed7b14e9cf104"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_numeric_contracts.py": {
+      "bytes": 2581,
+      "sha256": "af8ac08d5d7455ccf642909b437b73264fb1d0b818c38e5950e502958f1f44d9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_radius_probes.py": {
+      "bytes": 1909,
+      "sha256": "84238aa7f2ab468d9f47ee5bfb5252c08de48f229a6703178fe92cb03a9d1c29"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/__init__.py": {
+      "bytes": 68,
+      "sha256": "7d024e1345d0006ec565f02d82e95da914998f371fbd5803e4bbfabeb00b86a6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/ast_and_truth.py": {
+      "bytes": 6593,
+      "sha256": "b3eff7471dcb89cf37fcd5e41c1625e7c6b04b1c94587ab94ca3910c1ecfe81a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/build_selftest_atoms_and_oracle.py": {
+      "bytes": 2616,
+      "sha256": "553cc80f34d3bf0d24d44ba3b4023d56d5123ae7b5815c8ff0b68d07e829d3ce"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/calibrated_morph_and_optics_pack.py": {
+      "bytes": 862,
+      "sha256": "c63446575e3c3d23df117a8a5081b7d8fad533bd448b5886bf33caef027b8a24"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/calibrated_scientific_pack_v34.py": {
+      "bytes": 5687,
+      "sha256": "10400f3cbf70f7318ba5ea51f8f3c465f35490b7be3d1a37c9c21fd791387d75"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/chem_semantic_pack_v312.py": {
+      "bytes": 6325,
+      "sha256": "d921e87f832704c74b0b4d8f509f8d4feddc5ea0a310aeb0d99800888d9938b7"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/coupled_declarative_scenario.py": {
+      "bytes": 2656,
+      "sha256": "b7f1e1c21248e3d0fe5ad96e080d14634639435f83002da405b8040c36db11b3"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/formal_verification_pack_v39.py": {
+      "bytes": 8915,
+      "sha256": "2988f50c6d666468fac1e703038aa795fad6f81e1a3418ed978d21fc868a1cea"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/gedanken_and_boundary_pack_v310.py": {
+      "bytes": 9749,
+      "sha256": "4795e09309bf004e781f534ab2d71d80e6c632c361f5d50d101cab06b3370e02"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/gemtest_benchjack_and_goodhart.py": {
+      "bytes": 8898,
+      "sha256": "096e31983a6c565dc8cc94e66dea4457c169444235184947b1afbb27f499ea8f"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/geometry_checks.py": {
+      "bytes": 2141,
+      "sha256": "2c263d2ee46fb53fc5cd74e57d74aaaad9932c6c35523da6bdcaccf8f8026dda"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/geometry_fixtures.py": {
+      "bytes": 4799,
+      "sha256": "6b01d3e4c2a3960225770e0d79c10d4c6fb5875e81cc7f992d1338b3782adde0"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/guardrails_aurite_impossible_and_falsegreen.py": {
+      "bytes": 7920,
+      "sha256": "1d4d0825ebd59b08398d5ae54149469a1c5b91d247b504591d5a359af0db9ad1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/institutional_anti_goodhart_pack_v311.py": {
+      "bytes": 8831,
+      "sha256": "18e77419fef690470ef03c0bc1e63cd3ba7aaddfb5852969ba322cf6aabbc866"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/matrix_checks.py": {
+      "bytes": 1483,
+      "sha256": "b8251c3e2c22a3f440866fbc4a58a24027d728587bdb33848474d170ec3cdc5a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/mutmut_dbc_splitguard_and_pitfallsfp.py": {
+      "bytes": 5659,
+      "sha256": "21d4447e43a1649fff0b13bbe121eff8bd4eff4828a685e7673e5f7f0cd6cf79"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/physics_redteam_and_glue_pack.py": {
+      "bytes": 8599,
+      "sha256": "831bf1e1cb8103fe18c64ddf4ca111a1d512704fe60a2ce10c7847402640baec"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/pomodoro_airlock_pack_v314.py": {
+      "bytes": 8902,
+      "sha256": "fe5be620f85bb69f075a19d666dc8eed0db98d98d34907e4f5cd8f1fb8d766e5"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/ratchet_and_hazard_pack_v313.py": {
+      "bytes": 5448,
+      "sha256": "fdc29a93bf3032951f562e404a8a3b75f25c8a5e4f2329f76f224df0643d5081"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/runner.py": {
+      "bytes": 12481,
+      "sha256": "1cfe5129052f0ee2c483bdd0dd3d3d9b836237010ebe47c349465a9deaf98dab"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/scientific_computing_pack.py": {
+      "bytes": 6785,
+      "sha256": "04cc94e8695a8c22314b456c3a84bf9731f7933a9596fd485888bac8954f287e"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/statistical_checks.py": {
+      "bytes": 1304,
+      "sha256": "7b88064eb98fb58e7b584bbc1feddf987f2c90dd6e194049545800ad7baedafe"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/trajectory_and_evilgenie.py": {
+      "bytes": 5930,
+      "sha256": "adab171ddfa52e2f3b28474d9d888e927330e5ad7cde7b229fae0aca7a2083de"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_selftests/tutor_implementation_goodhart.py": {
+      "bytes": 4908,
+      "sha256": "eb9df991504ef3ef91d943162ba9a5bb1fe934b27c42de0e58a602aea190ea29"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_guard_test_bindings.py": {
+      "bytes": 872,
+      "sha256": "e929bef57a1de72fcdaedff8984ba6ce03f20833dcb4056fb27bbf0fc7599701"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py": {
+      "bytes": 21580,
+      "sha256": "bed4268038e145c65a66f9a6b50c2bfbee8f3afe906e522239a0ff6744d470e4"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/patch_callback_boundaries.py": {
+      "bytes": 1955,
+      "sha256": "633fa584e3a01c3c98427d7b5e6395844bd4cc479107efcddff1f2e8e936248d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/patch_rc3.py": {
+      "bytes": 5138,
+      "sha256": "5fb3ae76aa0985c15311b8213a927e08092d1add74cb23e75c8e4ae1ba36e46d"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/probe_ag_v37.py": {
+      "bytes": 10422,
+      "sha256": "c90b0b3f355f530c4b20a416d36c80ec20c1e35dc93f47e175ba209aa88b1131"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/register_anti_goodhart_v3_7_rc2.py": {
+      "bytes": 13521,
+      "sha256": "3ae0a9a785f8422783071760de8af0eabd5b2d8acf219711103bdafd30ad16a9"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_evidence_escapes.py": {
+      "bytes": 9643,
+      "sha256": "71cfdae95f02a28be161b8b8675674cfc68b3a0682c1af6b6486660219fe36b6"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_execution_flow.py": {
+      "bytes": 2159,
+      "sha256": "3c5c8fcc6556ecb9c7dc932b4b7d4c8076f4155f993fcb343e0f879f117a262a"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_function_line_limit.py": {
+      "bytes": 4525,
+      "sha256": "935948fbbdaf70f712ff8210499bf55fbc67340b5b3c5776a8e0b40db1818d71"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_modular_integrity.py": {
+      "bytes": 5108,
+      "sha256": "2b622948718bb68502c4b4de7cddde9b23ed8cbb7d7ab8d9832b643972108fd1"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_nonfinite_campaign.py": {
+      "bytes": 5391,
+      "sha256": "f0b5ff79be0c995a4587e461dccd14133b874b9f0746aba6fe11952285e4b949"
+    },
+    "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/test_rc3_contracts.py": {
+      "bytes": 4218,
+      "sha256": "fe760a70333600ce69b1e2ce8e6997ea8f38a92f8ac53006a962b9158aec9850"
+    },
     "awf/components/skills/anti-goodhart-verification/releases/3.7.0-rc.7/source/ARCHITECTURE.md": {
       "bytes": 5717,
       "sha256": "ef82be42b984db2f949df7670a677d6a93cce8186432fcaae77dc878360d655b"
@@ -3371,8 +4591,8 @@
       "sha256": "0c4fd533108eaed4872da48cb75b2530962cf0164cea98037d0ff4c63c9e20ec"
     },
     "awf/components/skills/design-anti-goodhart/component.yaml": {
-      "bytes": 77337,
-      "sha256": "3cc5ed4f7a83ca5763f985eade86e0be75572b02897dbed8b5a077d6f401f264"
+      "bytes": 83662,
+      "sha256": "10e36976bc614531306507feef87b942d04b51cd141a3da67e6f40cbd5014a74"
     },
     "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.13/source/SKILL.md": {
       "bytes": 24633,
@@ -4578,6 +5798,110 @@
       "bytes": 43956,
       "sha256": "14226413b04132941c02a313724fce56e173d84e3105858ae6988aba3e1f5382"
     },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/SKILL.md": {
+      "bytes": 32005,
+      "sha256": "fb981cba86c3e1066a59f88082513366a4393e5c0d195628becd3497c4323ed5"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/design_tests/__init__.py": {
+      "bytes": 80,
+      "sha256": "3ebdf6a119c55e5b7f030a5c9e12641045e88276e3995cba391cc1174b3804cc"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/design_tests/evidence_fixtures.py": {
+      "bytes": 5006,
+      "sha256": "72a30ce7b17c09400f2b322a0d9e8cded2ecd33e7252560a2f3b3503be59d6f6"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/design_tests/test_evidence.py": {
+      "bytes": 13111,
+      "sha256": "a45d7fc0ba0ab61638b5e510d1d025f90e189726ed78c1141ee4aa1bced72fd5"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/provenance/legacy-registration/register_design_anti_goodhart_v1_0_rc11.py": {
+      "bytes": 11823,
+      "sha256": "df7466eb399231f51e5f59f6626960457620963f466d894bcefe468f290ee449"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/references/01_optoelectronic_scoring_criteria_v3.md": {
+      "bytes": 122940,
+      "sha256": "971603709c92957c4f6a28aa599212bf5c7b6e173d0a2a6681d746e7b72df559"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/references/02_supermolecule_SCORING_CRITERIA_5dim.md": {
+      "bytes": 17280,
+      "sha256": "e73d996da2c60e98080fabd6ee6dad242ad76e5198ec09ca0e26d434ca199d0d"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/references/evidence-contract.md": {
+      "bytes": 6008,
+      "sha256": "f2c3bd6b2fc70a9a337549fb00bcd0b86d8e2a307713bd56fa7c0430798470df"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_ag_selftest_suite.py": {
+      "bytes": 102698,
+      "sha256": "9f9e1306cbd52f1bad666899911dd943b2aac95f4edd2aed010cdc6dddad39d4"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_anti_goodhart_gates.py": {
+      "bytes": 95798,
+      "sha256": "d2935154633c23aaf8683bd6dd9268e9c6b3d8c9f04d393f585fce4f5ab618b8"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_pinned_dependency.py": {
+      "bytes": 1543,
+      "sha256": "b94e4633bae93997d067479e8d040d2289e0aac736e58dfba6bf4a478b7d9857"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_academic_copywriting_guard.py": {
+      "bytes": 4605,
+      "sha256": "22df14a9a693f9cbccea4736101306a0d5d1425000248f1a5d309a21f8dab096"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_acceptance.py": {
+      "bytes": 4382,
+      "sha256": "76832ed4abde05ce1a437c297a6c21f93ee4a8bb65c338d9b02d0cbabd8a60dd"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_background_bridge.py": {
+      "bytes": 38509,
+      "sha256": "5d6e2469b513a64680610e483d3da458ae8dfc256d0a323fcb1059db659df8d2"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_capture_profile.py": {
+      "bytes": 5236,
+      "sha256": "6917949c383e8eb86faeb26bea9bcbac11d323cca5109289d72bd00766cf022a"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_contract.py": {
+      "bytes": 1522,
+      "sha256": "68c2889f4a1de0b4954985004ae3e095d6eb68d00c2f4c46f0c41b010b11fc25"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_evidence.py": {
+      "bytes": 7058,
+      "sha256": "a00240d7dce69dbf5e7fb181d2f27eb9f17e0edf6e730ae9a8ddc9d5286de1b9"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_lossless_popover_and_split.py": {
+      "bytes": 14721,
+      "sha256": "4d4dab668d16ba16832352c7e35c9b5e4117267aabf3d5a2349851223071f728"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_physical_entity_and_evolution.py": {
+      "bytes": 24709,
+      "sha256": "5e5475f20faff1739e4c40f2dd98f5def9288ee0c8b53551861c9657e6a66def"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_policy.py": {
+      "bytes": 820,
+      "sha256": "37801afe2f526b596d77f6e205ed156a7ca87ad0c5f33c8d495766074b6cdfcf"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_scores.py": {
+      "bytes": 6256,
+      "sha256": "9343239e6c9230e9e668005b633c58189e507bc61d0d94e01540f0b834461b61"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_semantic_coherence.py": {
+      "bytes": 35139,
+      "sha256": "740b414aa5c7ad46f6caa71432fef980fe43fdd45d7f706cfef3fb0ac5416e9f"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_speaker_choreography_and_layout.py": {
+      "bytes": 29537,
+      "sha256": "3560d02ddf93a3bc1c26391579797cdccf790b5e01e637307d83410a56b9fc75"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_test_values.py": {
+      "bytes": 635,
+      "sha256": "c7dea097d61003531b819564800e03757b229ec3e37948be4c9b0801fb75b6f4"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_tutor_pedagogy_guard.py": {
+      "bytes": 8557,
+      "sha256": "8676dc15b6eab56e7f605c0a297d077e361afb988b7c5cce0292c395ef408cb6"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/design_viewport_and_redundancy.py": {
+      "bytes": 43956,
+      "sha256": "14226413b04132941c02a313724fce56e173d84e3105858ae6988aba3e1f5382"
+    },
     "awf/components/skills/edit-scientific-article/component.yaml": {
       "bytes": 2232,
       "sha256": "e7e93ab4a184b0d3bc5b661e37fda05fe5ea9a8f7f00504e6c1c549c43e3240b"
@@ -4603,8 +5927,8 @@
       "sha256": "a4f0acd4c33bf0c11e8a0fb09b8bb06cc4a957951005878ec5e15710a0f8e001"
     },
     "awf/components/skills/html-ppt/component.yaml": {
-      "bytes": 71249,
-      "sha256": "b5a3e491b0b224faac20eeb0b8c37b1029e44f6c98517f66a10ef22c404412f5"
+      "bytes": 77140,
+      "sha256": "f1155335f62447b80d8a150a6e1216766a4ac5c059809ef5864aac3ce79b5652"
     },
     "awf/components/skills/html-ppt/releases/1.0.0-rc.15/source/PROVENANCE.md": {
       "bytes": 1144,
@@ -5330,9 +6654,61 @@
       "bytes": 832,
       "sha256": "348aeaadc05eb681943ae49341df90c1f942b186feae23d3b10d5ac9544958bd"
     },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/PROVENANCE.md": {
+      "bytes": 1144,
+      "sha256": "db458f6f9a00eea6caaa5079127952953b633ff4a417fe42970c78e1db2674d2"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/SKILL.md": {
+      "bytes": 40354,
+      "sha256": "431912baf04288570fd05dbb516faa7df40d0b7daa0b46b44d5333f7848647f8"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/agents/openai.yaml": {
+      "bytes": 210,
+      "sha256": "f2428bce09e0e9555261a06168388203a28773a4b34284019bb112c26a3406cf"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/assets/slide-template.html": {
+      "bytes": 8873,
+      "sha256": "34d01025a06fa28da7b50b6e5bb213d8316821268b0934e98f2f62d18210be4e"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/provenance/legacy-registration/register_html_ppt_rc13.py": {
+      "bytes": 11782,
+      "sha256": "56bf2497c2f25b98feef859ce676db386777ae7f17c45c4b613ed5d0f0edb324"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/references/background-synthesis-and-onboarding.md": {
+      "bytes": 21204,
+      "sha256": "fb40828fe275d3ae819186e2314e925ac79c90b17de195e9d1be8d63c1e8cd34"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/references/content-and-evidence.md": {
+      "bytes": 11369,
+      "sha256": "5472074b5af04dfc985df2f398b65830102cd61f304b908c6b75a09bce82c5ad"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/references/visual-and-interaction-review.md": {
+      "bytes": 7781,
+      "sha256": "8ae460d91ec6b376aac549eca0c1de812d21bcadc15f65b9ef9567b8d541848e"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/scripts/audit_single_slide_step.py": {
+      "bytes": 177463,
+      "sha256": "2555f32005c893e35084e7756b9d918a1f73dce79e785de3111c0158380b95bb"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/scripts/awf_pinned_dependency.py": {
+      "bytes": 1543,
+      "sha256": "b94e4633bae93997d067479e8d040d2289e0aac736e58dfba6bf4a478b7d9857"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/scripts/design_review_adapter.py": {
+      "bytes": 1271,
+      "sha256": "d79c21bc645076a2a8a671f15c8dc7a43b40747cc12212da9c9e6601f9ba9b75"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/tests/test_concrete_system_semantics.py": {
+      "bytes": 854,
+      "sha256": "367952836aecbf8b4c42c1bcaf24dced32ac321e6be58eb95f0a9e2103258322"
+    },
+    "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/tests/test_concrete_title_language.py": {
+      "bytes": 832,
+      "sha256": "348aeaadc05eb681943ae49341df90c1f942b186feae23d3b10d5ac9544958bd"
+    },
     "awf/registry.fragment.json": {
-      "bytes": 29694,
-      "sha256": "34d7b251d32e08ec042d410637d76dfcf5ede0fe8a2fa061bfd8a7868fe99a47"
+      "bytes": 31964,
+      "sha256": "6a2b479cf4df8f5cb37093361492776e5ff73e3d60ae24e4afb8283f1c48864a"
     },
     "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.26/versions.lock": {
       "bytes": 403,
@@ -5453,6 +6829,14 @@
     "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.40/workflow.yaml": {
       "bytes": 6055,
       "sha256": "cab5797481b68977de00263b0d2e4b56ae627fdbcb21de34537ea1675079c5fa"
+    },
+    "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/versions.lock": {
+      "bytes": 403,
+      "sha256": "6b500ab66873254dc1265dc44b9d471cb3d5dc74eaf0be0217ea7fdca514a2be"
+    },
+    "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.41/workflow.yaml": {
+      "bytes": 6055,
+      "sha256": "7220b44ba37e404590c3a762ff37cb5fcc9c99ccabf3117daaf7e637180a1120"
     },
     "awf/workflows/anti-goodhart-verification/releases/3.10.0-rc.1/source/ag_review_rc7.py": {
       "bytes": 8894,
@@ -5597,6 +6981,82 @@
     "awf/workflows/anti-goodhart-verification/releases/3.13.0-rc.1/workflow.yaml": {
       "bytes": 5826,
       "sha256": "db805e0537b4e038f6244778c1597e08cd8a08e74967a5bf9bd98df0c6f14518"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/ag_review_rc7.py": {
+      "bytes": 9690,
+      "sha256": "b444df3dba49a7cb98440fbdcbe0f69efe543c9a93b80ee3d9cd11a557ad22f1"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/bootstrap_rc314.py": {
+      "bytes": 1792,
+      "sha256": "e08a1f73c88749a3bf15706b82f54b9923b38f96b5f2785db53c1dc5f08fb5d6"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/publish_guard_rc314.py": {
+      "bytes": 16262,
+      "sha256": "80936ff674e540a4cf494ce9cccf69a740c44b3a2b39214912465bfb18399a98"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/refresh_fixture_policy.py": {
+      "bytes": 1428,
+      "sha256": "a17503628e7b9ae3d49c73108d58e6dfd83541f93dc1af92f977f975d8525f54"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/refresh_valid_receipt_fixture.py": {
+      "bytes": 1518,
+      "sha256": "d514256ad4fdf76a75d104f1a84082d924702513c75ec09e711da00c09bd008d"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/release_hashes.py": {
+      "bytes": 2242,
+      "sha256": "cf7ebb022ea2cef019ac1915cee9dbd30a5b2472f354fd04f4c28f39dcb82581"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/sync_json_contracts_rc314.py": {
+      "bytes": 2026,
+      "sha256": "61065cc93bee32500c9ed48cc2d2f159219ea9e467ce6f35dca54ef3d49eff7b"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/source/verify_full_route_rc314.py": {
+      "bytes": 10120,
+      "sha256": "4a3b9bdf31717a8cbd5e699b1334810de126db4a46e72f8155ad831dfd59eeb9"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/versions.lock": {
+      "bytes": 309,
+      "sha256": "b0f851b912af3a9eda62258bbb284aabab8d05d80fb43d398a8228ab09052a3f"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.1/workflow.yaml": {
+      "bytes": 6215,
+      "sha256": "3889eb10632a40f10a754c648676188ff5099139331d8c56b07136fbd0e2f482"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/ag_review_rc7.py": {
+      "bytes": 10221,
+      "sha256": "0a9fd6ae16791e134e6705e9fa01291957366b2c216c69501eda3f5cf78f10a2"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/bootstrap_rc314_rc2.py": {
+      "bytes": 1554,
+      "sha256": "b6d7e5f1fa47264d7efae2b14f07454a6106104a1009bfd29fb36fdd3cb985b8"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/publish_guard_rc314_rc2.py": {
+      "bytes": 14693,
+      "sha256": "4356edee8045ef3d0ed1b80bd5152f810751916b99e3439f1a603a3399984af6"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/refresh_fixture_policy.py": {
+      "bytes": 1428,
+      "sha256": "8213cfb6c45a852dc7876a3783b4624395929ac56dc1a07d6f958c1b88bbda8d"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/release_hashes.py": {
+      "bytes": 2218,
+      "sha256": "e0375c7e843a8c93cf966fe540b90057eccad5dec018b5dc42f6104b110b071f"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/sync_json_contracts_rc314_rc2.py": {
+      "bytes": 1854,
+      "sha256": "e7e4ee1619a9bae9e56aa203c05dc792294b5e84cbac12e537050c9bf57751a5"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/source/verify_full_route_rc314_rc2.py": {
+      "bytes": 10735,
+      "sha256": "c097d6d55bbda2d65f5eec6789fe555498664c375e15c74d912744c4ed582d47"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/versions.lock": {
+      "bytes": 309,
+      "sha256": "13596f1a5384c782f0c5042c5e46de37d7067cdd27cc9c25f0b940e7a5f71471"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.14.0-rc.2/workflow.yaml": {
+      "bytes": 6417,
+      "sha256": "0171f63d5854da2a62e27555e5a8ce8f7b3d7bb4b362794b9946bd4880012c2e"
     },
     "awf/workflows/anti-goodhart-verification/releases/3.7.0-rc.8/source/ag_review_rc7.py": {
       "bytes": 9200,
@@ -6058,6 +7518,30 @@
       "bytes": 5216,
       "sha256": "4493dcf1f38039ef9808cbee8bae385666d648bcab5e6579fac7078edbc3d6a0"
     },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/source/README.md": {
+      "bytes": 818,
+      "sha256": "ab4b6031d2986dbd3f9185a97119076b7904c729f1a55b04add6a6c36f98d7da"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/source/publish_closure_rc27_rc29_rc41.py": {
+      "bytes": 15413,
+      "sha256": "a1c77b06bdd05d72db365ce9ee40810876b2088a83358955caaa501140f13b5d"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/source/release_hashes.py": {
+      "bytes": 1894,
+      "sha256": "854d2692d2795ae665a8e71ff1efe9e89b28c12a04c169dbd0be1e3dd0d88037"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/source/test_public_route.py": {
+      "bytes": 53740,
+      "sha256": "c46989a7fd7e21bfaf90a82ff25469c0c4293d369a28dfa10bdc4bb60d4d71d5"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock": {
+      "bytes": 305,
+      "sha256": "d5b5295e95fc1e9d4b322e362619ac2bcabcf5887ea5c8a29ce7583a83089924"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.27/workflow.yaml": {
+      "bytes": 5216,
+      "sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b"
+    },
     "awf/workflows/editable-figure-pptx/releases/1.0.0-rc.2/versions.lock": {
       "bytes": 215,
       "sha256": "e166c2f808e2c8e68232b37ba630606e793a7cbcaaf4bc843e3fd46f52b0e9fd"
@@ -6178,6 +7662,14 @@
       "bytes": 5267,
       "sha256": "daef739a75747b643025567a9f00330f1beb9eb8eddb47f53265a5454a157327"
     },
+    "awf/workflows/html-ppt/releases/1.0.0-rc.26/versions.lock": {
+      "bytes": 330,
+      "sha256": "652a4bc3be5702943a503a2eb49a6b25cb3cda60f0e187e7ff267a6e769f49e6"
+    },
+    "awf/workflows/html-ppt/releases/1.0.0-rc.26/workflow.yaml": {
+      "bytes": 5267,
+      "sha256": "518f0fb35de677ca3d757e1406ef12a9b18af0841aab3c6086ad552cb7b813eb"
+    },
     "awf/workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock": {
       "bytes": 261,
       "sha256": "c9e63cd30ab111fa3a63a94fc59b497eac5c2b202be7bb4ed5ee0ebd328c4537"
@@ -6187,12 +7679,12 @@
       "sha256": "78fc99a8ec8978e22f525e7ac3cb149d76ecc7cd7cd6c022d782ae0492f1784e"
     },
     "scripts/build_public_distribution.py": {
-      "bytes": 22983,
-      "sha256": "68c758da57450cf863d59bc66f6966aab523e79cd79254b8a3bfabc4c46fa9f8"
+      "bytes": 23693,
+      "sha256": "971e77d9e56940d70821c8ab0b1b60a16bc7f6a76c634d2e836a8a7e7a1c2fd3"
     },
     "verify.py": {
-      "bytes": 21645,
-      "sha256": "e0c7dd799d8a9b1591087bc5566d5cd463f1a0a9f3ee32835f43654f55a70205"
+      "bytes": 23029,
+      "sha256": "ef33bb1f95f360c84445b4e9eca10c75bb9c1f7fba9492f065f7609abd984aec"
     }
   }
 }
