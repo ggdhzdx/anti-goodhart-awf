@@ -1,0 +1,265 @@
+# Bilingual AI-tell, puffery, and coined-label lexicon for scripts/check_revision.py
+#
+# Pattern lines:   category  python-regex        (matched case-insensitively per line)
+# Category lines:  @category  kind  description  (kind: remove = rewrite/strip candidate;
+#                                                 verify = valid only when backed by theorem/data;
+#                                                 label  = coined-label head noun or allowlist)
+# Established domain terms stay verbatim; every audit hit is a candidate for human/agent review.
+
+@ai_vocab remove LLM stock vocabulary; replace with concrete mechanisms or plain verbs
+ai_vocab \bdelv(e|es|ed|ing)\b
+ai_vocab \bunderscor(e|es|ed|ing)\b
+ai_vocab \bintricat(e|ely|acies|acy)\b
+ai_vocab \btapestry\b
+ai_vocab \btestament\b
+ai_vocab \bpivotal\b
+ai_vocab \bshowcas(e|es|ed|ing)\b
+ai_vocab \bfoster(s|ed|ing)?\b
+ai_vocab \brealms?\b
+ai_vocab \bseamless(ly)?\b
+ai_vocab \bharness(es|ed|ing)?\b
+ai_vocab \bmultifaceted\b
+ai_vocab \bnuanced?\b
+ai_vocab \bholistic(ally)?\b
+ai_vocab \bmeticulous(ly)?\b
+ai_vocab \bcommendabl(e|y)\b
+ai_vocab \bnoteworthy\b
+ai_vocab \bparamount\b
+ai_vocab \binvaluable\b
+ai_vocab \bvibrant\b
+ai_vocab \bembark(s|ed|ing)?\b
+ai_vocab \bunveil(s|ed|ing)?\b
+ai_vocab \bcutting[- ]edge\b
+ai_vocab \bever[- ](evolving|changing|growing|increasing)\b
+ai_vocab \bmyriad\b
+ai_vocab \bplethora\b
+ai_vocab \bdeep dive\b
+ai_vocab \bstreamlin(e|es|ed|ing)\b
+
+@hype remove unbacked significance hype; state exact problem or failure mode instead
+hype \bpav(e|es|ed|ing) the way\b
+hype \b(a|an|the) (crucial|pivotal|key|critical|significant|important|major) step (toward|towards|forward)\b
+hype \bopen(s|ed|ing)? (up )?(new|novel|exciting|promising) (avenues|directions|possibilities|opportunities|doors)\b
+hype \bshed(s|ding)? (new |some )?light (on|upon)\b
+hype \bbridg(e|es|ed|ing) (the|this|a|that) gap\b
+hype \bof (paramount|utmost|great|critical|vital) importance\b
+hype \brevolutioni[sz](e|es|ed|ing)\b
+hype \bgroundbreaking\b
+hype \bgame[- ]chang(er|ers|ing)\b
+hype \bunprecedented\b
+hype \b(new|novel) paradigm\b
+hype \bparadigm shift\b
+
+@opener remove formulaic openers; start directly with the technical problem or limitation
+opener \bin recent (years|decades)\b
+opener \bwith the (rapid|fast|continuous|swift|ongoing|explosive) (development|growth|advance|advancement|evolution|rise|proliferation)s? of\b
+opener \b(has|have) (attracted|received|garnered|drawn|gained) (increasing|growing|considerable|significant|much|extensive|widespread|great) (attention|interest)\b
+opener \bdespite (recent|significant|remarkable|substantial|great|tremendous) (advances|progress|advancements|success|efforts)\b
+opener \bin the (era|age) of\b
+
+@intensifier remove unquantified size/effort intensifiers; name exact datasets, counts, or ranges
+intensifier \bextensive (experiments|numerical|simulations?|evaluations?|studies|analys[ie]s|computational)\b
+intensifier \b(thorough|exhaustive) (experiments|evaluations?|analys[ie]s|numerical stud(y|ies)|benchmarks?)\b
+intensifier \ba (wide|broad|diverse) (range|variety|spectrum|array) of\b
+
+@novelty remove novelty padding; state concretely what prior work omits
+novelty \bto the best of (our|my) knowledge\b
+novelty \bfor the first time\b
+novelty \b(the )?first (work|paper|study|attempt|framework|method|approach) to\b
+novelty \bwe are the first\b
+
+@emphasis remove announced emphasis; let facts and placement carry weight
+emphasis \bit is (worth|important) (noting|mentioning|to note|to mention|to emphasi[sz]e|to highlight)\b
+emphasis \bit should be (noted|emphasi[sz]ed|pointed out|mentioned|stressed|highlighted)\b
+emphasis \bneedless to say\b
+
+@connective remove stacked additive connectives when opening consecutive sentences
+connective \b(moreover|furthermore|additionally)\b
+
+@copula remove copula avoidance ("serves as" -> "is")
+copula \bserv(e|es|ed|ing) as (a|an|the)\b
+copula \bstands? as (a|an|the)\b
+
+@parallelism remove rhetorical negative parallelisms
+parallelism \bnot (just|only|merely|simply) .{1,60}?,? but (also )?
+parallelism \bnot because .{1,60}? but because\b
+
+@ing_tail remove superficial participial -ing evaluation tails
+ing_tail ,\s*(highlighting|underscoring|showcasing|emphasi[sz]ing|signal(l)?ing|paving|marking|cementing)\b
+
+@vague_hedge remove vague unquantified hedges; replace with exact numbers/ranges or cut
+vague_hedge \bsomewhat\b
+vague_hedge \bfairly\b
+vague_hedge \bto (some|a certain) (extent|degree)\b
+
+@cue_colon remove conversational cue phrases before a colon
+cue_colon \b(the|our|my|one) (key|main|core|central|short|simple|big|real) (insight|answer|point|takeaway|idea|lesson|message)( here)?( is| was)?( simple| clear)?\s*:
+cue_colon \bthe (bottom line|upshot|takeaway|verdict|short version)\s*:
+cue_colon \bin (a nutshell|one sentence)\s*:
+cue_colon \b(simply put|put simply|to put it simply)\s*:
+cue_colon \b(here is|here's|here are) (why|how|what)\b
+
+@meta remove empty meta-narrative previews and recaps outside the Conclusion
+meta \bin this (section|subsection|chapter),? (we|I) (will |shall |now |first |briefly )*(discuss|present|describe|introduce|review|outline|explain)\b
+meta \b(the )?(remainder|rest) of (this|the) (paper|article|chapter|section) (is|are) (organi[sz]ed|structured|arranged)\b
+meta \bwe now (turn|proceed|move) to\b
+meta \bbefore (proceeding|turning to|moving on)\b
+meta \bthis (section|chapter) (has )?(presented|discussed|described|introduced|reviewed)\b
+
+@defensive remove self-deprecation, habitual exclusion lists, and stacked double hedges
+defensive \bwe (humbly|modestly)\b
+defensive \b(only|merely|just) a (first|small|preliminary|modest|tentative) (step|attempt)\b
+defensive \bwe do not (claim|intend|purport) to\b
+defensive \b(may|might|could) (potentially|possibly|perhaps|conceivably)\b
+defensive \b(possibly|potentially|perhaps) (may|might|could)\b
+defensive \b(might|may) (possibly )?suggest\b
+
+@figurative remove colloquial or commercial metaphors; describe physical/algorithmic actions instead
+figurative \bthrough the lens of\b
+figurative \bsilver bullet\b
+figurative \bholy grail\b
+figurative \btip of the iceberg\b
+figurative \bnorth star\b
+figurative \bplaybook\b
+figurative \blow-hanging fruit\b
+figurative \bdouble[- ]edged sword\b
+
+@scope verify strong claim verbs and quantifiers; verify theorem proof, statistical test, or proposal footing
+scope \bprov(e|es|ed|en|ing)\b
+scope \bguarantee(s|d)?\b
+scope \bsignificant(ly)?\b
+scope \buniversal(ly)?\b
+scope \balways\b
+scope \bnever\b
+scope \btransformative\b
+scope \bpioneer(s|ed|ing)?\b
+scope \bstate[- ]of[- ]the[- ]art\b
+
+@worklog verify internal engineering/debugging log terms in manuscript prose
+worklog \bsanity[- ]checks?\b
+worklog \bguardrails?\b
+worklog \b(we|i) (ran|re-?ran|executed|launched|debugged)\b
+worklog \bSlide\s+\d+\b
+
+# ---------------------------------------------------------------- Chinese rules
+
+@zh_boilerplate remove 中文空泛开头与意义套话
+zh_boilerplate 近年来[，,]
+zh_boilerplate 随着.{0,14}的?(快速|迅速|飞速|蓬勃|持续|日益)(发展|进步|普及|兴起)
+zh_boilerplate (受到|引起|得到)了?.{0,10}(越来越多|广泛|日益|高度|极大)的?(关注|重视)
+zh_boilerplate 具有(重要|十分重要|重大|深远)的?(理论|现实|实践|应用)(意义|价值)
+zh_boilerplate 填补了.{0,10}(空白|不足)
+zh_boilerplate 开辟了?.{0,8}(新路径|新方向|新领域|新纪元)
+
+@zh_exaggerated remove 中文过度夸张、绝对化与宏大造词（AWF SciWord 门禁）
+zh_exaggerated 从根本上(解释|克服|消除|解决|揭示|改变|扭转)
+zh_exaggerated (三|四大?)(大)?(动力学|微观|核心|理论)?支柱
+zh_exaggerated 第[一二三四](动力学|核心|关键)?支柱
+zh_exaggerated 彻底(打通|消除|截断|失活|解决|攻克|根除)
+zh_exaggerated 完全(囚禁|锁定|消除|截断)
+zh_exaggerated 全面(超越|碾压|领先)
+zh_exaggerated 超长循环
+zh_exaggerated 极具应用前景
+zh_exaggerated 直接证明了
+
+@zh_figurative remove 中文生造比喻与公文商业流行语
+zh_figurative 精准赋能|赋能
+zh_figurative 有力抓手|抓手
+zh_figurative 底层逻辑
+zh_figurative 顶层设计
+zh_figurative 护城河
+zh_figurative 组合拳
+zh_figurative 深耕.{0,8}领域
+zh_figurative 破局
+zh_figurative 新赛道
+zh_figurative (全链条|理论|完美)闭环
+zh_figurative 从源头上(解决|消除)
+zh_figurative 无缝衔接
+zh_figurative 实时对账
+zh_figurative 死弹簧
+zh_figurative 瘦身铠甲
+zh_figurative 防弹衣
+
+@zh_emphasis remove 中文空洞强调与高频连接词堆叠
+zh_emphasis 值得(注意|一提|关注|指出)的是
+zh_emphasis 需要(指出|强调|注意|说明)的是
+zh_emphasis 不难(发现|看出)
+zh_emphasis 显而易见
+zh_emphasis 众所周知
+zh_emphasis 毋庸置疑
+
+@zh_contrast remove 中文翻案腔（被反驳观点确有文献出处时保留）
+zh_contrast (不是|并非|不在于)[^，。！？；\n]{1,20}[，,]?(而是|而在于)
+zh_contrast 与其说[^。！？\n]{1,20}不如说
+zh_contrast (看似|表面上?)[^。！？\n]{1,20}(实则|实际上|其实)
+zh_contrast 说白了|说穿了|说到底
+
+@zh_cue_colon remove 中文提示语冒号与空转起手式
+zh_cue_colon (一句话(总结|说|概括)|简单说|核心(是|在于|观点)?|关键(是|在于)?|原因如下|本质上|换句话说)[：:]
+
+@zh_meta remove 中文元叙事预告与小结（结论节除外）
+zh_meta 本(节|章|小节)(将|主要|拟)?(介绍|讨论|阐述|回顾|概述)
+zh_meta 下面(我们)?(将|来)?(介绍|讨论|阐述)
+zh_meta (本文|全文)(的)?(结构|章节)?安排如下
+zh_meta 本(节|章)小结
+
+@zh_defensive remove 中文自贬、防御式否定与叠用限定
+zh_defensive (初步|粗浅|浅显|肤浅)的?(尝试|探索|思考)
+zh_defensive 抛砖引玉|笔者水平有限|不足之处敬请指正
+zh_defensive 本文并不(试图|声称|旨在)
+zh_defensive 在一定程度上可能|或许可能|可能也许|也许可能
+
+@zh_worklog verify 中文内部工程代号与调试口语残留
+zh_worklog PPT\s*第\s*\d+\s*页
+zh_worklog 完全拉平起点|拉平起点
+zh_worklog 补跑了|重跑了|临时脚本
+zh_worklog 兜底机制|回退机制
+
+@zh_scope verify 需核对定理证明、统计检验或有限样本口径的断言词
+zh_scope 显著(优于|提升|降低|改善|高于|低于)
+zh_scope 首次(提出|实现|揭示|发现)
+zh_scope 100%\s*(暴露|开放|一致|转化|选择性)
+
+# ---------------------------------------------------------------- Coined-label grammar
+
+@label_head label head nouns of coined labels such as "certification protocol"
+label_head protocols?
+label_head frameworks?
+label_head mechanisms?
+label_head pipelines?
+label_head paradigms?
+label_head architectures?
+label_head engines?
+label_head toolkits?
+label_head guardrails?
+label_head safeguards?
+label_head workflows?
+
+@label_ok label established domain terms skipped by the coined-label check
+label_ok (attention|gating|pricing|allocation|auction|incentive|direct|selection|matching|voting|reaction|charge-transfer|transport|recombination|degradation|adsorption|diffusion|dissociation|catalytic|relaxation|nucleation|growth|doping|passivation|screening) mechanism
+label_ok (network|neural|model|system|software|computer|transformer|encoder-decoder|molecular|device|tandem|heterojunction|interfacial) architecture
+label_ok (experimental|study|clinical|trial|treatment|communication|cryptographic|network|consensus|sampling|equilibration|annealing|fitting|parameterization|computational|characterization) protocol
+label_ok (theoretical|conceptual|analytical|bayesian|regulatory|legal|modeling|modelling|software|deep learning|machine learning|multiscale|thermodynamic|kinetic|continuum) framework
+label_ok (data|processing|preprocessing|analysis|rendering|training|inference|simulation|parameterization|visualization) pipeline
+label_ok (inference|search|game|physics|rendering|database|quantum|molecular) engine
+
+@zh_label_head label 中文拼凑标签中心词
+zh_label_head 机制
+zh_label_head 体系
+zh_label_head 框架
+zh_label_head 范式
+zh_label_head 闭环
+zh_label_head 协议
+zh_label_head 架构
+zh_label_head 护栏
+zh_label_head 底座
+zh_label_head 中台
+zh_label_head 飞轮
+
+@zh_label_ok label 中文常见合法专业术语（跳过拼凑标签告警）
+zh_label_ok (注意力|门控|激励|匹配|传导|作用|形成|反应|电荷转移|复合|降解|吸附|扩散|解离|催化|弛豫|成核|生长|掺杂|钝化|屏蔽)机制
+zh_label_ok (理论|概念|分析|研究|贝叶斯|建模|多尺度|热力学|动力学)框架
+zh_label_ok (网络|模型|系统|软件|计算|分子|器件|异质结|界面)架构
+zh_label_ok (通信|加密|共识|实验|临床|采样|退火|拟合|计算|表征)协议
+zh_label_ok (指标|评价|理论|标准|材料|共混|溶剂|催化|反应|电解液|缓冲)体系
+zh_label_ok (控制|反馈)闭环

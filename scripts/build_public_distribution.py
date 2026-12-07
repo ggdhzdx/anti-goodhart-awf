@@ -5,7 +5,8 @@ Co-located reproducible builder for the public GitHub distribution (`anti-goodha
 - `skill.design-anti-goodhart@1.0.0-rc.27` (`workflow design-anti-goodhart@1.0.0-rc.27`)
 - `skill.adaptive-interactive-tutor@1.0.0-rc.41` (`workflow adaptive-interactive-tutor@1.0.0-rc.41`)
 - `skill.anti-goodhart-verification@3.14.0-rc.2` (`workflow anti-goodhart-verification@3.14.0-rc.2`, plus `3.7.0-rc.7` through `3.14.0-rc.1`)
-- Preserves sibling `scientific-report-authoring@1.0.0-rc.13` (`SciWord`) and `editable-figure-pptx@1.0.0-rc.2` (`FigPPT`) closures and all previously published historical releases.
+- `workflow scientific-report-authoring@1.0.0-rc.38` (`SciWord`: `skill.author-plain-mechanism-brief@1.0.0-rc.25` + `skill.build-scientific-docx@1.0.0-rc.15` + `skill.edit-scientific-article@1.0.0-rc.13`, locked with `skill.anti-goodhart-verification@3.14.0-rc.2`, preserving historical `1.0.0-rc.13` & `1.0.0-rc.37`)
+- Preserves sibling `editable-figure-pptx@1.0.0-rc.2` (`FigPPT`) closure and all previously published historical releases.
 """
 from __future__ import annotations
 
@@ -26,7 +27,7 @@ WORKFLOWS: Dict[str, str] = {
     "anti-goodhart-verification": "3.14.0-rc.2",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.26",
-    "scientific-report-authoring": "1.0.0-rc.13",
+    "scientific-report-authoring": "1.0.0-rc.38",
     "editable-figure-pptx": "1.0.0-rc.2",
 }
 
@@ -35,8 +36,9 @@ LOCKED_SKILLS: Dict[str, str] = {
     "anti-goodhart-verification": "3.14.0-rc.2",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.29",
-    "edit-scientific-article": "1.0.0-rc.10",
-    "build-scientific-docx": "1.0.0-rc.12",
+    "author-plain-mechanism-brief": "1.0.0-rc.25",
+    "edit-scientific-article": "1.0.0-rc.13",
+    "build-scientific-docx": "1.0.0-rc.15",
     "build-editable-figure-pptx": "1.0.0-rc.2",
 }
 
@@ -56,6 +58,9 @@ SKILL_RELEASE_SERIES: Dict[str, Tuple[str, ...]] = {
         "3.14.0-rc.1",
         "3.14.0-rc.2",
     ),
+    "author-plain-mechanism-brief": ("1.0.0-rc.24", "1.0.0-rc.25"),
+    "build-scientific-docx": ("1.0.0-rc.12", "1.0.0-rc.14", "1.0.0-rc.15"),
+    "edit-scientific-article": ("1.0.0-rc.10", "1.0.0-rc.13"),
 }
 
 WORKFLOW_RELEASE_SERIES: Dict[str, Tuple[str, ...]] = {
@@ -73,6 +78,7 @@ WORKFLOW_RELEASE_SERIES: Dict[str, Tuple[str, ...]] = {
         "3.14.0-rc.1",
         "3.14.0-rc.2",
     ),
+    "scientific-report-authoring": ("1.0.0-rc.13", "1.0.0-rc.37", "1.0.0-rc.38"),
 }
 
 
@@ -123,9 +129,10 @@ def sync_workflow_series(
         if rel not in wf_entry["releases"]:
             raise KeyError(f"Missing workflow release {wf_id}@{rel} in AWF registry.yaml")
         keep_rels[rel] = wf_entry["releases"][rel]
+        rel_dir = Path(wf_entry["releases"][rel]["descriptor"]).parent
         copy_clean_dir(
-            AWF / f"workflows/{wf_id}/releases/{rel}",
-            OUT / f"awf/workflows/{wf_id}/releases/{rel}",
+            AWF / rel_dir,
+            OUT / "awf" / rel_dir,
         )
     latest_meta = wf_entry["releases"][latest_rel]
     fragment = {k: v for k, v in wf_entry.items() if k != "releases"}
@@ -162,8 +169,12 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
      - **v3.10–v3.11 Institutional & Gedankenexperiment Pack (`G6r`, `G3p`, `G7k`, `G7l`, `G2d`, `G7m`, `G6s`, `G4e`, `G3q`)** and **v3.8–v3.9 Model-Physics Red-Team & Formal Proof Pack (`G4d`, `G3m`, `G1f`, `G5u`, `G6q`, `G7j`, `G3o`, `G5v`, `G1g`, `G3n`, `G2c`, `G5w`)**.
 4. **`AWF Tutor V16` (`adaptive-interactive-tutor@1.0.0-rc.41` / `skill.adaptive-interactive-tutor@1.0.0-rc.41`)**:
    - Master-level interactive teaching, Scale-Adaptive Fractal Curriculum (`Chapter -> Station -> 3-Gate Micro-Loop`), Speaker-First Adaptive Pacing, Dual-Entry Independent Physics Red-Team Protocol, and Two-Level Macro-to-Micro Tri-Mode Co-Design (`TDD`, `GRILL`, `AUTONOMOUS_DUAL_EVOLVE`).
-5. **Bundled Sibling Output Workflows — `AWF SciWord` (`scientific-report-authoring@1.0.0-rc.13`) & `AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2`)**:
-   - Native-OMML scientific Word (`.docx`) authoring (`SCI_WORD`) and 100%-editable OpenXML scientific composite PowerPoint (`.pptx`) decomposition (`FIG_PPTX`).
+5. **`AWF SciWord` (`scientific-report-authoring@1.0.0-rc.38`) & `AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2`)**:
+   - **`AWF SciWord` (`scientific-report-authoring@1.0.0-rc.38`, locked with `AWF Guard 3.14.0-rc.2`)**:
+     - `skill.author-plain-mechanism-brief@1.0.0-rc.25`: 15 cognitive, anti-bloat, concrete-physical-action & evidence-quarantine gates across 5 layers (Page-1 `<=850`-char zero-jargon overview, `<=520`-char narrative paragraphs, Appendix D exploratory evidence quarantine, subgroup contrast guard, 4-auditor blind reader & heterogeneous model convergence, and `番茄：` / `pomo:` 3-station Pomodoro airlock authoring protocol);
+     - `skill.build-scientific-docx@1.0.0-rc.15`: Native-OMML Word (`.docx`) equation engine, OLE/3D model preservation, Word Track Changes + Rationale Comments builder, and baseline-aware DOCX auditor;
+     - `skill.edit-scientific-article@1.0.0-rc.13`: Bilingual (EN/ZH) AI-tell lexicon scanner, mathematical symbol/claim conservation checker, and manuscript revision regression suite.
+   - **`AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2` / `skill.build-editable-figure-pptx@1.0.0-rc.2`)**: 100%-editable OpenXML scientific composite PowerPoint (`.pptx`) decomposition (`FIG_PPTX`).
 
 ## Included Locked Closure
 
@@ -171,7 +182,7 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
 - `skill.design-anti-goodhart@1.0.0-rc.27` (`awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/`, plus immutable `1.0.0-rc.13`–`1.0.0-rc.26`)
 - `skill.adaptive-interactive-tutor@1.0.0-rc.41` (`awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.41/source/`, plus immutable `1.0.0-rc.26`–`1.0.0-rc.40`)
 - `skill.anti-goodhart-verification@3.14.0-rc.2` (`awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/`, plus `3.7.0-rc.7`–`3.14.0-rc.1`)
-- `skill.edit-scientific-article@1.0.0-rc.10`, `skill.build-scientific-docx@1.0.0-rc.12`, `skill.build-editable-figure-pptx@1.0.0-rc.2`
+- `skill.author-plain-mechanism-brief@1.0.0-rc.25` (`1.0.0-rc.24`–`1.0.0-rc.25`), `skill.build-scientific-docx@1.0.0-rc.15` (`1.0.0-rc.12`, `1.0.0-rc.14`–`1.0.0-rc.15`), `skill.edit-scientific-article@1.0.0-rc.13` (`1.0.0-rc.10`, `1.0.0-rc.13`), and `skill.build-editable-figure-pptx@1.0.0-rc.2`
 - Co-located reproducible builder at `scripts/build_public_distribution.py`, standalone verifier at `verify.py`, and mergeable registry fragment at `awf/registry.fragment.json`
 
 ## Quick Verification
@@ -187,7 +198,13 @@ python -B awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/scripts/aud
 python -B awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_anti_goodhart_gates.py --self-test
 python -B awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_anti_goodhart_gates.py --audit-self
 
-# 4. Run AWF Guard pure-NumPy 80-Subcheck (3.8.0-rc.1) & full 103-Subcheck (3.14.0-rc.2) self-tests & self-audits
+# 4. Run AWF SciWord (1.0.0-rc.38) 4-suite regression self-tests directly
+python -B awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py
+python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py
+python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py
+python -B awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py
+
+# 5. Run AWF Guard pure-NumPy 80-Subcheck (3.8.0-rc.1) & full 103-Subcheck (3.14.0-rc.2) self-tests & self-audits
 python -B awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
 python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --audit-self
 python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
@@ -295,6 +312,10 @@ def main() -> int:
     html_ppt_script = html_dir / "scripts/audit_single_slide_step.py"
     guard38_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
     guard314_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py"
+    brief_test = ROOT / "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py"
+    docx_selftest = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py"
+    docx_figsync = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py"
+    edit_selftest = ROOT / "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py"
 
     suites = [
         ("DesignAG 1.0.0-rc.27 18-Gate self-test", [sys.executable, "-B", str(design_script), "--self-test"]),
@@ -306,10 +327,21 @@ def main() -> int:
     for t_py in sorted((html_dir / "tests").glob("test_*.py")):
         suites.append((f"HTML-PPT test {{t_py.name}}", [sys.executable, "-B", str(t_py)]))
     suites.extend([
+        ("SciWord build-scientific-docx@1.0.0-rc.15 figure-sync rule test", [sys.executable, "-B", str(docx_figsync)]),
+        ("SciWord edit-scientific-article@1.0.0-rc.13 self-test", [sys.executable, "-B", str(edit_selftest)]),
         ("AWF Guard 3.8.0-rc.1 14-Slot x 80-Subcheck self-test", [sys.executable, "-B", str(guard38_script), "--self-test"]),
         ("AWF Guard 3.8.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard38_script), "--audit-self"]),
         ("AWF Guard 3.14.0-rc.2 recursive self-hosting audit", [sys.executable, "-B", str(guard314_script), "--audit-self"]),
     ])
+
+    has_docx = importlib.util.find_spec("docx") is not None
+    if args.require_formal_provers and not has_docx:
+        errors.append("python-docx missing under --require-formal-provers for SciWord 1.0.0-rc.38 self-tests")
+    elif has_docx:
+        suites.extend([
+            ("SciWord author-plain-mechanism-brief@1.0.0-rc.25 15-gate suite", [sys.executable, "-B", str(brief_test)]),
+            ("SciWord build-scientific-docx@1.0.0-rc.15 OMML/audit self-test", [sys.executable, "-B", str(docx_selftest)]),
+        ])
 
     has_formal = _has_full_formal_toolchain()
     if args.require_formal_provers and not has_formal:
@@ -328,9 +360,10 @@ def main() -> int:
         return 1
 
     formal_note = "103-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.14 AST dogfood verified (external Lean4/KeYmaeraX optional)"
+    sciword_note = "SciWord 1.0.0-rc.38 4-suite verified" if has_docx else "SciWord 1.0.0-rc.38 stdlib suites verified (python-docx optional)"
     print(
         f"PASS: {{len(manifest['files'])}} files verified; "
-        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({{formal_note}}) + SciWord + FigPPT closure verified"
+        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({{formal_note}}) + {{sciword_note}} + FigPPT closure verified"
     )
     return 0
 
@@ -351,7 +384,7 @@ def main() -> int:
     existing_frag = load(OUT / "awf/registry.fragment.json")
     preserved_wfs = {
         w["id"]: w for w in existing_frag.get("workflows", [])
-        if w["id"] in {"scientific-report-authoring", "editable-figure-pptx"}
+        if w["id"] in {"editable-figure-pptx"}
     }
     wf_fragments: List[Dict[str, Any]] = []
     for wf_id, latest_rel in WORKFLOWS.items():
@@ -424,7 +457,7 @@ def main() -> int:
         old_f.unlink()
     zip_name = (
         "anti-goodhart-awf-v3.14.0-rc.2-designag-v1.0.0-rc.27-"
-        "htmlppt-v1.0.0-rc.29-tutor-v1.0.0-rc.41-sciword-figppt.zip"
+        "htmlppt-v1.0.0-rc.29-tutor-v1.0.0-rc.41-sciword-v1.0.0-rc.38-figppt.zip"
     )
     zip_path = dist_dir / zip_name
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:

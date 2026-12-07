@@ -41,6 +41,56 @@
         "Project-specific terminology and conclusions remain project data",
         "DOCX mechanics require skill.build-scientific-docx"
       ]
+    },
+    "1.0.0-rc.13": {
+      "status": "validated",
+      "observed_at": "2026-12-02",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "scripts/self_test.py"
+      ],
+      "source_snapshot": "components/skills/edit-scientific-article/releases/1.0.0-rc.13/source",
+      "tree_sha256": "33057b87cfa7d6c74d1a832ebfef27e9e3e870e260fc5fb256131b305bd64cc2",
+      "depends_on": [],
+      "runtime_requirements": [
+        "Python 3.10+"
+      ],
+      "capabilities": [
+        "scientific-prose-editing",
+        "plain-language-before-formula-explanation",
+        "causal-chain-and-evidence-audit",
+        "reproducible-methods-and-figure-discussion",
+        "positive-interpretation-and-evidence-calibration",
+        "natural-scholarly-voice-anti-ai-cliche",
+        "grant-proposal-specialist-and-generalist-readability",
+        "pure-continuous-journal-prose-no-bullets-or-internal-codes",
+        "four-way-figure-caption-text-table-readback-synchronization",
+        "metric-onboarding-and-quantitative-capacity-accounting",
+        "measured-objective-scholarly-tone-de-exaggeration-and-de-absolutization",
+        "causal-panel-ordering-and-peak-vs-ensemble-distinction",
+        "complete-three-pillar-force-field-disclosure-and-standalone-unpacked-esi-notes",
+        "artifact-first-disk-provenance-methods-and-esi-authoring",
+        "zero-synthetic-validation-curve-enforcement",
+        "computational-chemistry-referee-8-point-audit-gate",
+        "formula-plugin-arithmetic-closure-and-kitagawa-oaxaca-table-sync",
+        "multi-role-6-persona-iterative-audit-and-fix-loop",
+        "operational-replication-completeness-and-zero-panel-duplication-gate",
+        "word-com-pdf-page-level-visual-inspection-gate",
+        "domain-agnostic-cross-disciplinary-writing-and-review-rules",
+        "lossy-compression-three-point-semantic-preservation-gate",
+        "four-role-three-round-preemptive-peer-review-closed-loop",
+        "deterministic-post-rewrite-invariant-and-omml-conservation-gate",
+        "bilingual-ai-tell-and-coined-label-lexicon-auditor",
+        "grant-proposal-parallel-aim-and-claim-feasibility-mode",
+        "out-of-manuscript-excluded-evidence-quarantine-register",
+        "dual-heterogeneous-gemini-carbon-and-codex-manuscript-review"
+      ],
+      "limitations": [
+        "Does not validate scientific claims without source evidence",
+        "Project-specific terminology and conclusions remain project data",
+        "DOCX mechanics require skill.build-scientific-docx"
+      ],
+      "provenance": "Audited under AWF Guard 3.13.0-rc.1; evidence reports/sciword-1.0.0-rc.21-ag-audit-20261202T012030Z.json (sha256 dc35d1a28e6ba8762a0fbc81b789664435e86780c16ffb6c3c35ec2a3ef3ac50)."
     }
   },
   "schema_version": 1

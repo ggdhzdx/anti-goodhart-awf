@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "skill.author-plain-mechanism-brief",
+  "kind": "skill",
+  "releases": {
+    "1.0.0-rc.24": {
+      "status": "validated",
+      "observed_at": "2026-12-03",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "tests/test_plain_brief_gates.py"
+      ],
+      "source_snapshot": "components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.24/source",
+      "tree_sha256": "d243fe62ba51839d263480b3980eeaa6f97208ff3b8a93b0061cbb14955334a3",
+      "depends_on": [
+        "skill.build-scientific-docx@1.0.0-rc.14"
+      ],
+      "runtime_requirements": [
+        "Python 3.10+",
+        "python-docx 1.x",
+        "lxml"
+      ],
+      "capabilities": [
+        "prewriting-stoichiometric-formula-and-code-reconciliation-gate",
+        "single-strike-external-channel-circuit-breaker-gate",
+        "two-round-hard-cap-and-local-bounded-delta-closeout-gate",
+        "fast-page-1-2-human-prose-calibration-workflow",
+        "natural-human-prose-anti-ai-rhetoric-and-anti-telegraph-gate",
+        "split-single-argument-figure-and-plain-visual-evidence-gate",
+        "standalone-computational-methods-chapter-separation",
+        "concrete-physical-subject-action-and-anti-abstract-jargon-gate",
+        "misleading-lookalike-misconception-guard",
+        "evidence-admissibility-and-quarantine-appendix-gate",
+        "hierarchical-subgroup-contrast-verification-gate",
+        "code-grounded-physics-redteam-audit-gate",
+        "dual-heterogeneous-gemini-carbon-and-codex-final-review-gate",
+        "twenty-gate-plain-mechanism-brief-verification"
+      ],
+      "limitations": [
+        "Designed for collaborator/experimentalist plain-language mechanism briefings rather than continuous-prose journal manuscripts.",
+        "Live heterogeneous audit requires node02 gemini-web-bridge and Windows Codex CLI."
+      ],
+      "provenance": "Audited under AWF Guard 3.13.0-rc.1; evidence reports/sciword-1.0.0-rc.37-ag-audit-20261203T123432Z.json (sha256 0211d882c732556b373bf2193c2f937f0330ffa2ef31ffc25fa0c72f027c0a75)."
+    },
+    "1.0.0-rc.25": {
+      "status": "validated",
+      "observed_at": "2026-12-07",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "tests/test_plain_brief_gates.py"
+      ],
+      "source_snapshot": "components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source",
+      "tree_sha256": "349b8e1f5b00cfd355244a9e6c845a7e8bfb1572d9247f149118b5aac3743e0a",
+      "depends_on": [
+        "skill.build-scientific-docx@1.0.0-rc.15",
+        "skill.anti-goodhart-verification@3.14.0-rc.2"
+      ],
+      "runtime_requirements": [
+        "Python 3.10+",
+        "python-docx 1.x",
+        "lxml"
+      ],
+      "capabilities": [
+        "prewriting-stoichiometric-formula-and-code-reconciliation-gate",
+        "single-strike-external-channel-circuit-breaker-gate",
+        "two-round-hard-cap-and-local-bounded-delta-closeout-gate",
+        "fast-page-1-2-human-prose-calibration-workflow",
+        "natural-human-prose-anti-ai-rhetoric-and-anti-telegraph-gate",
+        "split-single-argument-figure-and-plain-visual-evidence-gate",
+        "standalone-computational-methods-chapter-separation",
+        "concrete-physical-subject-action-and-anti-abstract-jargon-gate",
+        "misleading-lookalike-misconception-guard",
+        "evidence-admissibility-and-quarantine-appendix-gate",
+        "hierarchical-subgroup-contrast-verification-gate",
+        "code-grounded-physics-redteam-audit-gate",
+        "dual-heterogeneous-gemini-carbon-and-codex-final-review-gate",
+        "twenty-gate-plain-mechanism-brief-verification",
+        "pomodoro-airlock-progressive-disclosure-report-authoring"
+      ],
+      "limitations": [
+        "Designed for collaborator/experimentalist plain-language mechanism briefings rather than continuous-prose journal manuscripts.",
+        "Live heterogeneous audit requires node02 gemini-web-bridge and Windows Codex CLI."
+      ],
+      "provenance": "Audited under AWF Guard 3.14.0-rc.2; evidence reports/sciword-1.0.0-rc.38-ag-audit-20261207T013952Z.json (sha256 168c84fee9cf4a13990a6d2c7b9da3b82316eedb0159bffd7e5d72bbf031ec89)."
+    }
+  }
+}

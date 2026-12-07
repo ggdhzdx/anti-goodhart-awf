@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "scientific-report-authoring",
+  "release": "1.0.0-rc.37",
+  "status": "validated",
+  "purpose": "Domain-agnostic SciWord workflow enforcing Step-0 Pre-Writing Stoichiometric/Formula/Code Reconciliation, Four-Zone Low-Cognitive-Load Readability, Natural Human Prose Anti-AI-Tic Gates, Split Single-Argument Visual Evidence Grounding, Standalone Computational Methods Separation, Evidence Admissibility & Quarantine, Hierarchical Subgroup Scans, Single-Strike External Channel Circuit-Breaker, and <=2-Round Convergence with Local Bounded Delta-Closeout.",
+  "entry_skills": [
+    "skill.edit-scientific-article",
+    "skill.author-plain-mechanism-brief",
+    "skill.build-scientific-docx"
+  ],
+  "stages": [
+    {
+      "id": "select-manuscript-or-plain-brief-track",
+      "required": true,
+      "skill": "skill.edit-scientific-article"
+    },
+    {
+      "id": "enforce-20-gate-prewriting-reconciliation-two-round-cap-and-dual-hetero-review",
+      "required": false,
+      "skill": "skill.author-plain-mechanism-brief"
+    },
+    {
+      "id": "build-or-revise-versioned-docx",
+      "required": true,
+      "skill": "skill.build-scientific-docx"
+    },
+    {
+      "id": "audit-native-equations-and-visual-layout",
+      "required": true,
+      "skill": "skill.build-scientific-docx"
+    }
+  ],
+  "candidate_limitations": [
+    "Scientific claims require grounded disk provenance and dual heterogeneous checks.",
+    "Microsoft Word desktop visual inspection verifies final pagination."
+  ],
+  "scientific_gate": "20-gate plain_brief_gates.py (Step-0 reconciliation + <=2 full LLM rounds + bounded local delta-closeout).",
+  "version_lock": "versions.lock"
+}

@@ -20,8 +20,12 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
      - **v3.10–v3.11 Institutional & Gedankenexperiment Pack (`G6r`, `G3p`, `G7k`, `G7l`, `G2d`, `G7m`, `G6s`, `G4e`, `G3q`)** and **v3.8–v3.9 Model-Physics Red-Team & Formal Proof Pack (`G4d`, `G3m`, `G1f`, `G5u`, `G6q`, `G7j`, `G3o`, `G5v`, `G1g`, `G3n`, `G2c`, `G5w`)**.
 4. **`AWF Tutor V16` (`adaptive-interactive-tutor@1.0.0-rc.41` / `skill.adaptive-interactive-tutor@1.0.0-rc.41`)**:
    - Master-level interactive teaching, Scale-Adaptive Fractal Curriculum (`Chapter -> Station -> 3-Gate Micro-Loop`), Speaker-First Adaptive Pacing, Dual-Entry Independent Physics Red-Team Protocol, and Two-Level Macro-to-Micro Tri-Mode Co-Design (`TDD`, `GRILL`, `AUTONOMOUS_DUAL_EVOLVE`).
-5. **Bundled Sibling Output Workflows — `AWF SciWord` (`scientific-report-authoring@1.0.0-rc.13`) & `AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2`)**:
-   - Native-OMML scientific Word (`.docx`) authoring (`SCI_WORD`) and 100%-editable OpenXML scientific composite PowerPoint (`.pptx`) decomposition (`FIG_PPTX`).
+5. **`AWF SciWord` (`scientific-report-authoring@1.0.0-rc.38`) & `AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2`)**:
+   - **`AWF SciWord` (`scientific-report-authoring@1.0.0-rc.38`, locked with `AWF Guard 3.14.0-rc.2`)**:
+     - `skill.author-plain-mechanism-brief@1.0.0-rc.25`: 15 cognitive, anti-bloat, concrete-physical-action & evidence-quarantine gates across 5 layers (Page-1 `<=850`-char zero-jargon overview, `<=520`-char narrative paragraphs, Appendix D exploratory evidence quarantine, subgroup contrast guard, 4-auditor blind reader & heterogeneous model convergence, and `番茄：` / `pomo:` 3-station Pomodoro airlock authoring protocol);
+     - `skill.build-scientific-docx@1.0.0-rc.15`: Native-OMML Word (`.docx`) equation engine, OLE/3D model preservation, Word Track Changes + Rationale Comments builder, and baseline-aware DOCX auditor;
+     - `skill.edit-scientific-article@1.0.0-rc.13`: Bilingual (EN/ZH) AI-tell lexicon scanner, mathematical symbol/claim conservation checker, and manuscript revision regression suite.
+   - **`AWF FigPPT` (`editable-figure-pptx@1.0.0-rc.2` / `skill.build-editable-figure-pptx@1.0.0-rc.2`)**: 100%-editable OpenXML scientific composite PowerPoint (`.pptx`) decomposition (`FIG_PPTX`).
 
 ## Included Locked Closure
 
@@ -29,7 +33,7 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
 - `skill.design-anti-goodhart@1.0.0-rc.27` (`awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/`, plus immutable `1.0.0-rc.13`–`1.0.0-rc.26`)
 - `skill.adaptive-interactive-tutor@1.0.0-rc.41` (`awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.41/source/`, plus immutable `1.0.0-rc.26`–`1.0.0-rc.40`)
 - `skill.anti-goodhart-verification@3.14.0-rc.2` (`awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/`, plus `3.7.0-rc.7`–`3.14.0-rc.1`)
-- `skill.edit-scientific-article@1.0.0-rc.10`, `skill.build-scientific-docx@1.0.0-rc.12`, `skill.build-editable-figure-pptx@1.0.0-rc.2`
+- `skill.author-plain-mechanism-brief@1.0.0-rc.25` (`1.0.0-rc.24`–`1.0.0-rc.25`), `skill.build-scientific-docx@1.0.0-rc.15` (`1.0.0-rc.12`, `1.0.0-rc.14`–`1.0.0-rc.15`), `skill.edit-scientific-article@1.0.0-rc.13` (`1.0.0-rc.10`, `1.0.0-rc.13`), and `skill.build-editable-figure-pptx@1.0.0-rc.2`
 - Co-located reproducible builder at `scripts/build_public_distribution.py`, standalone verifier at `verify.py`, and mergeable registry fragment at `awf/registry.fragment.json`
 
 ## Quick Verification
@@ -45,7 +49,13 @@ python -B awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/scripts/aud
 python -B awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_anti_goodhart_gates.py --self-test
 python -B awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/scripts/awf_design_anti_goodhart_gates.py --audit-self
 
-# 4. Run AWF Guard pure-NumPy 80-Subcheck (3.8.0-rc.1) & full 103-Subcheck (3.14.0-rc.2) self-tests & self-audits
+# 4. Run AWF SciWord (1.0.0-rc.38) 4-suite regression self-tests directly
+python -B awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py
+python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py
+python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py
+python -B awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py
+
+# 5. Run AWF Guard pure-NumPy 80-Subcheck (3.8.0-rc.1) & full 103-Subcheck (3.14.0-rc.2) self-tests & self-audits
 python -B awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
 python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --audit-self
 python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --self-test

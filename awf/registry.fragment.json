@@ -26,16 +26,22 @@
       "latest_release": "1.0.0-rc.29"
     },
     {
+      "descriptor": "components/skills/author-plain-mechanism-brief/component.yaml",
+      "id": "skill.author-plain-mechanism-brief",
+      "kind": "skill",
+      "latest_release": "1.0.0-rc.25"
+    },
+    {
       "descriptor": "components/skills/edit-scientific-article/component.yaml",
       "id": "skill.edit-scientific-article",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.10"
+      "latest_release": "1.0.0-rc.13"
     },
     {
       "descriptor": "components/skills/build-scientific-docx/component.yaml",
       "id": "skill.build-scientific-docx",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.12"
+      "latest_release": "1.0.0-rc.15"
     },
     {
       "descriptor": "components/skills/build-editable-figure-pptx/component.yaml",
@@ -566,20 +572,37 @@
         "scientific writing",
         "AWF Scientific Report",
         "AWF SciWord",
-        "SciWord"
+        "SciWord",
+        "通俗机理报告",
+        "实验通俗报告",
+        "plain mechanism report"
       ],
-      "descriptor": "workflows/scientific-report-authoring/releases/1.0.0-rc.13/workflow.yaml",
-      "descriptor_sha256": "78fc99a8ec8978e22f525e7ac3cb149d76ecc7cd7cd6c022d782ae0492f1784e",
+      "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/workflow.yaml",
+      "descriptor_sha256": "b44acf3a83183da0d098d5c5bedd9a8712bb26fdf0fa93edcef3be733b45b8d2",
       "display_name": "AWF Scientific Report",
       "id": "scientific-report-authoring",
-      "lock": "workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock",
-      "lock_sha256": "c9e63cd30ab111fa3a63a94fc59b497eac5c2b202be7bb4ed5ee0ebd328c4537",
+      "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/versions.lock",
+      "lock_sha256": "c840e9ad31b5284815ea180a7dc20d962b1e3f30f7c63bd8d185065474d9c16c",
       "releases": {
         "1.0.0-rc.13": {
           "descriptor": "workflows/scientific-report-authoring/releases/1.0.0-rc.13/workflow.yaml",
           "descriptor_sha256": "78fc99a8ec8978e22f525e7ac3cb149d76ecc7cd7cd6c022d782ae0492f1784e",
           "lock": "workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock",
           "lock_sha256": "c9e63cd30ab111fa3a63a94fc59b497eac5c2b202be7bb4ed5ee0ebd328c4537",
+          "status": "validated"
+        },
+        "1.0.0-rc.37": {
+          "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.37/workflow.yaml",
+          "descriptor_sha256": "e64268a1f3bd246c37f0ffe4a6dc2ad538ecf6ef21ba7be55da94c76f36b5d41",
+          "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.37/versions.lock",
+          "lock_sha256": "24eabab558c819fca7685e676cf5c53fa328675bef0ed78922f973ed220ddf29",
+          "status": "validated"
+        },
+        "1.0.0-rc.38": {
+          "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/workflow.yaml",
+          "descriptor_sha256": "b44acf3a83183da0d098d5c5bedd9a8712bb26fdf0fa93edcef3be733b45b8d2",
+          "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/versions.lock",
+          "lock_sha256": "c840e9ad31b5284815ea180a7dc20d962b1e3f30f7c63bd8d185065474d9c16c",
           "status": "validated"
         }
       }

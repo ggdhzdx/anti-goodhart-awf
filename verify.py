@@ -385,6 +385,18 @@ def main() -> int:
     "awf/workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock": {
         "skill.build-scientific-docx": "1.0.0-rc.12",
         "skill.edit-scientific-article": "1.0.0-rc.10"
+    },
+    "awf/workflows/scientific-report-authoring-releases/1.0.0-rc.37/versions.lock": {
+        "skill.author-plain-mechanism-brief": "1.0.0-rc.24",
+        "skill.build-scientific-docx": "1.0.0-rc.14",
+        "skill.edit-scientific-article": "1.0.0-rc.13"
+    },
+    "awf/workflows/scientific-report-authoring-releases/1.0.0-rc.38/versions.lock": {
+        "skill.anti-goodhart-verification": "3.14.0-rc.2",
+        "skill.author-plain-mechanism-brief": "1.0.0-rc.25",
+        "skill.build-scientific-docx": "1.0.0-rc.15",
+        "skill.edit-scientific-article": "1.0.0-rc.13",
+        "tool.awf-repository-verifier": "1.0.0-rc.10"
     }
 }
 
@@ -426,6 +438,10 @@ def main() -> int:
     html_ppt_script = html_dir / "scripts/audit_single_slide_step.py"
     guard38_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
     guard314_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py"
+    brief_test = ROOT / "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py"
+    docx_selftest = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py"
+    docx_figsync = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py"
+    edit_selftest = ROOT / "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py"
 
     suites = [
         ("DesignAG 1.0.0-rc.27 18-Gate self-test", [sys.executable, "-B", str(design_script), "--self-test"]),
@@ -437,10 +453,21 @@ def main() -> int:
     for t_py in sorted((html_dir / "tests").glob("test_*.py")):
         suites.append((f"HTML-PPT test {t_py.name}", [sys.executable, "-B", str(t_py)]))
     suites.extend([
+        ("SciWord build-scientific-docx@1.0.0-rc.15 figure-sync rule test", [sys.executable, "-B", str(docx_figsync)]),
+        ("SciWord edit-scientific-article@1.0.0-rc.13 self-test", [sys.executable, "-B", str(edit_selftest)]),
         ("AWF Guard 3.8.0-rc.1 14-Slot x 80-Subcheck self-test", [sys.executable, "-B", str(guard38_script), "--self-test"]),
         ("AWF Guard 3.8.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard38_script), "--audit-self"]),
         ("AWF Guard 3.14.0-rc.2 recursive self-hosting audit", [sys.executable, "-B", str(guard314_script), "--audit-self"]),
     ])
+
+    has_docx = importlib.util.find_spec("docx") is not None
+    if args.require_formal_provers and not has_docx:
+        errors.append("python-docx missing under --require-formal-provers for SciWord 1.0.0-rc.38 self-tests")
+    elif has_docx:
+        suites.extend([
+            ("SciWord author-plain-mechanism-brief@1.0.0-rc.25 15-gate suite", [sys.executable, "-B", str(brief_test)]),
+            ("SciWord build-scientific-docx@1.0.0-rc.15 OMML/audit self-test", [sys.executable, "-B", str(docx_selftest)]),
+        ])
 
     has_formal = _has_full_formal_toolchain()
     if args.require_formal_provers and not has_formal:
@@ -459,9 +486,10 @@ def main() -> int:
         return 1
 
     formal_note = "103-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.14 AST dogfood verified (external Lean4/KeYmaeraX optional)"
+    sciword_note = "SciWord 1.0.0-rc.38 4-suite verified" if has_docx else "SciWord 1.0.0-rc.38 stdlib suites verified (python-docx optional)"
     print(
         f"PASS: {len(manifest['files'])} files verified; "
-        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({formal_note}) + SciWord + FigPPT closure verified"
+        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({formal_note}) + {sciword_note} + FigPPT closure verified"
     )
     return 0
 
