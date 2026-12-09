@@ -30,7 +30,7 @@ def _has_full_formal_toolchain() -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.14.0-rc.2 --self-test")
+    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.16.0-rc.1 --self-test")
     args = parser.parse_args()
 
     errors = []
@@ -198,6 +198,16 @@ def main() -> int:
         "skill.anti-goodhart-verification": "3.14.0-rc.2",
         "skill.manage-agent-workflows": "1.0.2",
         "tool.awf-repository-verifier": "1.0.0-rc.10"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.15.0-rc.1/versions.lock": {
+        "skill.anti-goodhart-verification": "3.15.0-rc.1",
+        "skill.manage-agent-workflows": "1.0.2",
+        "tool.awf-repository-verifier": "1.0.0-rc.10"
+    },
+    "awf/workflows/anti-goodhart-verification/releases/3.16.0-rc.1/versions.lock": {
+        "skill.anti-goodhart-verification": "3.16.0-rc.1",
+        "skill.manage-agent-workflows": "1.0.2",
+        "tool.awf-repository-verifier": "1.0.0-rc.11"
     },
     "awf/workflows/anti-goodhart-verification/releases/3.7.0-rc.8/versions.lock": {
         "skill.anti-goodhart-verification": "3.7.0-rc.8",
@@ -437,7 +447,7 @@ def main() -> int:
     html_dir = ROOT / "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source"
     html_ppt_script = html_dir / "scripts/audit_single_slide_step.py"
     guard38_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
-    guard314_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py"
+    guard316_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
     brief_test = ROOT / "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py"
     docx_selftest = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py"
     docx_figsync = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py"
@@ -457,7 +467,7 @@ def main() -> int:
         ("SciWord edit-scientific-article@1.0.0-rc.13 self-test", [sys.executable, "-B", str(edit_selftest)]),
         ("AWF Guard 3.8.0-rc.1 14-Slot x 80-Subcheck self-test", [sys.executable, "-B", str(guard38_script), "--self-test"]),
         ("AWF Guard 3.8.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard38_script), "--audit-self"]),
-        ("AWF Guard 3.14.0-rc.2 recursive self-hosting audit", [sys.executable, "-B", str(guard314_script), "--audit-self"]),
+        ("AWF Guard 3.16.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard316_script), "--audit-self"]),
     ])
 
     has_docx = importlib.util.find_spec("docx") is not None
@@ -473,7 +483,7 @@ def main() -> int:
     if args.require_formal_provers and not has_formal:
         errors.append("Formal toolchain (Pint/Z3/RDKit/Arb/Hypothesis/Lean 4/KeYmaera X) missing under --require-formal-provers")
     elif has_formal:
-        suites.append(("AWF Guard 3.14.0-rc.2 14-Slot x 103-Subcheck formal self-test", [sys.executable, "-B", str(guard314_script), "--self-test"]))
+        suites.append(("AWF Guard 3.16.0-rc.1 14-Slot x 105-Subcheck formal self-test", [sys.executable, "-B", str(guard316_script), "--self-test"]))
 
     for label, cmd in suites:
         proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
@@ -485,11 +495,11 @@ def main() -> int:
         print("\n".join(errors))
         return 1
 
-    formal_note = "103-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.14 AST dogfood verified (external Lean4/KeYmaeraX optional)"
+    formal_note = "105-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.16 AST dogfood verified (external Lean4/KeYmaeraX optional)"
     sciword_note = "SciWord 1.0.0-rc.38 4-suite verified" if has_docx else "SciWord 1.0.0-rc.38 stdlib suites verified (python-docx optional)"
     print(
         f"PASS: {len(manifest['files'])} files verified; "
-        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({formal_note}) + {sciword_note} + FigPPT closure verified"
+        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.16.0-rc.1 ({formal_note}) + {sciword_note} + FigPPT closure verified"
     )
     return 0
 

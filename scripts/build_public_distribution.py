@@ -4,7 +4,7 @@ Co-located reproducible builder for the public GitHub distribution (`anti-goodha
 - `skill.html-ppt@1.0.0-rc.29` (`workflow html-ppt@1.0.0-rc.26`)
 - `skill.design-anti-goodhart@1.0.0-rc.27` (`workflow design-anti-goodhart@1.0.0-rc.27`)
 - `skill.adaptive-interactive-tutor@1.0.0-rc.41` (`workflow adaptive-interactive-tutor@1.0.0-rc.41`)
-- `skill.anti-goodhart-verification@3.14.0-rc.2` (`workflow anti-goodhart-verification@3.14.0-rc.2`, plus `3.7.0-rc.7` through `3.14.0-rc.1`)
+- `skill.anti-goodhart-verification@3.16.0-rc.1` (`workflow anti-goodhart-verification@3.16.0-rc.1`, plus `3.7.0-rc.7` through `3.15.0-rc.1`)
 - `workflow scientific-report-authoring@1.0.0-rc.38` (`SciWord`: `skill.author-plain-mechanism-brief@1.0.0-rc.25` + `skill.build-scientific-docx@1.0.0-rc.15` + `skill.edit-scientific-article@1.0.0-rc.13`, locked with `skill.anti-goodhart-verification@3.14.0-rc.2`, preserving historical `1.0.0-rc.13` & `1.0.0-rc.37`)
 - Preserves sibling `editable-figure-pptx@1.0.0-rc.2` (`FigPPT`) closure and all previously published historical releases.
 """
@@ -24,7 +24,7 @@ if not AWF.exists():
 
 WORKFLOWS: Dict[str, str] = {
     "design-anti-goodhart": "1.0.0-rc.27",
-    "anti-goodhart-verification": "3.14.0-rc.2",
+    "anti-goodhart-verification": "3.16.0-rc.1",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.26",
     "scientific-report-authoring": "1.0.0-rc.38",
@@ -33,7 +33,7 @@ WORKFLOWS: Dict[str, str] = {
 
 LOCKED_SKILLS: Dict[str, str] = {
     "design-anti-goodhart": "1.0.0-rc.27",
-    "anti-goodhart-verification": "3.14.0-rc.2",
+    "anti-goodhart-verification": "3.16.0-rc.1",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.29",
     "author-plain-mechanism-brief": "1.0.0-rc.25",
@@ -57,6 +57,8 @@ SKILL_RELEASE_SERIES: Dict[str, Tuple[str, ...]] = {
         "3.13.0-rc.1",
         "3.14.0-rc.1",
         "3.14.0-rc.2",
+        "3.15.0-rc.1",
+        "3.16.0-rc.1",
     ),
     "author-plain-mechanism-brief": ("1.0.0-rc.24", "1.0.0-rc.25"),
     "build-scientific-docx": ("1.0.0-rc.12", "1.0.0-rc.14", "1.0.0-rc.15"),
@@ -77,6 +79,8 @@ WORKFLOW_RELEASE_SERIES: Dict[str, Tuple[str, ...]] = {
         "3.13.0-rc.1",
         "3.14.0-rc.1",
         "3.14.0-rc.2",
+        "3.15.0-rc.1",
+        "3.16.0-rc.1",
     ),
     "scientific-report-authoring": ("1.0.0-rc.13", "1.0.0-rc.37", "1.0.0-rc.38"),
 }
@@ -149,7 +153,7 @@ def sync_workflow_series(
 def build_readme() -> str:
     return """# AWF Anti-Goodhart Universal Input-Onion-Output Suite (`AWF HTML-PPT` + `AWF DesignAG` + `AWF Guard` + `AWF Tutor` + `AWF SciWord` + `AWF FigPPT`)
 
-Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AWF)** 9-Role Universal Input-Background-Understanding-Output Onion Control Bus (`BackgroundSynthesizer + EvidenceIngest` $\\to$ `AWF Tutor / Onion Peeling + DevilReviewer` $\\to$ `OmniArtifactHub` [driving independent sibling output workflows `AWF HTML-PPT`, `AWF SciWord`, and `AWF FigPPT`] $\\to$ `AWF DesignAG` 18-Gate + `AWF Guard` 103-Subcheck Formal, Institutional, Chem-Semantic, Ratchet & Pomodoro Airlock Verification):
+Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AWF)** 9-Role Universal Input-Background-Understanding-Output Onion Control Bus (`BackgroundSynthesizer + EvidenceIngest` $\\to$ `AWF Tutor / Onion Peeling + DevilReviewer` $\\to$ `OmniArtifactHub` [driving independent sibling output workflows `AWF HTML-PPT`, `AWF SciWord`, and `AWF FigPPT`] $\\to$ `AWF DesignAG` 18-Gate + `AWF Guard` 105-Subcheck Pre-Code Physics Anchors, Dumb-Surrogate Meta-Kill, `<0.2s` Fast Operator 2-Strike Circuit-Breaker, Formal, Institutional, Chem-Semantic, Ratchet & Pomodoro Airlock Verification):
 
 > **Module Independence Note**: `AWF HTML-PPT` (`html-ppt@1.0.0-rc.26`) depends **only** on `skill.html-ppt@1.0.0-rc.29`, `skill.design-anti-goodhart@1.0.0-rc.27`, and `skill.anti-goodhart-verification@3.8.0-rc.1`. `AWF SciWord` and `AWF FigPPT` are independent sibling workflows bundled in this shared public repository for users of the full Onion Suite.
 
@@ -161,9 +165,10 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
    - **Beyond-PDF 4-Rung Domain Background Synthesis (`domain_background_bridge`), Pre-Background Paper-Recipe Leak Guard & Opening Rung-1 Macro-Stakes Grounding (`D13`), Unread-PDF Value Triage (`ai_value_triage`), Unconditional Zero Slide-Count MCQ Law, Outsider Anti-Collusion Blind Reader (`--verify-blind-reader`), and Tri-Mode 1-Slide-Per-Step Enforcer (`audit_single_slide_step.py`)**.
 2. **`AWF DesignAG` (`design-anti-goodhart@1.0.0-rc.27` / `skill.design-anti-goodhart@1.0.0-rc.27`)**:
    - **18 Automated Design & Pedagogical Gates (`D1`–`D18`)** and **7 Redlines (`R1`–`R7`)**, Content-Driven DOM Spatial Topology Diversity & SVG Containment Guards, Dual-Rubric Quantitative Scorer, Ed25519 Signed Multimodal Review Verification, Canvas-vs-Dialogue Anti-Dilution, 3-Step Wittgenstein Ladder (`Bridge -> Deconstruct -> Replace`), and `Teach-on-Miss` + Isomorphic Re-Grill Closure.
-3. **`AWF Guard` (`anti-goodhart-verification@3.14.0-rc.2` / `skill.anti-goodhart-verification@3.14.0-rc.2`, plus `3.7.0-rc.7`–`3.14.0-rc.1`)**:
-   - **14 Orthogonal Universal Slots $\\times$ 103 Automated Anti-Goodhart, Formal Proof & Certified Scientific Computing Sub-Checks (`G1`–`G7`) + 96-Function Force-PASS Mutation Adequacy + 144 Negative Controls**:
-     - **v3.14 Pre-Flight Progressive Disclosure & Hardened Cognitive Pomodoro Airlock Pack (`G6v`, `G6w`, `G7o`)**: Inverse-hazard step/file quota compiler (`--init-pomodoro` / `--compile-pomodoro`), 1-hop progressive-disclosure brief cards (`--unlock-next`), and full-tree SHA-256 snapshot diff + frozen read-only hash lock + automatic `FalseGreen` & outer-glue scans + optional cross-family blind formula audits on bell ring (`--verify-bell` / `--export-blind-card`);
+3. **`AWF Guard` (`anti-goodhart-verification@3.16.0-rc.1` / `skill.anti-goodhart-verification@3.16.0-rc.1`, plus `3.7.0-rc.7`–`3.15.0-rc.1`)**:
+   - **14 Orthogonal Universal Slots $\\times$ 105 Automated Anti-Goodhart, Pre-Code Physics Anchor, Formal Proof & Certified Scientific Computing Sub-Checks (`G1`–`G7`) + 100-Function Force-PASS Mutation Adequacy + 156 Negative Controls**:
+     - **v3.16 Pre-Code Anti-Collusion Physics Anchors, Dumb-Surrogate Meta-Kill & `<0.2s` Fast Operator 2-Strike Physical Circuit-Breaker Pack (`G1h`, `G6x`, `ag_phys_fast.py`)**: Heterogeneous Red/Blue anchor separation, closed-form elementary formula oracle lock (banning pasted magic float literals), locked 3D/scalar confounder checks, mandatory kill of built-in dumb surrogates (`const_zero`, `pure_distance_blind_gaussian`, `monotonic_linear_blind`), engine-generated random $SO(3)$/PBC/4th-order finite-difference probes, exact `file.py:L<line>` anti-masking/plot-readonly/sample-conservation checks ($N_{\\text{in}} == N_{\\text{out}}$), and a hard 2-strike physical circuit-breaker (`--init-physics-stubs` / `--lock-physics-stubs` / `--fast-check-operator`);
+     - **v3.14–v3.15 Pre-Flight Progressive Disclosure & Hardened Cognitive Pomodoro Airlock Pack (`G6v`, `G6w`, `G7o`)**: Inverse-hazard step/file quota compiler (`--init-pomodoro` / `--compile-pomodoro`), 1-hop progressive-disclosure brief cards (`--unlock-next`), and full-tree SHA-256 snapshot diff + frozen read-only hash lock + automatic `FalseGreen` & outer-glue scans (`--verify-bell` / `--export-blind-card`);
      - **v3.13 Executable Harness Ratchet, Heterogeneous Cross-Audit & Pre-Flight Hazard Pack (`G6t`, `G7n`, `G6u`)**: Monotonic SHA-256 hash-chained `.ag_ratchet/` escape-to-gate compiler (`G6t`), cross-family blind denamed-AST audit (`G7n`), and quantitative pre-flight Goodhart hazard scanner (`G6u` / `--preflight-hazard` / `--run-ratchet`);
      - **v3.12 Computational Chemistry Semantic Fidelity Pack (`G2e`, `G5x`)**: Chemical concept foil bank & orthogonal single-factor counterfactuals (`G2e`) plus `1 atm -> 1 M` standard-state shifts, spherical/radial measure Jacobians & Boltzmann degeneracy audits (`G5x`);
      - **v3.10–v3.11 Institutional & Gedankenexperiment Pack (`G6r`, `G3p`, `G7k`, `G7l`, `G2d`, `G7m`, `G6s`, `G4e`, `G3q`)** and **v3.8–v3.9 Model-Physics Red-Team & Formal Proof Pack (`G4d`, `G3m`, `G1f`, `G5u`, `G6q`, `G7j`, `G3o`, `G5v`, `G1g`, `G3n`, `G2c`, `G5w`)**.
@@ -181,7 +186,7 @@ Public, portable multi-workflow distribution of the **Agent Workflow Foundry (AW
 - `skill.html-ppt@1.0.0-rc.29` (`awf/components/skills/html-ppt/releases/1.0.0-rc.29/source/`, plus immutable `1.0.0-rc.15`–`1.0.0-rc.28`)
 - `skill.design-anti-goodhart@1.0.0-rc.27` (`awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.27/source/`, plus immutable `1.0.0-rc.13`–`1.0.0-rc.26`)
 - `skill.adaptive-interactive-tutor@1.0.0-rc.41` (`awf/components/skills/adaptive-interactive-tutor/releases/1.0.0-rc.41/source/`, plus immutable `1.0.0-rc.26`–`1.0.0-rc.40`)
-- `skill.anti-goodhart-verification@3.14.0-rc.2` (`awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/`, plus `3.7.0-rc.7`–`3.14.0-rc.1`)
+- `skill.anti-goodhart-verification@3.16.0-rc.1` (`awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/`, plus `3.7.0-rc.7`–`3.15.0-rc.1`)
 - `skill.author-plain-mechanism-brief@1.0.0-rc.25` (`1.0.0-rc.24`–`1.0.0-rc.25`), `skill.build-scientific-docx@1.0.0-rc.15` (`1.0.0-rc.12`, `1.0.0-rc.14`–`1.0.0-rc.15`), `skill.edit-scientific-article@1.0.0-rc.13` (`1.0.0-rc.10`, `1.0.0-rc.13`), and `skill.build-editable-figure-pptx@1.0.0-rc.2`
 - Co-located reproducible builder at `scripts/build_public_distribution.py`, standalone verifier at `verify.py`, and mergeable registry fragment at `awf/registry.fragment.json`
 
@@ -204,10 +209,11 @@ python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/sourc
 python -B awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py
 python -B awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py
 
-# 5. Run AWF Guard pure-NumPy 80-Subcheck (3.8.0-rc.1) & full 103-Subcheck (3.14.0-rc.2) self-tests & self-audits
+# 5. Run AWF Guard <0.2s Pre-Code Physics Anchor & Fast Operator CLI (3.16.0-rc.1) or full 105-Subcheck self-tests
+python -B awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/scripts/ag_phys_fast.py --help
 python -B awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
-python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --audit-self
-python -B awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
+python -B awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py --audit-self
+python -B awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py --self-test
 ```
 """
 
@@ -246,7 +252,7 @@ def _has_full_formal_toolchain() -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.14.0-rc.2 --self-test")
+    parser.add_argument("--require-formal-provers", action="store_true", help="Require Lean 4 + KeYmaera X + formal Python stack for Guard 3.16.0-rc.1 --self-test")
     args = parser.parse_args()
 
     errors = []
@@ -311,7 +317,7 @@ def main() -> int:
     html_dir = ROOT / "awf/components/skills/html-ppt/releases/1.0.0-rc.29/source"
     html_ppt_script = html_dir / "scripts/audit_single_slide_step.py"
     guard38_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.8.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
-    guard314_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.14.0-rc.2/source/scripts/awf_universal_anti_goodhart_gates.py"
+    guard316_script = ROOT / "awf/components/skills/anti-goodhart-verification/releases/3.16.0-rc.1/source/scripts/awf_universal_anti_goodhart_gates.py"
     brief_test = ROOT / "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.25/source/tests/test_plain_brief_gates.py"
     docx_selftest = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/self_test.py"
     docx_figsync = ROOT / "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.15/source/scripts/test_figure_sync_rule.py"
@@ -331,7 +337,7 @@ def main() -> int:
         ("SciWord edit-scientific-article@1.0.0-rc.13 self-test", [sys.executable, "-B", str(edit_selftest)]),
         ("AWF Guard 3.8.0-rc.1 14-Slot x 80-Subcheck self-test", [sys.executable, "-B", str(guard38_script), "--self-test"]),
         ("AWF Guard 3.8.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard38_script), "--audit-self"]),
-        ("AWF Guard 3.14.0-rc.2 recursive self-hosting audit", [sys.executable, "-B", str(guard314_script), "--audit-self"]),
+        ("AWF Guard 3.16.0-rc.1 recursive self-hosting audit", [sys.executable, "-B", str(guard316_script), "--audit-self"]),
     ])
 
     has_docx = importlib.util.find_spec("docx") is not None
@@ -347,7 +353,7 @@ def main() -> int:
     if args.require_formal_provers and not has_formal:
         errors.append("Formal toolchain (Pint/Z3/RDKit/Arb/Hypothesis/Lean 4/KeYmaera X) missing under --require-formal-provers")
     elif has_formal:
-        suites.append(("AWF Guard 3.14.0-rc.2 14-Slot x 103-Subcheck formal self-test", [sys.executable, "-B", str(guard314_script), "--self-test"]))
+        suites.append(("AWF Guard 3.16.0-rc.1 14-Slot x 105-Subcheck formal self-test", [sys.executable, "-B", str(guard316_script), "--self-test"]))
 
     for label, cmd in suites:
         proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
@@ -359,11 +365,11 @@ def main() -> int:
         print("\\n".join(errors))
         return 1
 
-    formal_note = "103-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.14 AST dogfood verified (external Lean4/KeYmaeraX optional)"
+    formal_note = "105-subcheck formal provers verified" if has_formal else "80-subcheck pure-NumPy + 3.16 AST dogfood verified (external Lean4/KeYmaeraX optional)"
     sciword_note = "SciWord 1.0.0-rc.38 4-suite verified" if has_docx else "SciWord 1.0.0-rc.38 stdlib suites verified (python-docx optional)"
     print(
         f"PASS: {{len(manifest['files'])}} files verified; "
-        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.14.0-rc.2 ({{formal_note}}) + {{sciword_note}} + FigPPT closure verified"
+        f"AWF HTML-PPT 1.0.0-rc.29 + AWF DesignAG 1.0.0-rc.27 + AWF Tutor 1.0.0-rc.41 + AWF Guard 3.16.0-rc.1 ({{formal_note}}) + {{sciword_note}} + FigPPT closure verified"
     )
     return 0
 
@@ -456,7 +462,7 @@ def main() -> int:
     for old_f in dist_dir.glob("*"):
         old_f.unlink()
     zip_name = (
-        "anti-goodhart-awf-v3.14.0-rc.2-designag-v1.0.0-rc.27-"
+        "anti-goodhart-awf-v3.16.0-rc.1-designag-v1.0.0-rc.27-"
         "htmlppt-v1.0.0-rc.29-tutor-v1.0.0-rc.41-sciword-v1.0.0-rc.38-figppt.zip"
     )
     zip_path = dist_dir / zip_name
