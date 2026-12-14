@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "scientific-report-authoring",
+  "release": "1.0.0-rc.45",
+  "status": "validated",
+  "purpose": "Domain-agnostic SciWord workflow locked onto AWF Guard 3.16.0-rc.1, skill.origin-scientific-plotting@1.0.0-rc.1, skill.build-scientific-docx@1.0.0-rc.18, and aligned skill.author-plain-mechanism-brief@1.0.0-rc.29: delivers end-to-end Windows Origin2024b multi-panel publication plotting (.opju + 3000px masters, Plan A/C hybrid routing) coupled with lossless lxml.etree DOCX media aspect-ratio sync (preserving mc:Ignorable and xmlns:* for Word COM compatibility) and external SHA-256 parity auditing. rc.45 locks build-scientific-docx@1.0.0-rc.19 (OOXML redlining stealth-edit validator, Char-Mass Backstop, dual-mode numeric & revision triad guard), edit-scientific-article@1.0.0-rc.17 (corpus prose guard, Decimal/unit drift, blinded reviewer fact-checker, Clean Control regression), pomodoro-task-slicer@1.0.0-rc.4, and tool.citeguard@1.0.0-rc.1.",
+  "entry_skills": [
+    "skill.edit-scientific-article",
+    "skill.author-plain-mechanism-brief",
+    "skill.origin-scientific-plotting",
+    "skill.build-scientific-docx",
+    "skill.pomodoro-task-slicer",
+    "skill.anti-goodhart-verification"
+  ],
+  "stages": [
+    {
+      "id": "slice-micro-steps-with-pomodoro-task-slicer",
+      "required": false,
+      "skill": "skill.pomodoro-task-slicer"
+    },
+    {
+      "id": "preflight-script-integrity-gate",
+      "required": true,
+      "skill": "skill.anti-goodhart-verification"
+    },
+    {
+      "id": "select-manuscript-or-plain-brief-track",
+      "required": true,
+      "skill": "skill.edit-scientific-article"
+    },
+    {
+      "id": "enforce-20-gate-prewriting-reconciliation-two-round-cap-and-dual-hetero-review",
+      "required": false,
+      "skill": "skill.author-plain-mechanism-brief"
+    },
+    {
+      "id": "build-origin-figures-and-plan-c-masters",
+      "required": false,
+      "skill": "skill.origin-scientific-plotting"
+    },
+    {
+      "id": "build-or-revise-versioned-docx-and-sync-origin-media",
+      "required": true,
+      "skill": "skill.build-scientific-docx"
+    },
+    {
+      "id": "audit-native-equations-media-parity-and-visual-layout",
+      "required": true,
+      "skill": "skill.build-scientific-docx"
+    }
+  ],
+  "candidate_limitations": [
+    "Scientific claims require grounded disk provenance and dual heterogeneous checks.",
+    "Live Origin2024b COM figure generation and Microsoft Word desktop visual inspection require a Windows workstation."
+  ],
+  "engineering_gate": "All SciWord gate & test scripts must pass AWF Guard 3.16.0-rc.1 G5n, AST/self-hosting, FalseGreen, and G5j mutation kill-rate checks.",
+  "scientific_gate": "origin_pub_kit.py + sync_docx_media_aspect.py + audit_docx.py (--parity-manifest) + check_lossless_clarity.py + check_revision.py + plain_brief_gates.py.",
+  "version_lock": "versions.lock",
+  "engineering_source": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/source",
+  "engineering_source_tree_sha256": "41bdf02dc5710027768897698e42136d1c4dc01683f4c3a44a2464c0cd873328"
+}

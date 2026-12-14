@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "workflow": "design-anti-goodhart",
+  "workflow_release": "1.0.0-rc.29",
+  "locked_at": "2026-12-13",
+  "components": {
+    "skill.design-anti-goodhart": "1.0.0-rc.29",
+    "skill.anti-goodhart-verification": "3.16.0-rc.1",
+    "tool.awf-repository-verifier": "1.0.0-rc.11"
+  }
+}

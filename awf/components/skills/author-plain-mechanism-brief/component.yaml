@@ -82,6 +82,49 @@
         "Live heterogeneous audit requires node02 gemini-web-bridge and Windows Codex CLI."
       ],
       "provenance": "Audited under AWF Guard 3.14.0-rc.2; evidence reports/sciword-1.0.0-rc.38-ag-audit-20261207T013952Z.json (sha256 168c84fee9cf4a13990a6d2c7b9da3b82316eedb0159bffd7e5d72bbf031ec89)."
+    },
+    "1.0.0-rc.29": {
+      "status": "validated",
+      "observed_at": "2026-12-10",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "tests/test_plain_brief_gates.py"
+      ],
+      "source_snapshot": "components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source",
+      "tree_sha256": "24b4fe23124ba1938ef239626bb8c2f1563d0bb4a993e78cdd6afa66b20de8b5",
+      "depends_on": [
+        "skill.build-scientific-docx@1.0.0-rc.18",
+        "skill.anti-goodhart-verification@3.16.0-rc.1",
+        "skill.pomodoro-task-slicer@1.0.0-rc.3"
+      ],
+      "runtime_requirements": [
+        "Python 3.10+",
+        "python-docx 1.x",
+        "lxml"
+      ],
+      "capabilities": [
+        "prewriting-stoichiometric-formula-and-code-reconciliation-gate",
+        "single-strike-external-channel-circuit-breaker-gate",
+        "two-round-hard-cap-and-local-bounded-delta-closeout-gate",
+        "fast-page-1-2-human-prose-calibration-workflow",
+        "natural-human-prose-anti-ai-rhetoric-and-anti-telegraph-gate",
+        "split-single-argument-figure-and-plain-visual-evidence-gate",
+        "standalone-computational-methods-chapter-separation",
+        "concrete-physical-subject-action-and-anti-abstract-jargon-gate",
+        "misleading-lookalike-misconception-guard",
+        "evidence-admissibility-and-quarantine-appendix-gate",
+        "hierarchical-subgroup-contrast-verification-gate",
+        "code-grounded-physics-redteam-audit-gate",
+        "dual-heterogeneous-gemini-carbon-and-codex-final-review-gate",
+        "twenty-gate-plain-mechanism-brief-verification",
+        "pomodoro-task-slicer-microstep-report-authoring",
+        "prewriting-project-glossary-and-jargon-prevention-gate"
+      ],
+      "limitations": [
+        "Designed for collaborator/experimentalist plain-language mechanism briefings rather than continuous-prose journal manuscripts.",
+        "Live heterogeneous audit requires node02 gemini-web-bridge and Windows Codex CLI."
+      ],
+      "provenance": "Transitive dependency alignment under AWF Guard 3.16.0-rc.1; evidence reports/sciword-1.0.0-rc.44-ag-audit-20261210T043600Z.json (sha256 930277dbff3a9d12d85d4b0e9102ef84832a847a0bb00f5c38ef3053fcdba0ab)."
     }
   }
 }

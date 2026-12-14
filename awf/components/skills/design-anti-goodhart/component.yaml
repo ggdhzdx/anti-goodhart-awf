@@ -973,6 +973,31 @@
       ],
       "provenance": "Full topological closure aligned onto Guard 3.8.0-rc.1 & Verifier 1.0.0-rc.4; reports/tutor-closure-rc41-validation-20261130T075601Z.json sha256=535345a2d15701d0051bea36eaeb7929a52284113e6c0424e58c3c25b6c9f363",
       "change_summary": "Coordinate DesignAG (1.0.0-rc.27), HTML-PPT (1.0.0-rc.29 / wf 1.0.0-rc.26), and Adaptive Interactive Tutor (1.0.0-rc.41): add Speaker-First Adaptive Pacing, Simultaneous Interactive Readouts, Content-Driven DOM Spatial Topology Diversity (blocking 2-col split monocultures and #0f172a cloning), Zero Decorative Unsemantic Motion, and Intra-SVG <text> Containment atop Guard 3.8.0-rc.1 and Verifier 1.0.0-rc.4."
+    },
+    "1.0.0-rc.29": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "design_tests/test_evidence.py",
+        "design_tests/test_visual_review_guard.py"
+      ],
+      "source_snapshot": "components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source",
+      "tree_sha256": "d28032a4ad01fdadff402970b235e67a6db311e6cb76eb4bac021c7644aebed8",
+      "depends_on": [],
+      "capabilities": [
+        "hash-bound-toctou-anti-rubber-stamp-visual-qa-guard",
+        "fail-closed-vlm-json-review-parser-unreviewed-no-bleach",
+        "tier1-veto-pairwise-swap-judge-and-zoomed-panel-cropper"
+      ],
+      "limitations": [
+        "Automated visual evidence checks prove byte integrity and non-generic observations, not scientific truth."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe).",
+      "runtime_requirements": [
+        "UTF-8 Markdown Skill loader",
+        "Python 3.9+"
+      ]
     }
   }
 }

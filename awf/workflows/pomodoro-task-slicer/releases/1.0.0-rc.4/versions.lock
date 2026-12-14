@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "workflow": "pomodoro-task-slicer",
+  "workflow_release": "1.0.0-rc.4",
+  "locked_at": "2026-12-13",
+  "components": {
+    "skill.pomodoro-task-slicer": "1.0.0-rc.4",
+    "skill.anti-goodhart-verification": "3.16.0-rc.1",
+    "skill.manage-agent-workflows": "1.0.2",
+    "tool.awf-repository-verifier": "1.0.0-rc.11"
+  }
+}

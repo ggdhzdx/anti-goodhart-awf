@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "editable-figure-pptx",
+  "release": "1.0.0-rc.4",
+  "status": "validated",
+  "purpose": "Decompose composite scientific figures into editable 16:9 PowerPoint (.pptx) decks where 100% of titles, callouts, triangle-headed arrows, native vector bar charts, axis labels, and chemical formulas are freely draggable native OpenXML shapes with uniform 4-slot fonts (Arial or Microsoft YaHei for CJK), and optionally embed 360-degree rotatable Taubin-smoothed PBR .glb 3D molecular models on annotation-free interactive slides via PowerPoint COM. rc.4 adds vector_and_background_kit.py (3-mode gradient background erasure, SVG-to-600dpi-EMF bridge, visual-em union-find font unification, 2D affine PPTX bounds audit, WCAG/CIE-L* palette check).",
+  "entry_skills": [
+    "skill.build-editable-figure-pptx"
+  ],
+  "components": [
+    {
+      "id": "skill.build-editable-figure-pptx",
+      "release": "1.0.0-rc.4",
+      "optional": false,
+      "purpose": "Decompose composite figures into sub-panel crops with palette-transparency stripping, affine pixel/data-to-slide coordinate bridges, 4-slot OpenXML uniform font enforcement, vector legend markers, and native OpenXML text shapes."
+    }
+  ],
+  "stages": [
+    {
+      "id": "inspect-and-scan-subpanel-margins",
+      "required": true,
+      "skill": "skill.build-editable-figure-pptx",
+      "description": "Load composite figures via load_clean_rgb (stripping palette PNG transparency=(0,0,0) chunks) and scan outward ink profiles around 2D plot boxes to separate tick numbers from outer axis titles."
+    },
+    {
+      "id": "crop-and-bridge-subpanels",
+      "required": true,
+      "skill": "skill.build-editable-figure-pptx",
+      "description": "Erase baked-in outer titles/legends, crop each sub-panel (or render text-free Matplotlib base graphics with cbar.ax.get_ylim() colorbar bounds), and establish exact DataToPptBridge / MplPanelBridge coordinate transforms."
+    },
+    {
+      "id": "assemble-native-pptx-shapes",
+      "required": true,
+      "skill": "skill.build-editable-figure-pptx",
+      "description": "Place composite overview and one-subpanel-per-slide 16:9 canvases, overlay native PowerPoint textboxes, rotated Y-axis titles, vector-marker legends (add_ppt_vector_legend), and OpenXML subscripts/superscripts, and save via save_presentation_with_uniform_font."
+    },
+    {
+      "id": "audit-and-visual-qa",
+      "required": true,
+      "skill": "skill.build-editable-figure-pptx",
+      "description": "Run editable_figure_pptx_kit.py audit --require-font Arial to verify zero tRNS black-transparency violations, 100% single-font purity, and native shape editability, and export slide PNGs via PowerPoint COM for visual QA."
+    },
+    {
+      "id": "embed-360-rotatable-3d-glb-models",
+      "required": false,
+      "skill": "skill.build-editable-figure-pptx",
+      "description": "Stage .pptx and PBR .glb assets on local SSD, embed live 360-deg rotatable 3D models onto clean annotation-free slides via PowerPoint COM Shapes.Add3DModel, verify ppt/media/model3d*.glb, and export 1920x1080 QA PNG."
+    }
+  ],
+  "engineering_gate": "AWF Guard 3.16.0-rc.1 PASS (G5n=0, PitfallsFP=0, FalseGreen=PASS, SelfHost=PASS, G5j kill-rate >= 80%); editable_figure_pptx_kit.py audit passes with 0 trns_black_violations and 0 font_violations; self_test.py & test_figppt_rc3.py PASS.",
+  "scientific_gate": "All numerical values, axis units, colorbar tick positions, chemical formulas, and tick alignments in the decomposed PowerPoint slides match the authoritative manuscript figures without clipping, font fallback, or aspect-ratio distortion.",
+  "candidate_limitations": [
+    "PowerPoint COM PNG slide rendering (export-png) requires Windows PowerPoint; building and auditing .pptx files works cross-platform on Linux and Windows."
+  ],
+  "version_lock": "versions.lock",
+  "engineering_source": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/source",
+  "engineering_source_tree_sha256": "41bdf02dc5710027768897698e42136d1c4dc01683f4c3a44a2464c0cd873328"
+}

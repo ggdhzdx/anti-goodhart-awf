@@ -1,22 +1,28 @@
 {
   "schema_version": 1,
   "workflows": {
-    "design-anti-goodhart": "1.0.0-rc.27",
+    "design-anti-goodhart": "1.0.0-rc.29",
     "anti-goodhart-verification": "3.16.0-rc.1",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.26",
-    "scientific-report-authoring": "1.0.0-rc.38",
-    "editable-figure-pptx": "1.0.0-rc.2"
+    "pomodoro-task-slicer": "1.0.0-rc.4",
+    "scientific-report-authoring": "1.0.0-rc.45",
+    "editable-figure-pptx": "1.0.0-rc.4"
   },
   "locked_skills": {
-    "design-anti-goodhart": "1.0.0-rc.27",
+    "design-anti-goodhart": "1.0.0-rc.29",
     "anti-goodhart-verification": "3.16.0-rc.1",
     "adaptive-interactive-tutor": "1.0.0-rc.41",
     "html-ppt": "1.0.0-rc.29",
-    "author-plain-mechanism-brief": "1.0.0-rc.25",
-    "edit-scientific-article": "1.0.0-rc.13",
-    "build-scientific-docx": "1.0.0-rc.15",
-    "build-editable-figure-pptx": "1.0.0-rc.2"
+    "pomodoro-task-slicer": "1.0.0-rc.4",
+    "author-plain-mechanism-brief": "1.0.0-rc.29",
+    "origin-scientific-plotting": "1.0.0-rc.1",
+    "edit-scientific-article": "1.0.0-rc.17",
+    "build-scientific-docx": "1.0.0-rc.19",
+    "build-editable-figure-pptx": "1.0.0-rc.4"
+  },
+  "locked_tools": {
+    "citeguard": "1.0.0-rc.1"
   },
   "files": {
     ".gitattributes": {
@@ -36,8 +42,8 @@
       "sha256": "fbf6c25c156dbcfc1eab57bdf5140ed91ffe3c4aeacbe53073ab617c1615a8e7"
     },
     "README.md": {
-      "bytes": 10192,
-      "sha256": "24c582f2809cbacbf3c5685cfe0b21a4005c0190882bce8baea4bed01c59f158"
+      "bytes": 6647,
+      "sha256": "0109cd874f4f1d929488678c5aecbcb34420408a967cbe44fc36a763f711be47"
     },
     "awf/components/skills/adaptive-interactive-tutor/component.yaml": {
       "bytes": 107083,
@@ -5048,8 +5054,8 @@
       "sha256": "fe760a70333600ce69b1e2ce8e6997ea8f38a92f8ac53006a962b9158aec9850"
     },
     "awf/components/skills/author-plain-mechanism-brief/component.yaml": {
-      "bytes": 4173,
-      "sha256": "7028ae85906ae1a8c233c568632afc21efe250b1ad5908f804d5000fdf10ee17"
+      "bytes": 6396,
+      "sha256": "d54cba43fd26e60e6ad6db86d41296d88cfc20dcf03b68cf2081fd36d63d4085"
     },
     "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.24/source/SKILL.md": {
       "bytes": 10305,
@@ -5119,9 +5125,41 @@
       "bytes": 58705,
       "sha256": "0288d0f2fdad65233a665241b328ec725a102a9a4a3f850888e6b76260c706ab"
     },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/SKILL.md": {
+      "bytes": 12380,
+      "sha256": "d34d2d550de2d965b4f7e6a0dbd1ad1c663fe5dffab86e9a34510cc6b026ba79"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/references/plain-mechanism-report-blueprint.md": {
+      "bytes": 4245,
+      "sha256": "c5e893f763ffefd7efd49b21ae9e09694b05bb3fbc7c52621087b359e5df50ee"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/scripts/heterogeneous_final_review.py": {
+      "bytes": 47574,
+      "sha256": "0ef2c5c0b554932866f76ab64e9a1dc702ea4901ac16de626693ed6462ae0cbe"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/scripts/plain_brief_blind_reader.py": {
+      "bytes": 19884,
+      "sha256": "8556740d5a6e7aa6e7416b5b8a6e3f55b8ea0638bc27180db170037db84290b6"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/scripts/plain_brief_evidence_gates.py": {
+      "bytes": 16304,
+      "sha256": "7e3dfce09cbc8a5e1a38ead799aa74cff4c2d190544fdd0bdb4a476177f9e776"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/scripts/plain_brief_gates.py": {
+      "bytes": 70618,
+      "sha256": "401822c4dd99ac9b6cf360a87d04c12b26c583f59a5fc93629e7297b30dff3af"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/scripts/plain_brief_reconciliation_and_convergence.py": {
+      "bytes": 14720,
+      "sha256": "d2efe09bcebc126c2e4486d5b3d979b733d482f9c64aedefab6d41ca751d45f6"
+    },
+    "awf/components/skills/author-plain-mechanism-brief/releases/1.0.0-rc.29/source/tests/test_plain_brief_gates.py": {
+      "bytes": 58705,
+      "sha256": "0288d0f2fdad65233a665241b328ec725a102a9a4a3f850888e6b76260c706ab"
+    },
     "awf/components/skills/build-editable-figure-pptx/component.yaml": {
-      "bytes": 1870,
-      "sha256": "c8a677b42b3b26dc4c5e444b4c8cddcae74681d9eb5d47a123ac8f1ed5890927"
+      "bytes": 3064,
+      "sha256": "9c5f0e2a1b8d12c9ce7cbfa3a20a46f7206751c5f12d95092b8525a646ac28ee"
     },
     "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.2/source/SKILL.md": {
       "bytes": 7054,
@@ -5151,9 +5189,53 @@
       "bytes": 8393,
       "sha256": "0e77eabaa69ad5c335b8326b4b0c34f046356753b313c4014ae570c2db09a298"
     },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/SKILL.md": {
+      "bytes": 6594,
+      "sha256": "21a9c79b6f7cd7d99757518f94db01360bece2a5a3e4271d079d9ef41d64dbc2"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/examples/example_mode_a_figure5_dft_pptx.py": {
+      "bytes": 63592,
+      "sha256": "26f47993b388e731a7b00c64a95c5bd629528dc29f5fe0df6da72057241e3d87"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/examples/example_mode_b_all_manuscript_figures_pptx.py": {
+      "bytes": 48894,
+      "sha256": "0608d7269d38c312120df816e6b4ea9b37067b66c5bdf157ede62afdfab898d0"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/references/figure-pptx-decomposition-guide.md": {
+      "bytes": 7423,
+      "sha256": "4eb3df0e2078839f934ebfe8cbacdc4d17cc43867952692ae5c56f3fe31d2943"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/scripts/audit_and_publish_figppt_rc3.py": {
+      "bytes": 19795,
+      "sha256": "61e88a5958db22d95f51e9e262d9d105516918e93e1ab02fe9c2bde68dc323c2"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/scripts/editable_figure_pptx_kit.py": {
+      "bytes": 38497,
+      "sha256": "a587c59ad7eebc0918622a390aa8a5be897b129e4eec3721f3eae180fd80fd5f"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/scripts/ppt_3d_and_vector_helpers.py": {
+      "bytes": 13243,
+      "sha256": "02ab9064d3ad087aad75d689afd8791ea5830b6c4d49d00c8f8487ce4876cef9"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/scripts/self_test.py": {
+      "bytes": 8393,
+      "sha256": "0e77eabaa69ad5c335b8326b4b0c34f046356753b313c4014ae570c2db09a298"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/scripts/vector_and_background_kit.py": {
+      "bytes": 31969,
+      "sha256": "d28704870aacb118f8bcd5a3633f32ef3f7f2b261512b9d14a514553c72a0f19"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/tests/test_figppt_rc3.py": {
+      "bytes": 6222,
+      "sha256": "0e3bc187fac6769b6e9289fb891ed825cd0276b5996f22f383007a640b786cbd"
+    },
+    "awf/components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source/tests/test_figppt_rc4.py": {
+      "bytes": 17778,
+      "sha256": "2a2f458da0b2f0ebc916bf2c50d6736e5b6d458f672cc9a8417e41b4d1856fb4"
+    },
     "awf/components/skills/build-scientific-docx/component.yaml": {
-      "bytes": 8944,
-      "sha256": "0fdc72fc1a698999c1f22fab3d9871fd0d8f3fc0ed93904e5b356d2c44194d3f"
+      "bytes": 10204,
+      "sha256": "815fff73ad9312c12e376da61161da9bb28c282b6d332c96759052d9fa3c269f"
     },
     "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.12/source/SKILL.md": {
       "bytes": 15767,
@@ -5263,9 +5345,57 @@
       "bytes": 4600,
       "sha256": "6cc2e8f803956cde6d3132afd9430c7273f30e615e838bc68ecd2fb669db737f"
     },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/SKILL.md": {
+      "bytes": 21396,
+      "sha256": "3ab7a8098c092d41e23d5a39eb5fad987467f43170130483efd6ea952de5c372"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/agents/openai.yaml": {
+      "bytes": 128,
+      "sha256": "d37bfc3e9e6bb0abd5b6e5bed480bc6ddecb3bd86151fa9210613bbb32933c0e"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/references/docx-equations-and-preservation.md": {
+      "bytes": 14156,
+      "sha256": "dc8767c6830f715b1de1acef761609d4c30b616498af7c09cfa26f10390148c5"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/audit_docx.py": {
+      "bytes": 30715,
+      "sha256": "04e818be4e4cac6c00faa9a43f340be8684d367ee58b460e2951825c73f8bd68"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/build_track_changes_docx.py": {
+      "bytes": 11700,
+      "sha256": "1f17fc6b8a57b1b1ae4cb39bad1017dd0208edc5949aec927facd2a5c31912a9"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/native_math.py": {
+      "bytes": 34823,
+      "sha256": "141eb3e05b4d3fd220541db0af71bf4c46200e2185a4fd8c3438a3d1091ddf65"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/ole_preserve.py": {
+      "bytes": 2910,
+      "sha256": "a4379e0c2376c9a0cc685c3bfb16f86774b62f397de2de634f453fed95ce000a"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/redlining_and_numbers_guard.py": {
+      "bytes": 47015,
+      "sha256": "33fa8287b08c122e18afd932daf33c4dc4b42d6cc7cabac37c0d75787813b127"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/self_test.py": {
+      "bytes": 40716,
+      "sha256": "314e990cea9f396b07c0e50c83d4afe6c7d9d0829097f3113d08f614441afc0c"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/sync_docx_media_aspect.py": {
+      "bytes": 12966,
+      "sha256": "33e7e3662ee5c13083077a1728bd4612271652354f39918bbf1d919b858a32fc"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/test_figure_sync_rule.py": {
+      "bytes": 4600,
+      "sha256": "6cc2e8f803956cde6d3132afd9430c7273f30e615e838bc68ecd2fb669db737f"
+    },
+    "awf/components/skills/build-scientific-docx/releases/1.0.0-rc.19/source/scripts/test_redlining_and_numbers_guard.py": {
+      "bytes": 16581,
+      "sha256": "80ee5a7e024c213765b8881a24a1fea840422e68fe4c8b081e76083210308a0f"
+    },
     "awf/components/skills/design-anti-goodhart/component.yaml": {
-      "bytes": 83662,
-      "sha256": "10e36976bc614531306507feef87b942d04b51cd141a3da67e6f40cbd5014a74"
+      "bytes": 84803,
+      "sha256": "805fa94b05d8e6e1bbfbf18452fcbec6bf4597604c708859f07339242ba0aed2"
     },
     "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.13/source/SKILL.md": {
       "bytes": 24633,
@@ -6575,9 +6705,121 @@
       "bytes": 43956,
       "sha256": "14226413b04132941c02a313724fce56e173d84e3105858ae6988aba3e1f5382"
     },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/SKILL.md": {
+      "bytes": 33147,
+      "sha256": "7b92746ef2b4798981b1f2f14fab08a686334237dc1493a07d00d5d9d2cecede"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/design_tests/__init__.py": {
+      "bytes": 80,
+      "sha256": "3ebdf6a119c55e5b7f030a5c9e12641045e88276e3995cba391cc1174b3804cc"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/design_tests/evidence_fixtures.py": {
+      "bytes": 5006,
+      "sha256": "72a30ce7b17c09400f2b322a0d9e8cded2ecd33e7252560a2f3b3503be59d6f6"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/design_tests/test_evidence.py": {
+      "bytes": 13111,
+      "sha256": "a45d7fc0ba0ab61638b5e510d1d025f90e189726ed78c1141ee4aa1bced72fd5"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/design_tests/test_visual_review_guard.py": {
+      "bytes": 15927,
+      "sha256": "d2129ca7f932fcf459c97c0b1bf2b115b6d6f0e31c85daffe6006a44a79bbfcd"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/provenance/legacy-registration/register_design_anti_goodhart_v1_0_rc11.py": {
+      "bytes": 11823,
+      "sha256": "df7466eb399231f51e5f59f6626960457620963f466d894bcefe468f290ee449"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/references/01_optoelectronic_scoring_criteria_v3.md": {
+      "bytes": 122940,
+      "sha256": "971603709c92957c4f6a28aa599212bf5c7b6e173d0a2a6681d746e7b72df559"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/references/02_supermolecule_SCORING_CRITERIA_5dim.md": {
+      "bytes": 17280,
+      "sha256": "e73d996da2c60e98080fabd6ee6dad242ad76e5198ec09ca0e26d434ca199d0d"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/references/evidence-contract.md": {
+      "bytes": 6008,
+      "sha256": "f2c3bd6b2fc70a9a337549fb00bcd0b86d8e2a307713bd56fa7c0430798470df"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/awf_design_ag_selftest_suite.py": {
+      "bytes": 109383,
+      "sha256": "c0aa8daf5247a9e9f0f69b8525be19ec9bb08d8531dfd8d11ef38649e182fa27"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/awf_design_anti_goodhart_gates.py": {
+      "bytes": 95921,
+      "sha256": "b2a99d2ace9c40bea4d361a9f70a85dd30683c8d5b015795ddd3f6af33f2225e"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/awf_pinned_dependency.py": {
+      "bytes": 1543,
+      "sha256": "b94e4633bae93997d067479e8d040d2289e0aac736e58dfba6bf4a478b7d9857"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_academic_copywriting_guard.py": {
+      "bytes": 4605,
+      "sha256": "22df14a9a693f9cbccea4736101306a0d5d1425000248f1a5d309a21f8dab096"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_acceptance.py": {
+      "bytes": 4382,
+      "sha256": "76832ed4abde05ce1a437c297a6c21f93ee4a8bb65c338d9b02d0cbabd8a60dd"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_background_bridge.py": {
+      "bytes": 38509,
+      "sha256": "5d6e2469b513a64680610e483d3da458ae8dfc256d0a323fcb1059db659df8d2"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_capture_profile.py": {
+      "bytes": 5236,
+      "sha256": "6917949c383e8eb86faeb26bea9bcbac11d323cca5109289d72bd00766cf022a"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_contract.py": {
+      "bytes": 1522,
+      "sha256": "68c2889f4a1de0b4954985004ae3e095d6eb68d00c2f4c46f0c41b010b11fc25"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_evidence.py": {
+      "bytes": 7379,
+      "sha256": "f5a648cb7a4471c4ec4fbb98b961a4cc47c0b2cdb9c568a918524efc939f3265"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_lossless_popover_and_split.py": {
+      "bytes": 17403,
+      "sha256": "a6471f5b5c3481dacf8551007a88e61a6e718be88eb7e26021d1bd9a218b616b"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_physical_entity_and_evolution.py": {
+      "bytes": 25019,
+      "sha256": "5c48413e2b45f5826560593aac103075665574568d3e1a065f8ef48617795872"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_policy.py": {
+      "bytes": 820,
+      "sha256": "37801afe2f526b596d77f6e205ed156a7ca87ad0c5f33c8d495766074b6cdfcf"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_scores.py": {
+      "bytes": 6256,
+      "sha256": "9343239e6c9230e9e668005b633c58189e507bc61d0d94e01540f0b834461b61"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_semantic_coherence.py": {
+      "bytes": 35139,
+      "sha256": "740b414aa5c7ad46f6caa71432fef980fe43fdd45d7f706cfef3fb0ac5416e9f"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_speaker_choreography_and_layout.py": {
+      "bytes": 31964,
+      "sha256": "94a16ce5aff0d45cd1cdfb88288973a21e096e89f257b6a1ba8ad7d13d8a8afe"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_test_values.py": {
+      "bytes": 635,
+      "sha256": "87924ba8aae28d6a538990539ce412617f741cdf75fdc3cb96f4ba35948dc7c5"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_tutor_pedagogy_guard.py": {
+      "bytes": 8557,
+      "sha256": "8676dc15b6eab56e7f605c0a297d077e361afb988b7c5cce0292c395ef408cb6"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/design_viewport_and_redundancy.py": {
+      "bytes": 51684,
+      "sha256": "549d461160bfcf476feb3f76b442d136d4d028d18d5cbd82a1f50a81f8033f2d"
+    },
+    "awf/components/skills/design-anti-goodhart/releases/1.0.0-rc.29/source/scripts/visual_review_guard.py": {
+      "bytes": 25960,
+      "sha256": "2ad21cf74da2b5e191c59a6a7f09fa049d3c8235d384f648b504ce5fef2b2c03"
+    },
     "awf/components/skills/edit-scientific-article/component.yaml": {
-      "bytes": 4978,
-      "sha256": "ff66917d2c9fdf38eaf0abe5b82f056d3e78d76914644559aa1f481f9d5ec893"
+      "bytes": 6188,
+      "sha256": "f4744176df0f49397f951d30fe1b6ce6fa7778f93f3c340b3057390065a7e540"
     },
     "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.10/source/SKILL.md": {
       "bytes": 17057,
@@ -6630,6 +6872,54 @@
     "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.13/source/scripts/self_test.py": {
       "bytes": 10337,
       "sha256": "0ff2a8322fbe265474ed54a482e45273f26f180dd944ae75a25ca5ada5cc2cd5"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/SKILL.md": {
+      "bytes": 23999,
+      "sha256": "b0b2d82c37b3161b4d6728da3b3f2d7ae6fe542131cc8dec45c63cc6da83bd6f"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/agents/openai.yaml": {
+      "bytes": 157,
+      "sha256": "85c8eb26d77e6637f1d36a63fe8b8a79024dd3888eede9d994f6ba274cb8dd10"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/references/ai-tell-lexicon.txt": {
+      "bytes": 12906,
+      "sha256": "00c963d25a1aaa4b76024e7f76407a91a6af4c4f4a0d4d6734ad49fb31fab2b7"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/references/grant-proposals.md": {
+      "bytes": 5720,
+      "sha256": "63a93cddb5a9bfd3351f1f8cc976b29d9ec2bd37799c14bf36f7786bd385dfba"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/references/isolated-blind-review-and-rebuttal.md": {
+      "bytes": 3806,
+      "sha256": "8a137518ddb8d5d923d7c029739a92118a501b36d640b4021b964ca7e21dc99c"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/references/revision-learning.md": {
+      "bytes": 15653,
+      "sha256": "1df38bc94432b24ed025c1f240d01259d453f4f31a76576df6b20b854103e4ed"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/references/writing-principles-zh.md": {
+      "bytes": 20795,
+      "sha256": "978e74f66866d0c6216ae0e4e1a927347e9df10fed099b7c2ba82811ce3ee04e"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/scripts/check_lossless_clarity.py": {
+      "bytes": 13327,
+      "sha256": "c063680daf79c430d6733ff15455e45d511e7d5febb15fa8655ec0d28ef0dfa9"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/scripts/check_revision.py": {
+      "bytes": 60402,
+      "sha256": "b9401d31f9a8fcf4722b5592b1962904743077cb7da6d0da2117f6d66dbbf3c3"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/scripts/prose_and_review_guard.py": {
+      "bytes": 39398,
+      "sha256": "7ec6ed6b045cd75cba8ebd02779e66332cc9c230f9a4ac3ff589abaf7ccb57aa"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/scripts/self_test.py": {
+      "bytes": 13474,
+      "sha256": "a54fc0c993d0156976fba2c4103f2367be8908256baf05c560a3128aef14fdab"
+    },
+    "awf/components/skills/edit-scientific-article/releases/1.0.0-rc.17/source/scripts/test_clean_control_regression.py": {
+      "bytes": 13667,
+      "sha256": "de5272f1dad7d69b142779d2756a2608b538237d65daf70ab331f3450175b0e3"
     },
     "awf/components/skills/html-ppt/component.yaml": {
       "bytes": 77140,
@@ -7411,9 +7701,73 @@
       "bytes": 832,
       "sha256": "348aeaadc05eb681943ae49341df90c1f942b186feae23d3b10d5ac9544958bd"
     },
+    "awf/components/skills/origin-scientific-plotting/component.yaml": {
+      "bytes": 2084,
+      "sha256": "0e2a0ec383ab954f19ca2d342951dd8e3d8f8e66d325114ee4c88cf084339f82"
+    },
+    "awf/components/skills/origin-scientific-plotting/releases/1.0.0-rc.1/source/SKILL.md": {
+      "bytes": 6235,
+      "sha256": "fce932e0906478e1729ab9810000e9df0af2245a49abc13f38712c5878561cc5"
+    },
+    "awf/components/skills/origin-scientific-plotting/releases/1.0.0-rc.1/source/agents/openai.yaml": {
+      "bytes": 143,
+      "sha256": "08f950fdd3ac00b6a669e84e186817fd8fde29fe04af6adff29c62d1476e83ea"
+    },
+    "awf/components/skills/origin-scientific-plotting/releases/1.0.0-rc.1/source/scripts/origin_pub_kit.py": {
+      "bytes": 15551,
+      "sha256": "6a947c6a710bf102390784744b059924e6e57b35b8d39cebb68aa0b46053964b"
+    },
+    "awf/components/skills/origin-scientific-plotting/releases/1.0.0-rc.1/source/scripts/self_test.py": {
+      "bytes": 9908,
+      "sha256": "f71cc51c9d74d7f48c990a3a074c2d1425440dbe7bb45de8f6abcb1b20a364dc"
+    },
+    "awf/components/skills/pomodoro-task-slicer/component.yaml": {
+      "bytes": 1182,
+      "sha256": "c2541e3e076adc8103ffaaee3bc89653b21088bf115f31fe9ad22c26a48a8ba2"
+    },
+    "awf/components/skills/pomodoro-task-slicer/releases/1.0.0-rc.4/source/SKILL.md": {
+      "bytes": 5123,
+      "sha256": "320dbbf20a0933ee975c88086b488f99688b43fe771a847f3384b7efdec1d0d6"
+    },
+    "awf/components/skills/pomodoro-task-slicer/releases/1.0.0-rc.4/source/scripts/context_spine.py": {
+      "bytes": 38945,
+      "sha256": "56350b4bc3779cd0d3c57d35a35d33c5a083097e3c805f08bfca98872fd8b73f"
+    },
+    "awf/components/skills/pomodoro-task-slicer/releases/1.0.0-rc.4/source/scripts/pomo_slicer.py": {
+      "bytes": 17557,
+      "sha256": "b64e5e991f4b98b31d9d6491213a5eea5f554a4883ac8eb65dd74a5aec754963"
+    },
+    "awf/components/skills/pomodoro-task-slicer/releases/1.0.0-rc.4/source/tests/test_pomo_slicer.py": {
+      "bytes": 21727,
+      "sha256": "9a0408024a758ed697e929e84c6dcbfa1975f63517fa04e5b3c7b8086e5c6a39"
+    },
+    "awf/components/tools/citeguard/component.yaml": {
+      "bytes": 1270,
+      "sha256": "ac2763fd064434d6ff663fea439d5390a4159f188d54ebc2e6e828bf9ad7500a"
+    },
+    "awf/components/tools/citeguard/releases/1.0.0-rc.1/source/README.md": {
+      "bytes": 1222,
+      "sha256": "927aee51f2590b0d62317c4688625f7f9d14366912fc35438eea52d9f8c9e101"
+    },
+    "awf/components/tools/citeguard/releases/1.0.0-rc.1/source/citeguard.py": {
+      "bytes": 66906,
+      "sha256": "485f13134194f33879cdb0a07b799c3adb2a880d06d352118032ee26b557b31f"
+    },
+    "awf/components/tools/citeguard/releases/1.0.0-rc.1/source/physics_units_guard.py": {
+      "bytes": 42395,
+      "sha256": "6fe6781d3a4adfa7d74a36556445d7c7ce2b0a26b1e89b978922212925ad8d3b"
+    },
+    "awf/components/tools/citeguard/releases/1.0.0-rc.1/source/test_citeguard.py": {
+      "bytes": 19971,
+      "sha256": "feffbe326eb4d8faa2db4560f80a2b28c3141eb80fa4f0d941ad509c020aa87a"
+    },
+    "awf/components/tools/citeguard/releases/1.0.0-rc.1/source/test_physics_units_guard.py": {
+      "bytes": 13821,
+      "sha256": "366edf62c5c9f8e9a682feb0cfe8539c1e5aa61c119e497deceaa920b90e5a1d"
+    },
     "awf/registry.fragment.json": {
-      "bytes": 34021,
-      "sha256": "b95f70f3ce9f012bb3dda1f3aa29183db5d8a313b8a3ba0a00de1098a4fc9890"
+      "bytes": 37182,
+      "sha256": "df1e771751c5c7f5c91c76e270ce6e7897deb8853fb9e4c4673b06ba93fd5965"
     },
     "awf/workflows/adaptive-interactive-tutor/releases/1.0.0-rc.26/versions.lock": {
       "bytes": 403,
@@ -8319,6 +8673,14 @@
       "bytes": 5216,
       "sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b"
     },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.29/versions.lock": {
+      "bytes": 307,
+      "sha256": "0adf83a1a91ac357128560075b217fbde4700a00ddfa3c5912271e5c94582bfa"
+    },
+    "awf/workflows/design-anti-goodhart/releases/1.0.0-rc.29/workflow.yaml": {
+      "bytes": 5382,
+      "sha256": "b60593f2f80cb5c8f653190043f89a9fc6e524c748e86c1357f228ab1649a1cc"
+    },
     "awf/workflows/editable-figure-pptx/releases/1.0.0-rc.2/versions.lock": {
       "bytes": 215,
       "sha256": "e166c2f808e2c8e68232b37ba630606e793a7cbcaaf4bc843e3fd46f52b0e9fd"
@@ -8326,6 +8688,14 @@
     "awf/workflows/editable-figure-pptx/releases/1.0.0-rc.2/workflow.yaml": {
       "bytes": 3189,
       "sha256": "d181a9a1a4c5f1700125b0868ae0cca4e0f342ced4e95fed5dfc6349c3cda728"
+    },
+    "awf/workflows/editable-figure-pptx/releases/1.0.0-rc.4/versions.lock": {
+      "bytes": 360,
+      "sha256": "5477a4329177cca882d86fc8d10c8576baf81886d98fa83e7e0545b06f5bd09d"
+    },
+    "awf/workflows/editable-figure-pptx/releases/1.0.0-rc.4/workflow.yaml": {
+      "bytes": 4080,
+      "sha256": "194d6580316135ef64802356b99920b48728902b48e2e9867214d2b0b220d4e5"
     },
     "awf/workflows/html-ppt/releases/1.0.0-rc.12/versions.lock": {
       "bytes": 330,
@@ -8447,6 +8817,14 @@
       "bytes": 5267,
       "sha256": "518f0fb35de677ca3d757e1406ef12a9b18af0841aab3c6086ad552cb7b813eb"
     },
+    "awf/workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/versions.lock": {
+      "bytes": 350,
+      "sha256": "264cb20d1027d7194df4ccad07987e711cf03dc20f554174af85e400bf547702"
+    },
+    "awf/workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/workflow.yaml": {
+      "bytes": 1680,
+      "sha256": "7a2f466a05fc851373323f78cdd00a80d3d0c735bab52f022d8ef94f340c5277"
+    },
     "awf/workflows/scientific-report-authoring/releases/1.0.0-rc.13/versions.lock": {
       "bytes": 261,
       "sha256": "c9e63cd30ab111fa3a63a94fc59b497eac5c2b202be7bb4ed5ee0ebd328c4537"
@@ -8479,13 +8857,25 @@
       "bytes": 2373,
       "sha256": "b44acf3a83183da0d098d5c5bedd9a8712bb26fdf0fa93edcef3be733b45b8d2"
     },
+    "awf/workflows/scientific-report-authoring-releases/1.0.0-rc.45/source/publish_awf_absorption_wave.py": {
+      "bytes": 23885,
+      "sha256": "c28fee53fcf3d866915be9beeb1fe8fc796dc3061f2265e3c2fd0632569a887f"
+    },
+    "awf/workflows/scientific-report-authoring-releases/1.0.0-rc.45/versions.lock": {
+      "bytes": 562,
+      "sha256": "6c1b37f5d3819e894c08d846b8cc068268c724f01877cd5aaa38b84b1eee746b"
+    },
+    "awf/workflows/scientific-report-authoring-releases/1.0.0-rc.45/workflow.yaml": {
+      "bytes": 3109,
+      "sha256": "d2c0b2002cc2957a713204eaad74c45e1f4d7e4436c0f55cbd68971d41e5d09a"
+    },
     "scripts/build_public_distribution.py": {
-      "bytes": 28379,
-      "sha256": "3945ef92d756874e6e2475cf75d67e5db01b8de516bb2136f20e0d3c5c5958a1"
+      "bytes": 28173,
+      "sha256": "f920281958917d13b9f0fc68f44178850ca1ea9ab3d4c88b4ce51ae5713992c6"
     },
     "verify.py": {
-      "bytes": 25598,
-      "sha256": "815789007619e47b9dadc4c87fa241419cb471d340330c5d4b8f49e6b4b43f01"
+      "bytes": 29240,
+      "sha256": "fb985ea2997cfb9cb2f659802d32a8051b538c64d79dceb4225bc6ee5f64c405"
     }
   }
 }

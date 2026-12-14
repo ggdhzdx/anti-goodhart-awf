@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "skill.origin-scientific-plotting",
+  "kind": "skill",
+  "name": "origin-scientific-plotting",
+  "summary": "Generate publication-grade multi-panel scientific figures and editable Origin2024b (.opju) engineering masters on Windows via originpro COM, enforcing verified page-size, LabTalk, polar-orientation, matrix-contour, OpenGL 3D, and SSD-staging guardrails with Plan-C SHA-256 packaging.",
+  "owners": [
+    "zc"
+  ],
+  "releases": {
+    "1.0.0-rc.1": {
+      "status": "validated",
+      "observed_at": "2026-12-10",
+      "entry_point": "SKILL.md",
+      "source_snapshot": "components/skills/origin-scientific-plotting/releases/1.0.0-rc.1/source",
+      "tree_sha256": "1cbd7d1a8769c90fe6c7d6021f58b5843fdd9189c6812ae8502d6fbcc907e598",
+      "runtime_requirements": [
+        "Windows workstation with Origin2024b (Origin64.exe) for live COM export",
+        "Python 3.10+",
+        "originpro 1.1.x / OriginExt 1.2.x (Windows live COM only; guardrails and Plan-C packager are pure Python)"
+      ],
+      "capabilities": [
+        "origin2024b-600-units-per-inch-page-sizing-contract",
+        "labtalk-headless-hang-and-corruption-guardrails",
+        "merge-graph-oxf-exact-parameter-builder-and-opengl-3d-blocker",
+        "north-aligned-crystal-polar-azimuth-transform-and-loop-closure",
+        "matrix-shape-preallocation-and-zlevels-minors-builder",
+        "local-ssd-temp-staging-with-sha256-smb-commit",
+        "plan-c-hybrid-opju-and-figure-zip-parity-packager"
+      ],
+      "limitations": [
+        "Live Origin2024b COM execution requires a Windows host with Origin2024b installed; static guardrails and Plan-C archive verification run cross-platform.",
+        "OpenGL GLparafunc 3D graphs must not be passed to merge_graph in headless mode; keep editable individual 3D graphs in .opju under Plan C."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/sciword-1.0.0-rc.43-ag-audit-20261210T043124Z.json (sha256 1b930c1e9c6f34a43309e3ec557418c0afd21aee140e45632bbfca9addd6bd0d)."
+    }
+  }
+}

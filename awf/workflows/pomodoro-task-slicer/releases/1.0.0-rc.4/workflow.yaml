@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "pomodoro-task-slicer",
+  "display_name": "AWF PomoSlicer (Micro-Step Pomodoro Task Slicer)",
+  "release": "1.0.0-rc.4",
+  "status": "validated",
+  "purpose": "Decompose complex multi-stage reports, documentation, plotting, and engineering tasks into 4-9 clean micro-steps with short explicit prompts (<= 25 lines) and narrow per-step inputs (1-5 files) in isolated contexts, eliminating Goodhart temptations, readonly_hashes airlock churn, SMB rglob stalls, and sibling _r2/_r3/_final loop directories. rc.4 adds context_spine.py and `context-spine` CLI (SHA-256 cached global spine and Class B downstream orphan guard).",
+  "entry_skills": [
+    "skill.pomodoro-task-slicer"
+  ],
+  "stages": [
+    {
+      "id": "slice-micro-steps-and-init-ledger",
+      "required": true,
+      "skill": "skill.pomodoro-task-slicer"
+    },
+    {
+      "id": "execute-isolated-short-context-steps",
+      "required": true,
+      "skill": "skill.pomodoro-task-slicer"
+    },
+    {
+      "id": "verify-in-place-completion-and-no-loop-dirs",
+      "required": true,
+      "skill": "skill.pomodoro-task-slicer"
+    }
+  ],
+  "engineering_gate": "All scripts pass AWF Guard 3.15.0-rc.1 G5n, AST/self-hosting, FalseGreen, and positive/negative ledger verification tests (pomo_slicer.py verify).",
+  "scientific_gate": "Each micro-step maps 1-to-1 to concrete artifacts without _r2/_final sibling directories or unbounded retry loops.",
+  "version_lock": "versions.lock",
+  "engineering_source": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/source",
+  "engineering_source_tree_sha256": "41bdf02dc5710027768897698e42136d1c4dc01683f4c3a44a2464c0cd873328"
+}

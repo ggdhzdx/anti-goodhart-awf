@@ -5,7 +5,7 @@
       "descriptor": "components/skills/design-anti-goodhart/component.yaml",
       "id": "skill.design-anti-goodhart",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.27"
+      "latest_release": "1.0.0-rc.29"
     },
     {
       "descriptor": "components/skills/anti-goodhart-verification/component.yaml",
@@ -26,28 +26,46 @@
       "latest_release": "1.0.0-rc.29"
     },
     {
+      "descriptor": "components/skills/pomodoro-task-slicer/component.yaml",
+      "id": "skill.pomodoro-task-slicer",
+      "kind": "skill",
+      "latest_release": "1.0.0-rc.4"
+    },
+    {
       "descriptor": "components/skills/author-plain-mechanism-brief/component.yaml",
       "id": "skill.author-plain-mechanism-brief",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.25"
+      "latest_release": "1.0.0-rc.29"
+    },
+    {
+      "descriptor": "components/skills/origin-scientific-plotting/component.yaml",
+      "id": "skill.origin-scientific-plotting",
+      "kind": "skill",
+      "latest_release": "1.0.0-rc.1"
     },
     {
       "descriptor": "components/skills/edit-scientific-article/component.yaml",
       "id": "skill.edit-scientific-article",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.13"
+      "latest_release": "1.0.0-rc.17"
     },
     {
       "descriptor": "components/skills/build-scientific-docx/component.yaml",
       "id": "skill.build-scientific-docx",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.15"
+      "latest_release": "1.0.0-rc.19"
     },
     {
       "descriptor": "components/skills/build-editable-figure-pptx/component.yaml",
       "id": "skill.build-editable-figure-pptx",
       "kind": "skill",
-      "latest_release": "1.0.0-rc.2"
+      "latest_release": "1.0.0-rc.4"
+    },
+    {
+      "descriptor": "components/tools/citeguard/component.yaml",
+      "id": "tool.citeguard",
+      "kind": "tool",
+      "latest_release": "1.0.0-rc.1"
     }
   ],
   "workflows": [
@@ -69,10 +87,10 @@
         "PPT防偷懒",
         "design-anti-goodhart"
       ],
-      "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/workflow.yaml",
-      "descriptor_sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b",
-      "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock",
-      "lock_sha256": "d5b5295e95fc1e9d4b322e362619ac2bcabcf5887ea5c8a29ce7583a83089924",
+      "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.29/workflow.yaml",
+      "descriptor_sha256": "b60593f2f80cb5c8f653190043f89a9fc6e524c748e86c1357f228ab1649a1cc",
+      "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.29/versions.lock",
+      "lock_sha256": "0adf83a1a91ac357128560075b217fbde4700a00ddfa3c5912271e5c94582bfa",
       "status": "validated",
       "releases": {
         "1.0.0-rc.13": {
@@ -178,6 +196,13 @@
           "descriptor_sha256": "43a05956890dffabd7b8e73ea1c613bd404e92d2fb1cd1a0a6e743df84afea6b",
           "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.27/versions.lock",
           "lock_sha256": "d5b5295e95fc1e9d4b322e362619ac2bcabcf5887ea5c8a29ce7583a83089924",
+          "status": "validated"
+        },
+        "1.0.0-rc.29": {
+          "descriptor": "workflows/design-anti-goodhart/releases/1.0.0-rc.29/workflow.yaml",
+          "descriptor_sha256": "b60593f2f80cb5c8f653190043f89a9fc6e524c748e86c1357f228ab1649a1cc",
+          "lock": "workflows/design-anti-goodhart/releases/1.0.0-rc.29/versions.lock",
+          "lock_sha256": "0adf83a1a91ac357128560075b217fbde4700a00ddfa3c5912271e5c94582bfa",
           "status": "validated"
         }
       }
@@ -578,6 +603,38 @@
       }
     },
     {
+      "id": "pomodoro-task-slicer",
+      "display_name": "AWF PomoSlicer",
+      "aliases": [
+        "pomodoro-task-slicer",
+        "pomodoro",
+        "pomo",
+        "PomoSlicer",
+        "AWF PomoSlicer",
+        "AWF Pomodoro",
+        "番茄",
+        "新番茄",
+        "配合番茄",
+        "番茄开工",
+        "番茄切片",
+        "微步切片"
+      ],
+      "descriptor": "workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/workflow.yaml",
+      "descriptor_sha256": "7a2f466a05fc851373323f78cdd00a80d3d0c735bab52f022d8ef94f340c5277",
+      "lock": "workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/versions.lock",
+      "lock_sha256": "264cb20d1027d7194df4ccad07987e711cf03dc20f554174af85e400bf547702",
+      "status": "validated",
+      "releases": {
+        "1.0.0-rc.4": {
+          "descriptor": "workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/workflow.yaml",
+          "descriptor_sha256": "7a2f466a05fc851373323f78cdd00a80d3d0c735bab52f022d8ef94f340c5277",
+          "lock": "workflows/pomodoro-task-slicer/releases/1.0.0-rc.4/versions.lock",
+          "lock_sha256": "264cb20d1027d7194df4ccad07987e711cf03dc20f554174af85e400bf547702",
+          "status": "validated"
+        }
+      }
+    },
+    {
       "aliases": [
         "scientific Word",
         "scientific writing",
@@ -588,12 +645,13 @@
         "实验通俗报告",
         "plain mechanism report"
       ],
-      "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/workflow.yaml",
-      "descriptor_sha256": "b44acf3a83183da0d098d5c5bedd9a8712bb26fdf0fa93edcef3be733b45b8d2",
+      "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/workflow.yaml",
+      "descriptor_sha256": "d2c0b2002cc2957a713204eaad74c45e1f4d7e4436c0f55cbd68971d41e5d09a",
       "display_name": "AWF Scientific Report",
       "id": "scientific-report-authoring",
-      "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/versions.lock",
-      "lock_sha256": "c840e9ad31b5284815ea180a7dc20d962b1e3f30f7c63bd8d185065474d9c16c",
+      "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/versions.lock",
+      "lock_sha256": "6c1b37f5d3819e894c08d846b8cc068268c724f01877cd5aaa38b84b1eee746b",
+      "status": "validated",
       "releases": {
         "1.0.0-rc.13": {
           "descriptor": "workflows/scientific-report-authoring/releases/1.0.0-rc.13/workflow.yaml",
@@ -615,6 +673,13 @@
           "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.38/versions.lock",
           "lock_sha256": "c840e9ad31b5284815ea180a7dc20d962b1e3f30f7c63bd8d185065474d9c16c",
           "status": "validated"
+        },
+        "1.0.0-rc.45": {
+          "descriptor": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/workflow.yaml",
+          "descriptor_sha256": "d2c0b2002cc2957a713204eaad74c45e1f4d7e4436c0f55cbd68971d41e5d09a",
+          "lock": "workflows/scientific-report-authoring-releases/1.0.0-rc.45/versions.lock",
+          "lock_sha256": "6c1b37f5d3819e894c08d846b8cc068268c724f01877cd5aaa38b84b1eee746b",
+          "status": "validated"
         }
       }
     },
@@ -635,11 +700,11 @@
         "图片分解",
         "可编辑论文图PPT"
       ],
-      "descriptor": "workflows/editable-figure-pptx/releases/1.0.0-rc.2/workflow.yaml",
-      "descriptor_sha256": "d181a9a1a4c5f1700125b0868ae0cca4e0f342ced4e95fed5dfc6349c3cda728",
-      "lock": "workflows/editable-figure-pptx/releases/1.0.0-rc.2/versions.lock",
-      "lock_sha256": "e166c2f808e2c8e68232b37ba630606e793a7cbcaaf4bc843e3fd46f52b0e9fd",
-      "status": "candidate",
+      "descriptor": "workflows/editable-figure-pptx/releases/1.0.0-rc.4/workflow.yaml",
+      "descriptor_sha256": "194d6580316135ef64802356b99920b48728902b48e2e9867214d2b0b220d4e5",
+      "lock": "workflows/editable-figure-pptx/releases/1.0.0-rc.4/versions.lock",
+      "lock_sha256": "5477a4329177cca882d86fc8d10c8576baf81886d98fa83e7e0545b06f5bd09d",
+      "status": "validated",
       "releases": {
         "1.0.0-rc.2": {
           "descriptor": "workflows/editable-figure-pptx/releases/1.0.0-rc.2/workflow.yaml",
@@ -647,6 +712,13 @@
           "lock": "workflows/editable-figure-pptx/releases/1.0.0-rc.2/versions.lock",
           "lock_sha256": "e166c2f808e2c8e68232b37ba630606e793a7cbcaaf4bc843e3fd46f52b0e9fd",
           "status": "candidate"
+        },
+        "1.0.0-rc.4": {
+          "descriptor": "workflows/editable-figure-pptx/releases/1.0.0-rc.4/workflow.yaml",
+          "descriptor_sha256": "194d6580316135ef64802356b99920b48728902b48e2e9867214d2b0b220d4e5",
+          "lock": "workflows/editable-figure-pptx/releases/1.0.0-rc.4/versions.lock",
+          "lock_sha256": "5477a4329177cca882d86fc8d10c8576baf81886d98fa83e7e0545b06f5bd09d",
+          "status": "validated"
         }
       }
     }

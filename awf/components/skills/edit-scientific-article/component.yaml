@@ -91,6 +91,32 @@
         "DOCX mechanics require skill.build-scientific-docx"
       ],
       "provenance": "Audited under AWF Guard 3.13.0-rc.1; evidence reports/sciword-1.0.0-rc.21-ag-audit-20261202T012030Z.json (sha256 dc35d1a28e6ba8762a0fbc81b789664435e86780c16ffb6c3c35ec2a3ef3ac50)."
+    },
+    "1.0.0-rc.17": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "scripts/self_test.py",
+        "scripts/test_clean_control_regression.py"
+      ],
+      "source_snapshot": "components/skills/edit-scientific-article/releases/1.0.0-rc.17/source",
+      "tree_sha256": "f6241610f2da910e38af1877d1e7dc4c6c000f80eb45d444eca9e34f23b6608d",
+      "depends_on": [],
+      "capabilities": [
+        "corpus-calibrated-prose-style-and-workflow-trace-guard",
+        "decimal-precision-and-case-sensitive-unit-drift-audit",
+        "blinded-zero-tool-reviewer-claim-fact-checker",
+        "clean-control-and-decoy-anti-overflagging-regression-suite"
+      ],
+      "limitations": [
+        "Deterministic style and claim checks catch mechanical tells and misquotes; scientific novelty requires expert judgment."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe).",
+      "runtime_requirements": [
+        "UTF-8 Markdown Skill loader",
+        "Python 3.9+"
+      ]
     }
   },
   "schema_version": 1

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "tool.citeguard",
+  "kind": "tool",
+  "releases": {
+    "1.0.0-rc.1": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "citeguard.py",
+      "tests": [
+        "test_citeguard.py",
+        "test_physics_units_guard.py"
+      ],
+      "source_snapshot": "components/tools/citeguard/releases/1.0.0-rc.1/source",
+      "tree_sha256": "ff2ac1b57fd0256926ca56611c660db5931ff97980b24cdb812572ececcf4b73",
+      "depends_on": [],
+      "capabilities": [
+        "seven-pass-citation-parser-and-hough-voting-pdf-quote-verifier",
+        "secondary-citation-stripper-and-opaque-key-anti-hallucination",
+        "evidence-table-honesty-linter-and-csv-formula-injection-guard",
+        "brace-depth-bibtex-integrity-and-tortured-phrase-scanner",
+        "codata-physical-plausibility-and-gum-vs-correlated-mc-uncertainty"
+      ],
+      "limitations": [
+        "PDF text extraction uses PyMuPDF (fitz) when installed; scanned image PDFs require OCR before quote verification."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe)."
+    }
+  }
+}

@@ -30,6 +30,33 @@
         "PowerPoint slide-to-PNG COM export (export-png) requires a Windows host with Microsoft PowerPoint installed; building and auditing .pptx files works on both Linux and Windows."
       ],
       "provenance": "Upgraded in 2026-10-28 duanTN Figure 6 campaign to enforce 4-slot OpenXML fonts (latin/ea/cs/sym + endParaRPr + theme1.xml) preventing zh-CN East Asian ambiguous-width Greek/symbol fallback, add native vector shape legend markers (add_ppt_vector_legend), and align contourf colorbar ticks via cbar.ax.get_ylim()."
+    },
+    "1.0.0-rc.4": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "scripts/self_test.py",
+        "tests/test_figppt_rc3.py",
+        "tests/test_figppt_rc4.py"
+      ],
+      "source_snapshot": "components/skills/build-editable-figure-pptx/releases/1.0.0-rc.4/source",
+      "tree_sha256": "ab249ca89d1b6a5869fda425ea1d4997478cb36db754186ed429c98131ae7ffb",
+      "depends_on": [],
+      "capabilities": [
+        "three-mode-adaptive-gradient-background-text-erasure",
+        "svg-to-600dpi-emf-native-vector-ungroup-bridge",
+        "visual-em-union-find-font-unification",
+        "pure-stdlib-2d-affine-pptx-overflow-and-wcag-ciel-palette-audit"
+      ],
+      "limitations": [
+        "SVG-to-EMF requires local Inkscape CLI; PowerPoint COM PNG export requires Windows PowerPoint."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe).",
+      "runtime_requirements": [
+        "UTF-8 Markdown Skill loader",
+        "Python 3.9+"
+      ]
     }
   }
 }

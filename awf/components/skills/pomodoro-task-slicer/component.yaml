@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "skill.pomodoro-task-slicer",
+  "kind": "skill",
+  "releases": {
+    "1.0.0-rc.4": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "tests/test_pomo_slicer.py"
+      ],
+      "source_snapshot": "components/skills/pomodoro-task-slicer/releases/1.0.0-rc.4/source",
+      "tree_sha256": "db741a53c9035cd55e7918b43501b56223b54520ec0bca1db56560881b96648b",
+      "depends_on": [],
+      "capabilities": [
+        "micro-step-prompt-and-input-budget-slicer",
+        "sha256-cached-context-spine-edit-scope-vs-anchor-scope",
+        "class-b-downstream-orphan-number-and-anchor-guard"
+      ],
+      "limitations": [
+        "Designed for modular reports, writing, plotting, and engineering; reserve blind-holdout airlock for solver benchmarks."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe).",
+      "runtime_requirements": [
+        "UTF-8 Markdown Skill loader",
+        "Python 3.9+"
+      ]
+    }
+  }
+}

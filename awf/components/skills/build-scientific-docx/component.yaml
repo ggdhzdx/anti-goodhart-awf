@@ -160,6 +160,33 @@
         "Media-delta checks require an explicit allowance for intentionally added figures"
       ],
       "provenance": "Audited under AWF Guard 3.14.0-rc.2 (remediating FalseGreen C44 tautology in test_figure_sync_rule.py); evidence reports/sciword-1.0.0-rc.38-ag-audit-20261207T013952Z.json (sha256 168c84fee9cf4a13990a6d2c7b9da3b82316eedb0159bffd7e5d72bbf031ec89)."
+    },
+    "1.0.0-rc.19": {
+      "status": "validated",
+      "observed_at": "2026-12-13",
+      "entry_point": "SKILL.md",
+      "tests": [
+        "scripts/self_test.py",
+        "scripts/test_figure_sync_rule.py",
+        "scripts/test_redlining_and_numbers_guard.py"
+      ],
+      "source_snapshot": "components/skills/build-scientific-docx/releases/1.0.0-rc.19/source",
+      "tree_sha256": "228cb90cbc0715b2fc85f7213692c33cf230f2f0dcd94ac4e9c7f6cc2b9c0007",
+      "depends_on": [],
+      "capabilities": [
+        "native-omml-docx-authoring-and-media-aspect-sync",
+        "ooxml-redlining-stealth-edit-validator-and-char-mass-backstop",
+        "dual-mode-polarity-and-class-b-downstream-orphan-numeric-guard",
+        "revision-triad-clean-tracked-response-auditor"
+      ],
+      "limitations": [
+        "Desktop Word COM rendering requires Windows Microsoft Word; OOXML redlining/char-mass/triad audits run cross-platform."
+      ],
+      "provenance": "Audited under AWF Guard 3.16.0-rc.1; evidence reports/awf-absorption-wave-20261213-ag-audit-20261212T163439Z.json (sha256 c8e9c6076a057ba25b0c6512dd57df05b73ee93e830a1bdf324a99af825847fe).",
+      "runtime_requirements": [
+        "UTF-8 Markdown Skill loader",
+        "Python 3.9+"
+      ]
     }
   },
   "schema_version": 1
